@@ -1,0 +1,14 @@
+flowchart TD
+    E[Check existing catalog for reusable knowledge]
+    D[Draft entry in matching domain]
+    S[Review authoritative evidence]
+    P[Obtain explicit promotion approval]
+    V[Validate metadata and relationships]
+    I[Generate catalog index and coverage]
+    T[Run tests and update project map]
+    E --> D
+    D --> S
+    S --> P
+    P --> V
+    V --> I
+    I --> T

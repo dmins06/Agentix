@@ -1,0 +1,266 @@
+{
+  "executed_at": "2026-12-20T16:02:54.927914+00:00",
+  "scope": "retrieval-only in-sample smoke benchmark; no agent or task execution",
+  "judgment_policy": "Manually authored relevance sets for direct supporting seed knowledge, not complete task solutions. Empty sets identify known coverage gaps. This is an in-sample smoke benchmark, not held-out generalization.",
+  "python": "3.13.15",
+  "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.42",
+  "catalog_sha256": "c004131172b7f221e53e7da8d04c9436f8a0281bf2dcc48fd7f039afa590aeec",
+  "engine_sha256": {
+    "common.py": "095bc98209e7e065dae62045b13b175b2a003ab92a17fbbec603d7fd4540b650",
+    "search.py": "23f49fa97ece84d57d07af7a995eb076452eae2b3a7eff5b8dab049224c0d100"
+  },
+  "parameters": {
+    "repeats": 20,
+    "top_k": 3,
+    "budget_bytes": 8192,
+    "mode": "summary",
+    "format": "json"
+  },
+  "measurement_notes": [
+    "Latency includes catalog/schema reading, validation, ranking and serialization; excludes Python process startup.",
+    "Token estimate is ceil(rendered UTF-8 bytes/4), not a tokenizer measurement.",
+    "Precision@K uses K as denominator, including unfilled slots; precision_returned uses actual returned count.",
+    "Recall and hit@1 are undefined for empty relevance sets; gap behavior is reported separately.",
+    "Relevance sets and seed library were authored together; these are not held-out results."
+  ],
+  "summary": {
+    "scenarios": 10,
+    "covered_scenarios": 8,
+    "coverage_gaps": 2,
+    "mean_recall_covered": 1.0,
+    "hit_at_1_covered": 1,
+    "mean_precision_at_k_covered": 0.3333333333333333,
+    "gap_no_result_count": 1,
+    "median_scenario_latency_ms": 7.20319225,
+    "mean_context_bytes": 4774.8,
+    "mean_estimated_tokens": 1194,
+    "verified_entry_fraction": 1.0,
+    "task_correctness": null,
+    "agent_without_retrieval": null,
+    "agent_with_retrieval": null,
+    "token_savings": null
+  },
+  "results": [
+    {
+      "id": "fashionmnist-cnn",
+      "query": "Train a CNN on FashionMNIST using PyTorch",
+      "relevant_ids": [
+        "dl-pytorch-cnn"
+      ],
+      "coverage": "Partial: shapes, loss and dataset API; no complete training recipe.",
+      "precision_at_k": 0.3333333333333333,
+      "precision_returned": 1.0,
+      "recall": 1.0,
+      "hit_at_1": 1,
+      "gap_returned_no_results": null,
+      "returned_ids": [
+        "dl-pytorch-cnn"
+      ],
+      "latency_ms_median": 7.631527999999999,
+      "latency_ms_min": 6.717712,
+      "latency_ms_max": 24.763463,
+      "context_bytes": 4286,
+      "estimated_tokens": 1072,
+      "retrieval_status": "ok"
+    },
+    {
+      "id": "cuda-oom",
+      "query": "Diagnose CUDA out-of-memory errors",
+      "relevant_ids": [
+        "dl-pytorch-cnn"
+      ],
+      "coverage": "Partial: allocator diagnostics; no universal OOM remedy.",
+      "precision_at_k": 0.3333333333333333,
+      "precision_returned": 0.5,
+      "recall": 1.0,
+      "hit_at_1": 1,
+      "gap_returned_no_results": null,
+      "returned_ids": [
+        "dl-pytorch-cnn",
+        "ts-temporal-validation"
+      ],
+      "latency_ms_median": 7.649827999999999,
+      "latency_ms_min": 6.413351,
+      "latency_ms_max": 24.22343,
+      "context_bytes": 7176,
+      "estimated_tokens": 1794,
+      "retrieval_status": "ok"
+    },
+    {
+      "id": "ppo-dqn",
+      "query": "Compare PPO and DQN",
+      "relevant_ids": [
+        "rl-ppo-dqn"
+      ],
+      "coverage": "Conceptual comparison; no experiment.",
+      "precision_at_k": 0.3333333333333333,
+      "precision_returned": 1.0,
+      "recall": 1.0,
+      "hit_at_1": 1,
+      "gap_returned_no_results": null,
+      "returned_ids": [
+        "rl-ppo-dqn"
+      ],
+      "latency_ms_median": 14.1772975,
+      "latency_ms_min": 8.220344,
+      "latency_ms_max": 31.397056,
+      "context_bytes": 3127,
+      "estimated_tokens": 782,
+      "retrieval_status": "ok"
+    },
+    {
+      "id": "forecast-pipeline",
+      "query": "Build a Time Series forecasting pipeline",
+      "relevant_ids": [
+        "ts-temporal-validation"
+      ],
+      "coverage": "Partial: evaluation split design; no forecasting model.",
+      "precision_at_k": 0.3333333333333333,
+      "precision_returned": 0.5,
+      "recall": 1.0,
+      "hit_at_1": 1,
+      "gap_returned_no_results": null,
+      "returned_ids": [
+        "ts-temporal-validation",
+        "de-idempotent-etl"
+      ],
+      "latency_ms_median": 6.7748565,
+      "latency_ms_min": 5.793481,
+      "latency_ms_max": 10.359585,
+      "context_bytes": 5539,
+      "estimated_tokens": 1385,
+      "retrieval_status": "ok"
+    },
+    {
+      "id": "detection-metrics",
+      "query": "Select object detection evaluation metrics",
+      "relevant_ids": [
+        "cv-coco-metrics"
+      ],
+      "coverage": "COCO metric definitions and settings.",
+      "precision_at_k": 0.3333333333333333,
+      "precision_returned": 0.5,
+      "recall": 1.0,
+      "hit_at_1": 1,
+      "gap_returned_no_results": null,
+      "returned_ids": [
+        "cv-coco-metrics",
+        "ts-temporal-validation"
+      ],
+      "latency_ms_median": 6.377714,
+      "latency_ms_min": 5.863522,
+      "latency_ms_max": 7.601594,
+      "context_bytes": 5678,
+      "estimated_tokens": 1420,
+      "retrieval_status": "ok"
+    },
+    {
+      "id": "etl-pipeline",
+      "query": "Build an ETL pipeline",
+      "relevant_ids": [
+        "de-idempotent-etl"
+      ],
+      "coverage": "Partial: retry-safe task design; no runnable DAG.",
+      "precision_at_k": 0.3333333333333333,
+      "precision_returned": 1.0,
+      "recall": 1.0,
+      "hit_at_1": 1,
+      "gap_returned_no_results": null,
+      "returned_ids": [
+        "de-idempotent-etl"
+      ],
+      "latency_ms_median": 5.432821499999999,
+      "latency_ms_min": 5.036291,
+      "latency_ms_max": 6.296417,
+      "context_bytes": 2628,
+      "estimated_tokens": 657,
+      "retrieval_status": "ok"
+    },
+    {
+      "id": "cloud-data",
+      "query": "Design a cloud-based data architecture",
+      "relevant_ids": [
+        "cloud-architecture-review"
+      ],
+      "coverage": "Partial: review dimensions; no service deployment design.",
+      "precision_at_k": 0.3333333333333333,
+      "precision_returned": 0.3333333333333333,
+      "recall": 1.0,
+      "hit_at_1": 1,
+      "gap_returned_no_results": null,
+      "returned_ids": [
+        "cloud-architecture-review",
+        "ts-temporal-validation",
+        "de-idempotent-etl"
+      ],
+      "latency_ms_median": 11.9864725,
+      "latency_ms_min": 6.376455,
+      "latency_ms_max": 19.456322,
+      "context_bytes": 7940,
+      "estimated_tokens": 1985,
+      "retrieval_status": "ok"
+    },
+    {
+      "id": "sql-query",
+      "query": "Optimize a SQL query",
+      "relevant_ids": [],
+      "coverage": "Coverage gap: no SQL optimization entry.",
+      "precision_at_k": 0.0,
+      "precision_returned": null,
+      "recall": null,
+      "hit_at_1": null,
+      "gap_returned_no_results": true,
+      "returned_ids": [],
+      "latency_ms_median": 6.0594795,
+      "latency_ms_min": 5.23186,
+      "latency_ms_max": 16.217145,
+      "context_bytes": 313,
+      "estimated_tokens": 79,
+      "retrieval_status": "no-results"
+    },
+    {
+      "id": "data-leakage",
+      "query": "Detect data leakage",
+      "relevant_ids": [
+        "ts-temporal-validation"
+      ],
+      "coverage": "Partial: temporal/preprocessing leakage only.",
+      "precision_at_k": 0.3333333333333333,
+      "precision_returned": 0.3333333333333333,
+      "recall": 1.0,
+      "hit_at_1": 1,
+      "gap_returned_no_results": null,
+      "returned_ids": [
+        "ts-temporal-validation",
+        "cloud-architecture-review",
+        "de-idempotent-etl"
+      ],
+      "latency_ms_median": 15.006311499999999,
+      "latency_ms_min": 6.370861,
+      "latency_ms_max": 20.425257,
+      "context_bytes": 7880,
+      "estimated_tokens": 1970,
+      "retrieval_status": "ok"
+    },
+    {
+      "id": "model-monitoring",
+      "query": "Deploy and monitor an ML model",
+      "relevant_ids": [],
+      "coverage": "Coverage gap: no model serving/monitoring entry.",
+      "precision_at_k": 0.0,
+      "precision_returned": 0.0,
+      "recall": null,
+      "hit_at_1": null,
+      "gap_returned_no_results": false,
+      "returned_ids": [
+        "ts-temporal-validation"
+      ],
+      "latency_ms_median": 6.0276195,
+      "latency_ms_min": 5.201733,
+      "latency_ms_max": 10.085335,
+      "context_bytes": 3181,
+      "estimated_tokens": 796,
+      "retrieval_status": "ok"
+    }
+  ]
+}

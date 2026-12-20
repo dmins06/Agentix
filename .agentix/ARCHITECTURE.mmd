@@ -1,0 +1,16 @@
+flowchart TD
+    W[skills/diminn-workflow: preserved core]
+    K[skills/agentix-knowledge: taxonomy catalog search and references]
+    F[skills/agentix-flowmap: contracts and templates]
+    M[.agentix/: project context and flows]
+    D[docs/: architecture and usage]
+    V[scripts/: static scaffold validation]
+    T[tests/integration/: validator regression tests]
+    W -->|Explicit retrieval checkpoint| K
+    W -->|Explicit map checkpoint| F
+    F -->|Manual map maintenance| M
+    D -->|Lifecycle guidance| W
+    V -->|Checks paths and metadata| M
+    T -->|Exercises| V
+    KS[Knowledge scripts: index validate search]
+    K --> KS

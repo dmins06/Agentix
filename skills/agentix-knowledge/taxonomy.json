@@ -1,0 +1,708 @@
+{
+  "schema_version": 1,
+  "domains": [
+    {
+      "id": "mathematics",
+      "title": "Mathematics",
+      "parent": null,
+      "topics": [
+        "Linear algebra",
+        "Calculus",
+        "Multivariable calculus",
+        "Matrix decomposition",
+        "Eigenvalues and eigenvectors",
+        "Numerical methods",
+        "Convex optimization",
+        "Gradient-based optimization",
+        "Information theory",
+        "Graph theory",
+        "Discrete mathematics"
+      ]
+    },
+    {
+      "id": "probability-statistics",
+      "title": "Probability and Statistics",
+      "parent": null,
+      "topics": [
+        "Probability theory",
+        "Random variables",
+        "Probability distributions",
+        "Descriptive statistics",
+        "Statistical inference",
+        "Hypothesis testing",
+        "Confidence intervals",
+        "Bayesian statistics",
+        "Maximum likelihood estimation",
+        "Regression analysis",
+        "Experimental design",
+        "A/B testing",
+        "Monte Carlo methods"
+      ]
+    },
+    {
+      "id": "data-science",
+      "title": "Data Science",
+      "parent": null,
+      "topics": [
+        "Data collection",
+        "Data cleaning",
+        "Exploratory Data Analysis",
+        "Missing values",
+        "Outlier detection",
+        "Feature engineering",
+        "Feature selection",
+        "Data preprocessing",
+        "Data quality",
+        "Imbalanced datasets",
+        "Data leakage",
+        "Statistical analysis",
+        "Business analytics"
+      ]
+    },
+    {
+      "id": "machine-learning",
+      "title": "Machine Learning",
+      "parent": null,
+      "topics": [
+        "Supervised learning",
+        "Unsupervised learning",
+        "Semi-supervised learning",
+        "Self-supervised learning",
+        "Linear and logistic regression",
+        "Decision trees",
+        "Random Forest",
+        "Gradient boosting",
+        "XGBoost",
+        "LightGBM",
+        "CatBoost",
+        "SVM",
+        "KNN",
+        "Naive Bayes",
+        "Clustering",
+        "PCA",
+        "Dimensionality reduction",
+        "Ensemble learning",
+        "Hyperparameter optimization",
+        "Cross-validation",
+        "Evaluation metrics"
+      ]
+    },
+    {
+      "id": "deep-learning",
+      "title": "Deep Learning",
+      "parent": null,
+      "topics": [
+        "Artificial neurons",
+        "Perceptron",
+        "MLP",
+        "Forward propagation",
+        "Backpropagation",
+        "Activation functions",
+        "Loss functions",
+        "CNN",
+        "RNN",
+        "LSTM",
+        "GRU",
+        "Attention",
+        "Transformer",
+        "Autoencoders",
+        "Weight initialization",
+        "Optimizers",
+        "Regularization",
+        "Batch normalization",
+        "Learning rate scheduling",
+        "Transfer learning",
+        "PyTorch",
+        "TensorFlow",
+        "Keras",
+        "GPU training",
+        "Distributed training"
+      ]
+    },
+    {
+      "id": "reinforcement-learning",
+      "title": "Reinforcement Learning",
+      "parent": null,
+      "topics": [
+        "Markov Decision Process",
+        "Bellman equations",
+        "Dynamic programming",
+        "Monte Carlo learning",
+        "Temporal Difference learning",
+        "SARSA",
+        "Q-Learning",
+        "Deep Q-Network",
+        "Policy Gradient",
+        "Actor-Critic",
+        "A2C and A3C",
+        "PPO",
+        "SAC",
+        "Exploration and exploitation",
+        "Reward design",
+        "Offline reinforcement learning",
+        "Multi-agent reinforcement learning",
+        "Gymnasium"
+      ]
+    },
+    {
+      "id": "computer-vision",
+      "title": "Computer Vision",
+      "parent": null,
+      "topics": [
+        "Digital image processing",
+        "Image preprocessing",
+        "Image augmentation",
+        "Feature extraction",
+        "Image classification",
+        "Object detection",
+        "Image segmentation",
+        "Object tracking",
+        "Pose estimation",
+        "OCR",
+        "Optical flow",
+        "ResNet",
+        "EfficientNet",
+        "YOLO",
+        "Faster R-CNN",
+        "U-Net",
+        "Vision Transformer",
+        "OpenCV",
+        "Vision-language models",
+        "Video analytics"
+      ]
+    },
+    {
+      "id": "nlp",
+      "title": "Natural Language Processing",
+      "parent": null,
+      "topics": [
+        "Text preprocessing",
+        "Tokenization",
+        "Bag of Words",
+        "TF-IDF",
+        "Word embeddings",
+        "Word2Vec",
+        "FastText",
+        "Sequence models",
+        "Attention mechanisms",
+        "BERT",
+        "GPT architectures",
+        "Text classification",
+        "Named Entity Recognition",
+        "Sentiment analysis",
+        "Machine translation",
+        "Text summarization",
+        "Information retrieval"
+      ]
+    },
+    {
+      "id": "time-series",
+      "title": "Time Series",
+      "parent": null,
+      "topics": [
+        "Time series fundamentals",
+        "Stationarity",
+        "Trend and seasonality",
+        "Autocorrelation",
+        "ACF and PACF",
+        "Moving averages",
+        "Exponential smoothing",
+        "AR",
+        "MA",
+        "ARMA",
+        "ARIMA",
+        "SARIMA",
+        "VAR",
+        "Prophet",
+        "LSTM forecasting",
+        "Transformer forecasting",
+        "Multivariate forecasting",
+        "Anomaly detection",
+        "Backtesting",
+        "Temporal cross-validation",
+        "Forecast evaluation",
+        "Probabilistic forecasting"
+      ]
+    },
+    {
+      "id": "generative-ai",
+      "title": "Generative AI",
+      "parent": null,
+      "topics": [
+        "Variational Autoencoders",
+        "GAN",
+        "Conditional generation",
+        "Diffusion models",
+        "Latent diffusion",
+        "Multimodal generation",
+        "Image generation",
+        "Image editing",
+        "Generative model evaluation"
+      ]
+    },
+    {
+      "id": "llm-agents",
+      "title": "LLM and AI Agents",
+      "parent": null,
+      "topics": [
+        "Large Language Models",
+        "Tokenization",
+        "Embeddings",
+        "Prompt engineering",
+        "Context engineering",
+        "Structured output",
+        "Function calling",
+        "Tool calling",
+        "RAG",
+        "Semantic search",
+        "Hybrid retrieval",
+        "Reranking",
+        "Fine-tuning",
+        "LoRA and QLoRA",
+        "AI Agents",
+        "Agent Skills",
+        "MCP",
+        "Multi-agent systems",
+        "Agent orchestration",
+        "Agent memory",
+        "Agent evaluation",
+        "Hallucination mitigation",
+        "Prompt injection defense",
+        "Context compression"
+      ]
+    },
+    {
+      "id": "data-engineering",
+      "title": "Data Engineering",
+      "parent": null,
+      "topics": [
+        "Data pipelines",
+        "ETL and ELT",
+        "Batch processing",
+        "Stream processing",
+        "Change Data Capture",
+        "Data modeling",
+        "Data warehouse",
+        "Data lake",
+        "Lakehouse",
+        "Medallion architecture",
+        "Apache Spark",
+        "Apache Kafka",
+        "Apache Airflow",
+        "dbt",
+        "Apache Flink",
+        "Data ingestion",
+        "Data orchestration",
+        "Data quality",
+        "Data lineage",
+        "Data governance",
+        "Data contracts",
+        "Pipeline monitoring"
+      ]
+    },
+    {
+      "id": "database",
+      "title": "Databases",
+      "parent": null,
+      "topics": [
+        "Relational databases",
+        "SQL",
+        "Database normalization",
+        "Transactions",
+        "ACID",
+        "Indexing",
+        "Query optimization",
+        "PostgreSQL",
+        "MySQL",
+        "SQLite",
+        "MongoDB",
+        "Redis",
+        "NoSQL",
+        "Graph databases",
+        "Vector databases",
+        "Distributed databases",
+        "Database security",
+        "Backup and recovery"
+      ]
+    },
+    {
+      "id": "big-data",
+      "title": "Big Data and Distributed Systems",
+      "parent": null,
+      "topics": [
+        "Distributed computing",
+        "Hadoop",
+        "MapReduce",
+        "HDFS",
+        "Spark architecture",
+        "Distributed storage",
+        "Distributed processing",
+        "Partitioning",
+        "Replication",
+        "Fault tolerance",
+        "CAP theorem",
+        "Message queues",
+        "Event-driven systems"
+      ]
+    },
+    {
+      "id": "cloud-computing",
+      "title": "Cloud Computing",
+      "parent": null,
+      "topics": [
+        "Cloud fundamentals",
+        "IaaS",
+        "PaaS",
+        "SaaS",
+        "Virtual machines",
+        "Containers",
+        "Docker",
+        "Kubernetes",
+        "Serverless computing",
+        "Cloud networking",
+        "Cloud storage",
+        "Identity and Access Management",
+        "AWS",
+        "Microsoft Azure",
+        "Google Cloud",
+        "Infrastructure as Code",
+        "Terraform",
+        "Cloud security",
+        "Cloud cost optimization",
+        "Cloud-native architecture"
+      ]
+    },
+    {
+      "id": "mlops",
+      "title": "MLOps and LLMOps",
+      "parent": null,
+      "topics": [
+        "Experiment tracking",
+        "MLflow",
+        "DVC",
+        "Dataset versioning",
+        "Model versioning",
+        "Model registry",
+        "Feature stores",
+        "Model serving",
+        "Model monitoring",
+        "Data drift",
+        "Concept drift",
+        "CI/CD for ML",
+        "Automated retraining",
+        "Model evaluation",
+        "LLM observability",
+        "Production inference"
+      ]
+    },
+    {
+      "id": "model-optimization",
+      "title": "Model Optimization",
+      "parent": null,
+      "topics": [
+        "Model pruning",
+        "Quantization",
+        "Knowledge distillation",
+        "Mixed precision",
+        "ONNX",
+        "TensorRT",
+        "Model compression",
+        "Inference optimization",
+        "Edge AI",
+        "Hardware-aware optimization",
+        "Latency and throughput benchmarking"
+      ]
+    },
+    {
+      "id": "data-visualization",
+      "title": "Data Visualization",
+      "parent": null,
+      "topics": [
+        "Visualization principles",
+        "Matplotlib",
+        "Seaborn",
+        "Plotly",
+        "Statistical visualization",
+        "Interactive dashboards",
+        "Time series visualization",
+        "Geospatial visualization",
+        "Business Intelligence",
+        "Visual storytelling"
+      ]
+    },
+    {
+      "id": "high-performance-computing",
+      "title": "High Performance Computing",
+      "parent": null,
+      "topics": [
+        "CPU architecture",
+        "GPU architecture",
+        "CUDA",
+        "GPU memory management",
+        "Parallel computing",
+        "Multiprocessing",
+        "Distributed training",
+        "Performance profiling",
+        "Memory optimization",
+        "Vectorization"
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research and Scientific Computing",
+      "parent": null,
+      "topics": [
+        "Research methodology",
+        "Literature review",
+        "Scientific papers",
+        "Experimental design",
+        "Reproducibility",
+        "Ablation studies",
+        "Baseline comparison",
+        "Benchmark design",
+        "Statistical significance",
+        "Research ethics",
+        "Scientific reporting",
+        "NumPy",
+        "SciPy",
+        "Pandas",
+        "Jupyter"
+      ]
+    },
+    {
+      "id": "responsible-ai",
+      "title": "Responsible AI and Security",
+      "parent": null,
+      "topics": [
+        "Explainable AI",
+        "SHAP",
+        "LIME",
+        "Fairness",
+        "Bias detection",
+        "Privacy",
+        "Differential privacy",
+        "Federated learning",
+        "Adversarial robustness",
+        "AI governance",
+        "Model safety",
+        "Data security",
+        "OWASP"
+      ]
+    },
+    {
+      "id": "software-engineering",
+      "title": "Software Engineering",
+      "parent": null,
+      "topics": [
+        "Programming",
+        "Software architecture",
+        "Design patterns",
+        "SOLID",
+        "Backend development",
+        "Frontend development",
+        "REST API",
+        "Authentication",
+        "Testing",
+        "Git",
+        "DevOps",
+        "CI/CD",
+        "Debugging",
+        "Troubleshooting"
+      ]
+    },
+    {
+      "id": "specialized",
+      "title": "Additional Specialized Domains",
+      "parent": null,
+      "topics": [
+        "Graph Machine Learning",
+        "Graph Neural Networks",
+        "Recommender Systems",
+        "Causal Inference",
+        "Anomaly Detection",
+        "Survival Analysis",
+        "Geospatial Data Science",
+        "Optimization and Operations Research",
+        "Robotics",
+        "Multimodal AI",
+        "Edge Computing",
+        "Bioinformatics"
+      ]
+    },
+    {
+      "id": "architecture",
+      "title": "Architecture",
+      "parent": "software-engineering",
+      "topics": [
+        "Software architecture",
+        "Design patterns",
+        "SOLID"
+      ]
+    },
+    {
+      "id": "programming",
+      "title": "Programming",
+      "parent": "software-engineering",
+      "topics": [
+        "Programming"
+      ]
+    },
+    {
+      "id": "frontend",
+      "title": "Frontend",
+      "parent": "software-engineering",
+      "topics": [
+        "Frontend development"
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend",
+      "parent": "software-engineering",
+      "topics": [
+        "Backend development",
+        "REST API",
+        "Authentication"
+      ]
+    },
+    {
+      "id": "security",
+      "title": "Security",
+      "parent": "software-engineering",
+      "topics": [
+        "Authentication"
+      ]
+    },
+    {
+      "id": "testing",
+      "title": "Testing",
+      "parent": "software-engineering",
+      "topics": [
+        "Testing"
+      ]
+    },
+    {
+      "id": "devops",
+      "title": "Devops",
+      "parent": "software-engineering",
+      "topics": [
+        "Git",
+        "DevOps",
+        "CI/CD"
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "Troubleshooting",
+      "parent": "software-engineering",
+      "topics": [
+        "Debugging",
+        "Troubleshooting"
+      ]
+    },
+    {
+      "id": "ai-ml",
+      "title": "Legacy AI and ML",
+      "parent": null,
+      "topics": [
+        "Existing cross-cutting AI/ML references; prefer specific domains for new entries"
+      ]
+    },
+    {
+      "id": "graph-machine-learning",
+      "title": "Graph Machine Learning",
+      "parent": "specialized",
+      "topics": [
+        "Graph Machine Learning"
+      ]
+    },
+    {
+      "id": "graph-neural-networks",
+      "title": "Graph Neural Networks",
+      "parent": "specialized",
+      "topics": [
+        "Graph Neural Networks"
+      ]
+    },
+    {
+      "id": "recommender-systems",
+      "title": "Recommender Systems",
+      "parent": "specialized",
+      "topics": [
+        "Recommender Systems"
+      ]
+    },
+    {
+      "id": "causal-inference",
+      "title": "Causal Inference",
+      "parent": "specialized",
+      "topics": [
+        "Causal Inference"
+      ]
+    },
+    {
+      "id": "anomaly-detection",
+      "title": "Anomaly Detection",
+      "parent": "specialized",
+      "topics": [
+        "Anomaly Detection"
+      ]
+    },
+    {
+      "id": "survival-analysis",
+      "title": "Survival Analysis",
+      "parent": "specialized",
+      "topics": [
+        "Survival Analysis"
+      ]
+    },
+    {
+      "id": "geospatial-data-science",
+      "title": "Geospatial Data Science",
+      "parent": "specialized",
+      "topics": [
+        "Geospatial Data Science"
+      ]
+    },
+    {
+      "id": "operations-research",
+      "title": "Optimization and Operations Research",
+      "parent": "specialized",
+      "topics": [
+        "Optimization and Operations Research"
+      ]
+    },
+    {
+      "id": "robotics",
+      "title": "Robotics",
+      "parent": "specialized",
+      "topics": [
+        "Robotics"
+      ]
+    },
+    {
+      "id": "multimodal-ai",
+      "title": "Multimodal AI",
+      "parent": "specialized",
+      "topics": [
+        "Multimodal AI"
+      ]
+    },
+    {
+      "id": "edge-computing",
+      "title": "Edge Computing",
+      "parent": "specialized",
+      "topics": [
+        "Edge Computing"
+      ]
+    },
+    {
+      "id": "bioinformatics",
+      "title": "Bioinformatics",
+      "parent": "specialized",
+      "topics": [
+        "Bioinformatics"
+      ]
+    }
+  ]
+}

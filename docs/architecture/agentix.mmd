@@ -1,0 +1,20 @@
+flowchart TD
+    W[skills/diminn-workflow]
+    K[skills/agentix-knowledge]
+    F[skills/agentix-flowmap]
+    KR[Knowledge taxonomy catalog index and references/]
+    FT[FlowMap references/ and templates/]
+    P[.agentix/ project map]
+    D[docs/ architecture and guides]
+    V[scripts/validate_scaffold.py]
+    T[tests/integration/]
+    W -->|Knowledge checkpoint| K
+    W -->|Mapping checkpoint| F
+    K --> KR
+    F --> FT
+    FT -->|Manually adapted| P
+    D -->|Defines integration| W
+    V -->|Checks scaffold| P
+    T -->|Tests validation| V
+    KS[Knowledge scripts: index validate search]
+    K --> KS

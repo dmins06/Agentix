@@ -1,0 +1,1128 @@
+{
+  "domains": [
+    {
+      "id": "ai-ml",
+      "parent": null,
+      "title": "Legacy AI and ML",
+      "topics": [
+        "Existing cross-cutting AI/ML references; prefer specific domains for new entries"
+      ]
+    },
+    {
+      "id": "anomaly-detection",
+      "parent": "specialized",
+      "title": "Anomaly Detection",
+      "topics": [
+        "Anomaly Detection"
+      ]
+    },
+    {
+      "id": "architecture",
+      "parent": "software-engineering",
+      "title": "Architecture",
+      "topics": [
+        "Software architecture",
+        "Design patterns",
+        "SOLID"
+      ]
+    },
+    {
+      "id": "backend",
+      "parent": "software-engineering",
+      "title": "Backend",
+      "topics": [
+        "Backend development",
+        "REST API",
+        "Authentication"
+      ]
+    },
+    {
+      "id": "big-data",
+      "parent": null,
+      "title": "Big Data and Distributed Systems",
+      "topics": [
+        "Distributed computing",
+        "Hadoop",
+        "MapReduce",
+        "HDFS",
+        "Spark architecture",
+        "Distributed storage",
+        "Distributed processing",
+        "Partitioning",
+        "Replication",
+        "Fault tolerance",
+        "CAP theorem",
+        "Message queues",
+        "Event-driven systems"
+      ]
+    },
+    {
+      "id": "bioinformatics",
+      "parent": "specialized",
+      "title": "Bioinformatics",
+      "topics": [
+        "Bioinformatics"
+      ]
+    },
+    {
+      "id": "causal-inference",
+      "parent": "specialized",
+      "title": "Causal Inference",
+      "topics": [
+        "Causal Inference"
+      ]
+    },
+    {
+      "id": "cloud-computing",
+      "parent": null,
+      "title": "Cloud Computing",
+      "topics": [
+        "Cloud fundamentals",
+        "IaaS",
+        "PaaS",
+        "SaaS",
+        "Virtual machines",
+        "Containers",
+        "Docker",
+        "Kubernetes",
+        "Serverless computing",
+        "Cloud networking",
+        "Cloud storage",
+        "Identity and Access Management",
+        "AWS",
+        "Microsoft Azure",
+        "Google Cloud",
+        "Infrastructure as Code",
+        "Terraform",
+        "Cloud security",
+        "Cloud cost optimization",
+        "Cloud-native architecture"
+      ]
+    },
+    {
+      "id": "computer-vision",
+      "parent": null,
+      "title": "Computer Vision",
+      "topics": [
+        "Digital image processing",
+        "Image preprocessing",
+        "Image augmentation",
+        "Feature extraction",
+        "Image classification",
+        "Object detection",
+        "Image segmentation",
+        "Object tracking",
+        "Pose estimation",
+        "OCR",
+        "Optical flow",
+        "ResNet",
+        "EfficientNet",
+        "YOLO",
+        "Faster R-CNN",
+        "U-Net",
+        "Vision Transformer",
+        "OpenCV",
+        "Vision-language models",
+        "Video analytics"
+      ]
+    },
+    {
+      "id": "data-engineering",
+      "parent": null,
+      "title": "Data Engineering",
+      "topics": [
+        "Data pipelines",
+        "ETL and ELT",
+        "Batch processing",
+        "Stream processing",
+        "Change Data Capture",
+        "Data modeling",
+        "Data warehouse",
+        "Data lake",
+        "Lakehouse",
+        "Medallion architecture",
+        "Apache Spark",
+        "Apache Kafka",
+        "Apache Airflow",
+        "dbt",
+        "Apache Flink",
+        "Data ingestion",
+        "Data orchestration",
+        "Data quality",
+        "Data lineage",
+        "Data governance",
+        "Data contracts",
+        "Pipeline monitoring"
+      ]
+    },
+    {
+      "id": "data-science",
+      "parent": null,
+      "title": "Data Science",
+      "topics": [
+        "Data collection",
+        "Data cleaning",
+        "Exploratory Data Analysis",
+        "Missing values",
+        "Outlier detection",
+        "Feature engineering",
+        "Feature selection",
+        "Data preprocessing",
+        "Data quality",
+        "Imbalanced datasets",
+        "Data leakage",
+        "Statistical analysis",
+        "Business analytics"
+      ]
+    },
+    {
+      "id": "data-visualization",
+      "parent": null,
+      "title": "Data Visualization",
+      "topics": [
+        "Visualization principles",
+        "Matplotlib",
+        "Seaborn",
+        "Plotly",
+        "Statistical visualization",
+        "Interactive dashboards",
+        "Time series visualization",
+        "Geospatial visualization",
+        "Business Intelligence",
+        "Visual storytelling"
+      ]
+    },
+    {
+      "id": "database",
+      "parent": null,
+      "title": "Databases",
+      "topics": [
+        "Relational databases",
+        "SQL",
+        "Database normalization",
+        "Transactions",
+        "ACID",
+        "Indexing",
+        "Query optimization",
+        "PostgreSQL",
+        "MySQL",
+        "SQLite",
+        "MongoDB",
+        "Redis",
+        "NoSQL",
+        "Graph databases",
+        "Vector databases",
+        "Distributed databases",
+        "Database security",
+        "Backup and recovery"
+      ]
+    },
+    {
+      "id": "deep-learning",
+      "parent": null,
+      "title": "Deep Learning",
+      "topics": [
+        "Artificial neurons",
+        "Perceptron",
+        "MLP",
+        "Forward propagation",
+        "Backpropagation",
+        "Activation functions",
+        "Loss functions",
+        "CNN",
+        "RNN",
+        "LSTM",
+        "GRU",
+        "Attention",
+        "Transformer",
+        "Autoencoders",
+        "Weight initialization",
+        "Optimizers",
+        "Regularization",
+        "Batch normalization",
+        "Learning rate scheduling",
+        "Transfer learning",
+        "PyTorch",
+        "TensorFlow",
+        "Keras",
+        "GPU training",
+        "Distributed training"
+      ]
+    },
+    {
+      "id": "devops",
+      "parent": "software-engineering",
+      "title": "Devops",
+      "topics": [
+        "Git",
+        "DevOps",
+        "CI/CD"
+      ]
+    },
+    {
+      "id": "edge-computing",
+      "parent": "specialized",
+      "title": "Edge Computing",
+      "topics": [
+        "Edge Computing"
+      ]
+    },
+    {
+      "id": "frontend",
+      "parent": "software-engineering",
+      "title": "Frontend",
+      "topics": [
+        "Frontend development"
+      ]
+    },
+    {
+      "id": "generative-ai",
+      "parent": null,
+      "title": "Generative AI",
+      "topics": [
+        "Variational Autoencoders",
+        "GAN",
+        "Conditional generation",
+        "Diffusion models",
+        "Latent diffusion",
+        "Multimodal generation",
+        "Image generation",
+        "Image editing",
+        "Generative model evaluation"
+      ]
+    },
+    {
+      "id": "geospatial-data-science",
+      "parent": "specialized",
+      "title": "Geospatial Data Science",
+      "topics": [
+        "Geospatial Data Science"
+      ]
+    },
+    {
+      "id": "graph-machine-learning",
+      "parent": "specialized",
+      "title": "Graph Machine Learning",
+      "topics": [
+        "Graph Machine Learning"
+      ]
+    },
+    {
+      "id": "graph-neural-networks",
+      "parent": "specialized",
+      "title": "Graph Neural Networks",
+      "topics": [
+        "Graph Neural Networks"
+      ]
+    },
+    {
+      "id": "high-performance-computing",
+      "parent": null,
+      "title": "High Performance Computing",
+      "topics": [
+        "CPU architecture",
+        "GPU architecture",
+        "CUDA",
+        "GPU memory management",
+        "Parallel computing",
+        "Multiprocessing",
+        "Distributed training",
+        "Performance profiling",
+        "Memory optimization",
+        "Vectorization"
+      ]
+    },
+    {
+      "id": "llm-agents",
+      "parent": null,
+      "title": "LLM and AI Agents",
+      "topics": [
+        "Large Language Models",
+        "Tokenization",
+        "Embeddings",
+        "Prompt engineering",
+        "Context engineering",
+        "Structured output",
+        "Function calling",
+        "Tool calling",
+        "RAG",
+        "Semantic search",
+        "Hybrid retrieval",
+        "Reranking",
+        "Fine-tuning",
+        "LoRA and QLoRA",
+        "AI Agents",
+        "Agent Skills",
+        "MCP",
+        "Multi-agent systems",
+        "Agent orchestration",
+        "Agent memory",
+        "Agent evaluation",
+        "Hallucination mitigation",
+        "Prompt injection defense",
+        "Context compression"
+      ]
+    },
+    {
+      "id": "machine-learning",
+      "parent": null,
+      "title": "Machine Learning",
+      "topics": [
+        "Supervised learning",
+        "Unsupervised learning",
+        "Semi-supervised learning",
+        "Self-supervised learning",
+        "Linear and logistic regression",
+        "Decision trees",
+        "Random Forest",
+        "Gradient boosting",
+        "XGBoost",
+        "LightGBM",
+        "CatBoost",
+        "SVM",
+        "KNN",
+        "Naive Bayes",
+        "Clustering",
+        "PCA",
+        "Dimensionality reduction",
+        "Ensemble learning",
+        "Hyperparameter optimization",
+        "Cross-validation",
+        "Evaluation metrics"
+      ]
+    },
+    {
+      "id": "mathematics",
+      "parent": null,
+      "title": "Mathematics",
+      "topics": [
+        "Linear algebra",
+        "Calculus",
+        "Multivariable calculus",
+        "Matrix decomposition",
+        "Eigenvalues and eigenvectors",
+        "Numerical methods",
+        "Convex optimization",
+        "Gradient-based optimization",
+        "Information theory",
+        "Graph theory",
+        "Discrete mathematics"
+      ]
+    },
+    {
+      "id": "mlops",
+      "parent": null,
+      "title": "MLOps and LLMOps",
+      "topics": [
+        "Experiment tracking",
+        "MLflow",
+        "DVC",
+        "Dataset versioning",
+        "Model versioning",
+        "Model registry",
+        "Feature stores",
+        "Model serving",
+        "Model monitoring",
+        "Data drift",
+        "Concept drift",
+        "CI/CD for ML",
+        "Automated retraining",
+        "Model evaluation",
+        "LLM observability",
+        "Production inference"
+      ]
+    },
+    {
+      "id": "model-optimization",
+      "parent": null,
+      "title": "Model Optimization",
+      "topics": [
+        "Model pruning",
+        "Quantization",
+        "Knowledge distillation",
+        "Mixed precision",
+        "ONNX",
+        "TensorRT",
+        "Model compression",
+        "Inference optimization",
+        "Edge AI",
+        "Hardware-aware optimization",
+        "Latency and throughput benchmarking"
+      ]
+    },
+    {
+      "id": "multimodal-ai",
+      "parent": "specialized",
+      "title": "Multimodal AI",
+      "topics": [
+        "Multimodal AI"
+      ]
+    },
+    {
+      "id": "nlp",
+      "parent": null,
+      "title": "Natural Language Processing",
+      "topics": [
+        "Text preprocessing",
+        "Tokenization",
+        "Bag of Words",
+        "TF-IDF",
+        "Word embeddings",
+        "Word2Vec",
+        "FastText",
+        "Sequence models",
+        "Attention mechanisms",
+        "BERT",
+        "GPT architectures",
+        "Text classification",
+        "Named Entity Recognition",
+        "Sentiment analysis",
+        "Machine translation",
+        "Text summarization",
+        "Information retrieval"
+      ]
+    },
+    {
+      "id": "operations-research",
+      "parent": "specialized",
+      "title": "Optimization and Operations Research",
+      "topics": [
+        "Optimization and Operations Research"
+      ]
+    },
+    {
+      "id": "probability-statistics",
+      "parent": null,
+      "title": "Probability and Statistics",
+      "topics": [
+        "Probability theory",
+        "Random variables",
+        "Probability distributions",
+        "Descriptive statistics",
+        "Statistical inference",
+        "Hypothesis testing",
+        "Confidence intervals",
+        "Bayesian statistics",
+        "Maximum likelihood estimation",
+        "Regression analysis",
+        "Experimental design",
+        "A/B testing",
+        "Monte Carlo methods"
+      ]
+    },
+    {
+      "id": "programming",
+      "parent": "software-engineering",
+      "title": "Programming",
+      "topics": [
+        "Programming"
+      ]
+    },
+    {
+      "id": "recommender-systems",
+      "parent": "specialized",
+      "title": "Recommender Systems",
+      "topics": [
+        "Recommender Systems"
+      ]
+    },
+    {
+      "id": "reinforcement-learning",
+      "parent": null,
+      "title": "Reinforcement Learning",
+      "topics": [
+        "Markov Decision Process",
+        "Bellman equations",
+        "Dynamic programming",
+        "Monte Carlo learning",
+        "Temporal Difference learning",
+        "SARSA",
+        "Q-Learning",
+        "Deep Q-Network",
+        "Policy Gradient",
+        "Actor-Critic",
+        "A2C and A3C",
+        "PPO",
+        "SAC",
+        "Exploration and exploitation",
+        "Reward design",
+        "Offline reinforcement learning",
+        "Multi-agent reinforcement learning",
+        "Gymnasium"
+      ]
+    },
+    {
+      "id": "research",
+      "parent": null,
+      "title": "Research and Scientific Computing",
+      "topics": [
+        "Research methodology",
+        "Literature review",
+        "Scientific papers",
+        "Experimental design",
+        "Reproducibility",
+        "Ablation studies",
+        "Baseline comparison",
+        "Benchmark design",
+        "Statistical significance",
+        "Research ethics",
+        "Scientific reporting",
+        "NumPy",
+        "SciPy",
+        "Pandas",
+        "Jupyter"
+      ]
+    },
+    {
+      "id": "responsible-ai",
+      "parent": null,
+      "title": "Responsible AI and Security",
+      "topics": [
+        "Explainable AI",
+        "SHAP",
+        "LIME",
+        "Fairness",
+        "Bias detection",
+        "Privacy",
+        "Differential privacy",
+        "Federated learning",
+        "Adversarial robustness",
+        "AI governance",
+        "Model safety",
+        "Data security",
+        "OWASP"
+      ]
+    },
+    {
+      "id": "robotics",
+      "parent": "specialized",
+      "title": "Robotics",
+      "topics": [
+        "Robotics"
+      ]
+    },
+    {
+      "id": "security",
+      "parent": "software-engineering",
+      "title": "Security",
+      "topics": [
+        "Authentication"
+      ]
+    },
+    {
+      "id": "software-engineering",
+      "parent": null,
+      "title": "Software Engineering",
+      "topics": [
+        "Programming",
+        "Software architecture",
+        "Design patterns",
+        "SOLID",
+        "Backend development",
+        "Frontend development",
+        "REST API",
+        "Authentication",
+        "Testing",
+        "Git",
+        "DevOps",
+        "CI/CD",
+        "Debugging",
+        "Troubleshooting"
+      ]
+    },
+    {
+      "id": "specialized",
+      "parent": null,
+      "title": "Additional Specialized Domains",
+      "topics": [
+        "Graph Machine Learning",
+        "Graph Neural Networks",
+        "Recommender Systems",
+        "Causal Inference",
+        "Anomaly Detection",
+        "Survival Analysis",
+        "Geospatial Data Science",
+        "Optimization and Operations Research",
+        "Robotics",
+        "Multimodal AI",
+        "Edge Computing",
+        "Bioinformatics"
+      ]
+    },
+    {
+      "id": "survival-analysis",
+      "parent": "specialized",
+      "title": "Survival Analysis",
+      "topics": [
+        "Survival Analysis"
+      ]
+    },
+    {
+      "id": "testing",
+      "parent": "software-engineering",
+      "title": "Testing",
+      "topics": [
+        "Testing"
+      ]
+    },
+    {
+      "id": "time-series",
+      "parent": null,
+      "title": "Time Series",
+      "topics": [
+        "Time series fundamentals",
+        "Stationarity",
+        "Trend and seasonality",
+        "Autocorrelation",
+        "ACF and PACF",
+        "Moving averages",
+        "Exponential smoothing",
+        "AR",
+        "MA",
+        "ARMA",
+        "ARIMA",
+        "SARIMA",
+        "VAR",
+        "Prophet",
+        "LSTM forecasting",
+        "Transformer forecasting",
+        "Multivariate forecasting",
+        "Anomaly detection",
+        "Backtesting",
+        "Temporal cross-validation",
+        "Forecast evaluation",
+        "Probabilistic forecasting"
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "parent": "software-engineering",
+      "title": "Troubleshooting",
+      "topics": [
+        "Debugging",
+        "Troubleshooting"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "aliases": [
+        "cloud-based data architecture",
+        "Well-Architected Framework"
+      ],
+      "content_sha256": "6b4d3f927fc6536989461e72a31f6cae6a19f2268fceea946d237b653a69aaf2",
+      "difficulty": "intermediate",
+      "domain": "cloud-computing",
+      "environment": [
+        "Cloud workload design review; unversioned conceptual guidance, no service/API compatibility claim"
+      ],
+      "id": "cloud-architecture-review",
+      "last_verified": "2026-12-20",
+      "path": "references/cloud-computing/cloud-architecture-review.md",
+      "prerequisites": [
+        "Basic cloud services",
+        "Workload requirements"
+      ],
+      "promotion_approval": "The user explicitly requested verified representative seed entries in Phase 2 current execution scope.",
+      "related_entries": [
+        "de-idempotent-etl"
+      ],
+      "sections": [
+        "summary",
+        "mechanism",
+        "when-to-use",
+        "evaluation-and-validation",
+        "references"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Six review pillars and maintaining architecture decision context."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Reuse terms not assessed; original paraphrase only. Consult source terms before redistribution.",
+          "title": "Google Cloud Well-Architected Framework",
+          "url": "https://docs.cloud.google.com/architecture/framework",
+          "version": "Unversioned page accessed 2026-12-20"
+        }
+      ],
+      "subdomain": "Architecture review",
+      "summary": "Review a cloud data architecture across operations, security, reliability, performance, cost and sustainability. Capture decisions and workload requirements before selecting services.",
+      "tags": [
+        "cloud",
+        "google-cloud",
+        "architecture",
+        "reliability",
+        "cost"
+      ],
+      "technology_versions": {
+        "google-cloud-framework": [
+          "accessed-2026-12-20"
+        ]
+      },
+      "title": "Cloud data architecture review dimensions",
+      "verification_notes": "Substantive guidance checked against the cited accessible sources on 2026-12-20. Examples and suggested evaluation procedures have not been executed; no performance or task-correctness claim.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "mAP",
+        "AP50",
+        "AP75"
+      ],
+      "content_sha256": "c71a78284863c0e97002f0b692f07bdcd2dc49842013053eee9cc6e9865ef59b",
+      "difficulty": "intermediate",
+      "domain": "computer-vision",
+      "environment": [
+        "COCO-compatible detection annotations and results; evaluator snapshot must be pinned for reproducibility"
+      ],
+      "id": "cv-coco-metrics",
+      "last_verified": "2026-12-20",
+      "path": "references/computer-vision/cv-coco-metrics.md",
+      "prerequisites": [
+        "Bounding boxes",
+        "Precision and recall"
+      ],
+      "promotion_approval": "The user explicitly requested verified representative seed entries in Phase 2 current execution scope.",
+      "related_entries": [
+        "dl-pytorch-cnn"
+      ],
+      "sections": [
+        "summary",
+        "mechanism",
+        "implementation",
+        "common-mistakes",
+        "evaluation-and-validation",
+        "references"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Default IoU and recall thresholds, AP/AR summaries, area ranges and detection limits."
+          ],
+          "kind": "maintainer-source",
+          "reuse": "Repository BSD-style license at https://raw.githubusercontent.com/cocodataset/cocoapi/master/license.txt; original paraphrase, no copied implementation.",
+          "title": "COCO API cocoeval.py",
+          "url": "https://raw.githubusercontent.com/cocodataset/cocoapi/master/PythonAPI/pycocotools/cocoeval.py",
+          "version": "master accessed 2026-12-20; mutable branch, no immutable version claim"
+        }
+      ],
+      "subdomain": "Object detection evaluation",
+      "summary": "COCO detection evaluation reports average precision across IoU thresholds as well as AP50, AP75 and size-specific results. Record the evaluation settings before comparing object detectors.",
+      "tags": [
+        "object-detection",
+        "coco",
+        "average-precision",
+        "iou"
+      ],
+      "technology_versions": {
+        "cocoapi": [
+          "master-accessed-2026-12-20"
+        ]
+      },
+      "title": "COCO object detection evaluation metrics",
+      "verification_notes": "Substantive guidance checked against the cited accessible sources on 2026-12-20. Examples and suggested evaluation procedures have not been executed; no performance or task-correctness claim.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "ETL pipeline",
+        "retry-safe pipeline"
+      ],
+      "content_sha256": "1e464f1f4ce8259b814266cbed267b300fc7b91dc70ecf10cd0a167edfcb5087",
+      "difficulty": "intermediate",
+      "domain": "data-engineering",
+      "environment": [
+        "Airflow 2.10.5 task-design guidance; storage transaction semantics must be checked separately"
+      ],
+      "id": "de-idempotent-etl",
+      "last_verified": "2026-12-20",
+      "path": "references/data-engineering/de-idempotent-etl.md",
+      "prerequisites": [
+        "Batch processing",
+        "Database transactions"
+      ],
+      "promotion_approval": "The user explicitly requested verified representative seed entries in Phase 2 current execution scope.",
+      "related_entries": [
+        "cloud-architecture-review"
+      ],
+      "sections": [
+        "summary",
+        "mechanism",
+        "implementation",
+        "troubleshooting",
+        "evaluation-and-validation",
+        "references"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Retries should preserve outcomes; fixed partitions and UPSERT avoid rerun inconsistency."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Reuse terms not assessed; original paraphrase only. Consult source terms before redistribution.",
+          "title": "Apache Airflow Best Practices",
+          "url": "https://airflow.apache.org/docs/apache-airflow/2.10.5/best-practices.html",
+          "version": "2.10.5"
+        }
+      ],
+      "subdomain": "Batch pipeline reliability",
+      "summary": "Design ETL tasks so rerunning a fixed input partition produces the same intended result. Treat retries as part of normal execution rather than an exceptional path.",
+      "tags": [
+        "etl",
+        "airflow",
+        "idempotency",
+        "batch-processing"
+      ],
+      "technology_versions": {
+        "apache-airflow": [
+          "2.10.5"
+        ]
+      },
+      "title": "Retry-safe ETL tasks with Airflow",
+      "verification_notes": "Substantive guidance checked against the cited accessible sources on 2026-12-20. Examples and suggested evaluation procedures have not been executed; no performance or task-correctness claim.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "convnet",
+        "CUDA OOM",
+        "FashionMNIST CNN"
+      ],
+      "content_sha256": "3305152732b6435386449b7a1ba21bd8edc5fd2cddb3673fcb40314a13d54d0d",
+      "difficulty": "intermediate",
+      "domain": "deep-learning",
+      "environment": [
+        "Python with compatible PyTorch/torchvision installations; CPU or CUDA-capable environment",
+        "Source API scope only; no local training or GPU run"
+      ],
+      "id": "dl-pytorch-cnn",
+      "last_verified": "2026-12-20",
+      "path": "references/deep-learning/dl-pytorch-cnn.md",
+      "prerequisites": [
+        "Tensor shapes",
+        "Supervised classification"
+      ],
+      "promotion_approval": "The user explicitly requested verified representative seed entries in Phase 2 current execution scope.",
+      "related_entries": [
+        "cv-coco-metrics"
+      ],
+      "sections": [
+        "summary",
+        "mechanism",
+        "implementation",
+        "troubleshooting",
+        "evaluation-and-validation",
+        "references"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Convolution consumes NCHW tensors and produces output channels."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Reuse terms not assessed; original paraphrase only. Consult source terms before redistribution.",
+          "title": "PyTorch Conv2d",
+          "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Conv2d.html",
+          "version": "2.9"
+        },
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Classification loss accepts logits and integer class targets."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Reuse terms not assessed; original paraphrase only. Consult source terms before redistribution.",
+          "title": "PyTorch CrossEntropyLoss",
+          "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.CrossEntropyLoss.html",
+          "version": "2.9"
+        },
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Allocated versus reserved memory; empty_cache does not free live tensors."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Reuse terms not assessed; original paraphrase only. Consult source terms before redistribution.",
+          "title": "PyTorch CUDA semantics",
+          "url": "https://docs.pytorch.org/docs/2.9/notes/cuda.html",
+          "version": "2.9"
+        },
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Dataset train flag selects training or test split; transforms convert samples."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Reuse terms not assessed; original paraphrase only. Consult source terms before redistribution.",
+          "title": "Torchvision FashionMNIST",
+          "url": "https://docs.pytorch.org/vision/0.24/generated/torchvision.datasets.FashionMNIST.html",
+          "version": "0.24"
+        }
+      ],
+      "subdomain": "CNN training",
+      "summary": "Use a CNN with explicit tensor shapes and class logits for image classification. Inspect allocated versus reserved CUDA memory when diagnosing GPU out-of-memory errors. FashionMNIST is a small teaching dataset for this workflow.",
+      "tags": [
+        "cnn",
+        "pytorch",
+        "gpu",
+        "cuda",
+        "fashionmnist",
+        "out-of-memory"
+      ],
+      "technology_versions": {
+        "pytorch": [
+          "2.9"
+        ],
+        "torchvision": [
+          "0.24"
+        ]
+      },
+      "title": "PyTorch CNN classification and CUDA memory checks",
+      "verification_notes": "Substantive guidance checked against the cited accessible sources on 2026-12-20. Examples and suggested evaluation procedures have not been executed; no performance or task-correctness claim.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "Proximal Policy Optimization",
+        "Deep Q-Network"
+      ],
+      "content_sha256": "eda71145aec59d08230c383ec4df1b519d5d3bef9d4e33df51dd13bbb444b5cc",
+      "difficulty": "intermediate",
+      "domain": "reinforcement-learning",
+      "environment": [
+        "Conceptual comparison of the cited original formulations; no framework/version guarantee"
+      ],
+      "id": "rl-ppo-dqn",
+      "last_verified": "2026-12-20",
+      "path": "references/reinforcement-learning/rl-ppo-dqn.md",
+      "prerequisites": [
+        "Markov decision processes",
+        "Expected return",
+        "Gradient optimization"
+      ],
+      "promotion_approval": "The user explicitly requested verified representative seed entries in Phase 2 current execution scope.",
+      "related_entries": [
+        "dl-pytorch-cnn"
+      ],
+      "sections": [
+        "summary",
+        "mathematical-foundations",
+        "when-to-use",
+        "common-mistakes",
+        "evaluation-and-validation",
+        "references"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Clipped probability-ratio surrogate; collect policy rollouts then optimize over minibatches."
+          ],
+          "kind": "original-research-preprint",
+          "reuse": "arXiv preprint; original summary only, no paper redistribution.",
+          "title": "Proximal Policy Optimization Algorithms",
+          "url": "https://arxiv.org/pdf/1707.06347",
+          "version": "arXiv:1707.06347v2 (2017)"
+        },
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Q-learning with experience replay and discrete Atari action values."
+          ],
+          "kind": "original-research-preprint",
+          "reuse": "arXiv workshop preprint; original summary only, no paper redistribution.",
+          "title": "Playing Atari with Deep Reinforcement Learning",
+          "url": "https://arxiv.org/pdf/1312.5602",
+          "version": "arXiv:1312.5602v1 (2013)"
+        }
+      ],
+      "subdomain": "Policy and value learning",
+      "summary": "PPO optimizes a policy using recent rollouts and a clipped surrogate objective. DQN estimates action values with replayed experience. Select by action-space requirements and data collection constraints, not a universal performance ranking.",
+      "tags": [
+        "ppo",
+        "dqn",
+        "policy-gradient",
+        "q-learning"
+      ],
+      "technology_versions": {},
+      "title": "PPO and DQN algorithm selection",
+      "verification_notes": "Substantive guidance checked against the cited accessible sources on 2026-12-20. Examples and suggested evaluation procedures have not been executed; no performance or task-correctness claim.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "TimeSeriesSplit",
+        "time series forecasting"
+      ],
+      "content_sha256": "1b23e3a367d5e1eca769c0ad2d45615bc992c81b84c6d6ae80088c6ce8d17412",
+      "difficulty": "intermediate",
+      "domain": "time-series",
+      "environment": [
+        "Fixed-interval time-ordered observations; scikit-learn 1.6.1 API scope"
+      ],
+      "id": "ts-temporal-validation",
+      "last_verified": "2026-12-20",
+      "path": "references/time-series/ts-temporal-validation.md",
+      "prerequisites": [
+        "Train/test evaluation",
+        "Time-ordered observations"
+      ],
+      "promotion_approval": "The user explicitly requested verified representative seed entries in Phase 2 current execution scope.",
+      "related_entries": [],
+      "sections": [
+        "summary",
+        "mechanism",
+        "implementation",
+        "common-mistakes",
+        "evaluation-and-validation",
+        "references"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Ordered expanding train folds, optional gap and test_size for fixed-interval observations."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Reuse terms not assessed; original paraphrase only. Consult source terms before redistribution.",
+          "title": "scikit-learn TimeSeriesSplit",
+          "url": "https://scikit-learn.org/1.6/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+          "version": "1.6.1"
+        },
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Fit preprocessing only on training data; pipelines reduce leakage risks."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Reuse terms not assessed; original paraphrase only. Consult source terms before redistribution.",
+          "title": "scikit-learn Common pitfalls",
+          "url": "https://scikit-learn.org/1.6/common_pitfalls.html",
+          "version": "1.6.1"
+        }
+      ],
+      "subdomain": "Forecast evaluation",
+      "summary": "Evaluate forecasting with ordered splits rather than shuffled observations. Fit preprocessing within each training fold to prevent data leakage, and keep future observations out of model fitting.",
+      "tags": [
+        "forecasting",
+        "temporal-cross-validation",
+        "data-leakage",
+        "backtesting"
+      ],
+      "technology_versions": {
+        "scikit-learn": [
+          "1.6.1"
+        ]
+      },
+      "title": "Temporal validation and data leakage prevention",
+      "verification_notes": "Substantive guidance checked against the cited accessible sources on 2026-12-20. Examples and suggested evaluation procedures have not been executed; no performance or task-correctness claim.",
+      "verification_status": "verified"
+    }
+  ],
+  "schema_version": 1
+}

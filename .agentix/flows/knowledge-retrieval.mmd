@@ -1,0 +1,17 @@
+flowchart TD
+    T[Identify task and applicable versions]
+    D[Route through domain index]
+    S[Search catalog and rank]
+    M[Read metadata or summary]
+    L[Load selected section if needed]
+    V[Check sources and version scope]
+    A[Apply reference guidance then validate task]
+    G[If insufficient identify gap and consult primary sources]
+    T --> D
+    D --> S
+    S --> M
+    M --> L
+    L --> V
+    V --> A
+    S --> G
+    V --> G

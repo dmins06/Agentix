@@ -1,0 +1,22 @@
+flowchart TD
+    S[Activate diminn-workflow]
+    I[Read .agentix/INDEX.md]
+    C[Recover context state and handoff]
+    G[Manually inspect Git freshness including untracked files]
+    F[Select relevant flow and mapped source files]
+    K[Retrieve relevant knowledge or report gap]
+    D[Design and implement authorized task]
+    U[Feature checkpoint: update affected maps and decisions]
+    V[Test review diff and validate]
+    H[Synchronize documentation state and handoff]
+    P[Prepare Conventional Commit for approval]
+    S --> I
+    I --> C
+    C --> G
+    G --> F
+    F --> K
+    K --> D
+    D --> U
+    U --> V
+    V --> H
+    H --> P

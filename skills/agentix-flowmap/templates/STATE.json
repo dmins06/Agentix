@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "project": null,
+  "phase": "uninitialized",
+  "updated_at": null,
+  "git_baseline": null,
+  "freshness": "unverified",
+  "review_scope": "Template only; no project inspected.",
+  "implemented": [],
+  "planned": [],
+  "validation": {
+    "status": "not-run",
+    "commands": [],
+    "limitations": []
+  }
+}

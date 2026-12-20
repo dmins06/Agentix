@@ -1,0 +1,12 @@
+flowchart TD
+    T[Read taxonomy and metadata schema]
+    E[Parse entry frontmatter and sections]
+    V[Validate paths IDs domains and related entries]
+    C[Sort records and derive summaries and digests]
+    A[Generate catalog INDEX and COVERAGE]
+    M[Write changed artifacts or check for staleness]
+    T --> E
+    E --> V
+    V --> C
+    C --> A
+    A --> M

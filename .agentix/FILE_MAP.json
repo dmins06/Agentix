@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "project": "Agentix",
+  "modules": [
+    {
+      "id": "core-workflow",
+      "summary": "Preserved Diminn development lifecycle instructions.",
+      "paths": [
+        "skills/diminn-workflow/SKILL.md"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "knowledge",
+      "summary": "Taxonomy, metadata contract, template and generated catalog/index/coverage.",
+      "paths": [
+        "skills/agentix-knowledge/COVERAGE.md",
+        "skills/agentix-knowledge/INDEX.md",
+        "skills/agentix-knowledge/SKILL.md",
+        "skills/agentix-knowledge/catalog.json",
+        "skills/agentix-knowledge/references/README.md",
+        "skills/agentix-knowledge/schemas/knowledge.schema.json",
+        "skills/agentix-knowledge/taxonomy.json",
+        "skills/agentix-knowledge/templates/knowledge-entry.md"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "flowmap",
+      "summary": "Manual project-map maintenance contract and reusable templates.",
+      "paths": [
+        "skills/agentix-flowmap/SKILL.md",
+        "skills/agentix-flowmap/references/map-contract.md",
+        "skills/agentix-flowmap/templates/ARCHITECTURE.mmd",
+        "skills/agentix-flowmap/templates/DECISIONS.md",
+        "skills/agentix-flowmap/templates/FILE_MAP.json",
+        "skills/agentix-flowmap/templates/HANDOFF.md",
+        "skills/agentix-flowmap/templates/INDEX.md",
+        "skills/agentix-flowmap/templates/PROJECT_CONTEXT.md",
+        "skills/agentix-flowmap/templates/STATE.json"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "documentation",
+      "summary": "Project purpose, integration checkpoints, setup, validation and roadmap.",
+      "paths": [
+        "README.md",
+        "AI_USAGE.md",
+        "CONTRIBUTING.md",
+        "CHANGELOG.md",
+        ".gitignore",
+        "docs/architecture/agentix.mmd",
+        "docs/architecture/knowledge-library.md",
+        "docs/architecture/lifecycle.md",
+        "docs/architecture/overview.md",
+        "docs/architecture/workflow-import.md",
+        "docs/evaluation/knowledge-retrieval.md",
+        "docs/evaluation/retrieval-results.json",
+        "docs/guides/installation.md",
+        "docs/guides/knowledge-search.md",
+        "docs/guides/usage.md",
+        "docs/guides/validation.md",
+        "docs/phase-2-report.md",
+        "docs/roadmap.md"
+      ],
+      "depends_on": [
+        "core-workflow",
+        "knowledge",
+        "flowmap"
+      ]
+    },
+    {
+      "id": "project-map",
+      "summary": "Agentix context, architecture, source navigation and session continuity.",
+      "paths": [
+        ".agentix/ARCHITECTURE.mmd",
+        ".agentix/DECISIONS.md",
+        ".agentix/FILE_MAP.json",
+        ".agentix/HANDOFF.md",
+        ".agentix/INDEX.md",
+        ".agentix/PROJECT_CONTEXT.md",
+        ".agentix/STATE.json",
+        ".agentix/flows/catalog-generation.mmd",
+        ".agentix/flows/context-recovery.mmd",
+        ".agentix/flows/knowledge-ingestion.mmd",
+        ".agentix/flows/knowledge-retrieval.mmd",
+        ".agentix/flows/search-engine.mmd",
+        ".agentix/flows/session-lifecycle.mmd",
+        ".agentix/flows/source-verification.mmd"
+      ],
+      "depends_on": [
+        "core-workflow",
+        "knowledge",
+        "knowledge-engine",
+        "knowledge-sources",
+        "flowmap",
+        "documentation"
+      ]
+    },
+    {
+      "id": "validation",
+      "summary": "Static scaffold validation, knowledge/integration tests and retrieval-only evaluation runner.",
+      "paths": [
+        "scripts/benchmark_knowledge.py",
+        "scripts/validate_scaffold.py",
+        "tests/integration/test_knowledge_lifecycle.py",
+        "tests/integration/test_scaffold.py",
+        "tests/knowledge/scenarios.json",
+        "tests/knowledge/test_benchmark.py",
+        "tests/knowledge/test_knowledge.py"
+      ],
+      "depends_on": [
+        "documentation",
+        "knowledge",
+        "knowledge-engine",
+        "knowledge-sources",
+        "flowmap",
+        "project-map"
+      ]
+    },
+    {
+      "id": "knowledge-sources",
+      "summary": "Six source-checked representative entries with explicit version and execution limits.",
+      "paths": [
+        "skills/agentix-knowledge/references/cloud-computing/cloud-architecture-review.md",
+        "skills/agentix-knowledge/references/computer-vision/cv-coco-metrics.md",
+        "skills/agentix-knowledge/references/data-engineering/de-idempotent-etl.md",
+        "skills/agentix-knowledge/references/deep-learning/dl-pytorch-cnn.md",
+        "skills/agentix-knowledge/references/reinforcement-learning/rl-ppo-dqn.md",
+        "skills/agentix-knowledge/references/time-series/ts-temporal-validation.md"
+      ],
+      "depends_on": [
+        "knowledge"
+      ]
+    },
+    {
+      "id": "knowledge-engine",
+      "summary": "Entry parsing/validation, deterministic generation, lexical search and selective loading.",
+      "paths": [
+        "skills/agentix-knowledge/scripts/common.py",
+        "skills/agentix-knowledge/scripts/index.py",
+        "skills/agentix-knowledge/scripts/search.py",
+        "skills/agentix-knowledge/scripts/validate.py"
+      ],
+      "depends_on": [
+        "knowledge",
+        "knowledge-sources"
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "id": "session-lifecycle",
+      "path": ".agentix/flows/session-lifecycle.mmd",
+      "modules": [
+        "core-workflow",
+        "knowledge",
+        "flowmap",
+        "project-map",
+        "validation"
+      ]
+    },
+    {
+      "id": "catalog-generation",
+      "path": ".agentix/flows/catalog-generation.mmd",
+      "modules": [
+        "core-workflow",
+        "knowledge",
+        "knowledge-engine",
+        "knowledge-sources",
+        "project-map",
+        "validation"
+      ]
+    },
+    {
+      "id": "context-recovery",
+      "path": ".agentix/flows/context-recovery.mmd",
+      "modules": [
+        "core-workflow",
+        "knowledge",
+        "knowledge-engine",
+        "knowledge-sources",
+        "project-map",
+        "validation"
+      ]
+    },
+    {
+      "id": "knowledge-ingestion",
+      "path": ".agentix/flows/knowledge-ingestion.mmd",
+      "modules": [
+        "core-workflow",
+        "knowledge",
+        "knowledge-engine",
+        "knowledge-sources",
+        "project-map",
+        "validation"
+      ]
+    },
+    {
+      "id": "knowledge-retrieval",
+      "path": ".agentix/flows/knowledge-retrieval.mmd",
+      "modules": [
+        "core-workflow",
+        "knowledge",
+        "knowledge-engine",
+        "knowledge-sources",
+        "project-map",
+        "validation"
+      ]
+    },
+    {
+      "id": "search-engine",
+      "path": ".agentix/flows/search-engine.mmd",
+      "modules": [
+        "core-workflow",
+        "knowledge",
+        "knowledge-engine",
+        "knowledge-sources",
+        "project-map",
+        "validation"
+      ]
+    },
+    {
+      "id": "source-verification",
+      "path": ".agentix/flows/source-verification.mmd",
+      "modules": [
+        "core-workflow",
+        "knowledge",
+        "knowledge-engine",
+        "knowledge-sources",
+        "project-map",
+        "validation"
+      ]
+    }
+  ]
+}

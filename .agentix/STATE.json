@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "project": "Agentix",
+  "phase": "Phase 2.1–2.2 — Knowledge architecture and local search completed",
+  "updated_at": "2026-12-20",
+  "git_baseline": null,
+  "freshness": "unverified",
+  "review_scope": "Manual synchronization of Phase 2 contracts, engines, seed sources, tests, evaluation and affected maps. Unborn Git branch; no automatic freshness guarantee.",
+  "implemented": [
+    "Unmodified Diminn workflow v1.2 and Phase 1 scaffold",
+    "44-node taxonomy covering 23 requested groups and preserved legacy domains",
+    "Knowledge metadata schema, draft template and source/promotion policy",
+    "Six source-checked seed entries and generated catalog/index/coverage",
+    "Standard-library deterministic search, filters and selective byte-bounded retrieval",
+    "Knowledge validation, 28 knowledge tests and 12 integration tests",
+    "Ten-scenario retrieval-only benchmark with actual results and coverage gaps",
+    "Manual FlowMap lifecycle and six new knowledge/context feature diagrams"
+  ],
+  "planned": [
+    "Phase 2.3–2.9: mathematics/statistics and broader AI/infrastructure/research content",
+    "Phase 2.10: comprehensive source audit, held-out queries and controlled agent evaluation",
+    "Runtime execution of seed examples and end-to-end tasks",
+    "Automatic FlowMap Git freshness and incremental synchronization",
+    "Live Antigravity lifecycle integration"
+  ],
+  "validation": {
+    "status": "passed",
+    "commands": [
+      "python3 scripts/validate_scaffold.py",
+      "python3 skills/agentix-knowledge/scripts/validate.py",
+      "python3 skills/agentix-knowledge/scripts/index.py --check",
+      "python3 -m unittest discover -s tests/knowledge -v",
+      "python3 -m unittest discover -s tests/integration -v",
+      "python3 scripts/benchmark_knowledge.py --output docs/evaluation/retrieval-results.json"
+    ],
+    "limitations": [
+      "No full Mermaid rendering or live Antigravity integration",
+      "No automatic FlowMap freshness verification; Git baseline null",
+      "Only Python 3.13.15 tested",
+      "Seed examples and end-to-end tasks not executed",
+      "Retrieval benchmark is in-sample; task correctness, agent comparison and token savings unmeasured",
+      "Human acceptance pending"
+    ]
+  }
+}

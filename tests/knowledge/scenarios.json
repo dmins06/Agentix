@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "judgment_policy": "Manually authored relevance sets for direct supporting seed knowledge, not complete task solutions. Empty sets identify known coverage gaps. This is an in-sample smoke benchmark, not held-out generalization.",
+  "scenarios": [
+    {
+      "id": "fashionmnist-cnn",
+      "query": "Train a CNN on FashionMNIST using PyTorch",
+      "relevant_ids": [
+        "dl-pytorch-cnn"
+      ],
+      "coverage": "Partial: shapes, loss and dataset API; no complete training recipe."
+    },
+    {
+      "id": "cuda-oom",
+      "query": "Diagnose CUDA out-of-memory errors",
+      "relevant_ids": [
+        "dl-pytorch-cnn"
+      ],
+      "coverage": "Partial: allocator diagnostics; no universal OOM remedy."
+    },
+    {
+      "id": "ppo-dqn",
+      "query": "Compare PPO and DQN",
+      "relevant_ids": [
+        "rl-ppo-dqn"
+      ],
+      "coverage": "Conceptual comparison; no experiment."
+    },
+    {
+      "id": "forecast-pipeline",
+      "query": "Build a Time Series forecasting pipeline",
+      "relevant_ids": [
+        "ts-temporal-validation"
+      ],
+      "coverage": "Partial: evaluation split design; no forecasting model."
+    },
+    {
+      "id": "detection-metrics",
+      "query": "Select object detection evaluation metrics",
+      "relevant_ids": [
+        "cv-coco-metrics"
+      ],
+      "coverage": "COCO metric definitions and settings."
+    },
+    {
+      "id": "etl-pipeline",
+      "query": "Build an ETL pipeline",
+      "relevant_ids": [
+        "de-idempotent-etl"
+      ],
+      "coverage": "Partial: retry-safe task design; no runnable DAG."
+    },
+    {
+      "id": "cloud-data",
+      "query": "Design a cloud-based data architecture",
+      "relevant_ids": [
+        "cloud-architecture-review"
+      ],
+      "coverage": "Partial: review dimensions; no service deployment design."
+    },
+    {
+      "id": "sql-query",
+      "query": "Optimize a SQL query",
+      "relevant_ids": [],
+      "coverage": "Coverage gap: no SQL optimization entry."
+    },
+    {
+      "id": "data-leakage",
+      "query": "Detect data leakage",
+      "relevant_ids": [
+        "ts-temporal-validation"
+      ],
+      "coverage": "Partial: temporal/preprocessing leakage only."
+    },
+    {
+      "id": "model-monitoring",
+      "query": "Deploy and monitor an ML model",
+      "relevant_ids": [],
+      "coverage": "Coverage gap: no model serving/monitoring entry."
+    }
+  ]
+}

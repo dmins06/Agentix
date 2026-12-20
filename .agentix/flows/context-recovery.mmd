@@ -1,0 +1,12 @@
+flowchart TD
+    W[Activate core workflow]
+    I[Read project index state and handoff]
+    G[Inspect Git including untracked files]
+    F[Select relevant feature flow and mapped sources]
+    K[Validate knowledge catalog and retrieve selectively]
+    R[Resume task from source evidence]
+    W --> I
+    I --> G
+    G --> F
+    F --> K
+    K --> R
