@@ -1,0 +1,16 @@
+flowchart TD
+    S[Review source sections and version scope]
+    A[Author entry and explicit local example]
+    C[Run CPU assertions and regression suites]
+    G[Run requested CUDA subset with explicit device selection]
+    V[Validate metadata related IDs and deterministic catalog]
+    R[Compare baseline and expanded retrieval with fixed budgets]
+    E[Record counts failures limits and source runtime evidence]
+    M[Manually synchronize maps and handoff]
+    S --> A
+    A --> C
+    C --> G
+    G --> V
+    V --> R
+    R --> E
+    E --> M

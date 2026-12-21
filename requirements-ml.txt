@@ -1,0 +1,5 @@
+# Optional ML/DL examples only; retrieval remains standard-library-only.
+# Install the selected official CPU or CUDA wheel first; ==2.9.1 accepts its local build suffix.
+-r requirements-numerical.txt
+scikit-learn==1.9.0
+torch==2.9.1

@@ -1,0 +1,835 @@
+{
+  "scope": "Manual source review and authored CPU examples; not independent human acceptance.",
+  "entries": [
+    {
+      "id": "ml-learning-foundations",
+      "batch": "A",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-learning-foundations.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/learning_curve.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/learning_curve.html",
+          "accessed_at": "2026-12-21",
+          "title": "3.5. Validation curves: plotting scores to evaluate models — scikit-learn 1.9.1 documentation",
+          "sha256": "a5f117310b962ba6d84346ea250b6c3dcd3ae31c5a207a01059708f6f5db78ef",
+          "section": "Bias/variance introduction; validation and learning curves",
+          "claims": [
+            "Capacity, training/validation gaps and held-out evaluation."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://scikit-learn.org/1.9/modules/semi_supervised.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/semi_supervised.html",
+          "accessed_at": "2026-12-21",
+          "title": "1.14. Semi-supervised learning — scikit-learn 1.9.1 documentation",
+          "sha256": "44184071fab4d22831ca33d2bf24b17fab9d2dce58e7d9a9a731ca6dbc7b73cf",
+          "section": "Definition and assumptions",
+          "claims": [
+            "Labeled and unlabeled training observations and additional distribution assumptions."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-preprocessing-missing",
+      "batch": "A",
+      "path": "skills/agentix-knowledge/references/data-science/ml-preprocessing-missing.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/impute.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/impute.html",
+          "accessed_at": "2026-12-21",
+          "title": "8.4. Imputation of missing values — scikit-learn 1.9.1 documentation",
+          "sha256": "3594b679cb922fea8e048773766b24d76aa27bd55b90360c2817a3ebd22f94c5",
+          "section": "Univariate versus multivariate imputation; SimpleImputer",
+          "claims": [
+            "Training column statistics, indicator handling and missing-value strategies."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-feature-engineering",
+      "batch": "A",
+      "path": "skills/agentix-knowledge/references/data-science/ml-feature-engineering.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/preprocessing.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/preprocessing.html",
+          "accessed_at": "2026-12-21",
+          "title": "8.3. Preprocessing data — scikit-learn 1.9.1 documentation",
+          "sha256": "efe09a2fc1ff719716078e77cebc0620abe3a1d899f51ee0c90eb60660915c89",
+          "section": "Standardization; encoding categorical features",
+          "claims": [
+            "Training scaling, constant features, sparse centering and unknown categories."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-leakage-pipelines",
+      "batch": "A",
+      "path": "skills/agentix-knowledge/references/data-science/ml-leakage-pipelines.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/common_pitfalls.html",
+          "resolved_url": "https://scikit-learn.org/1.9/common_pitfalls.html",
+          "accessed_at": "2026-12-21",
+          "title": "12. Common pitfalls and recommended practices — scikit-learn 1.9.1 documentation",
+          "sha256": "21fac11c181ab35624dcf8673f0475d403d4f6ecf0f9bead01a573d7642b515c",
+          "section": "Data leakage; inconsistent preprocessing; controlling randomness",
+          "claims": [
+            "Fit transformations only on training data; pipeline and reproducibility boundaries."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-linear-logistic",
+      "batch": "B",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-linear-logistic.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/linear_model.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/linear_model.html",
+          "accessed_at": "2026-12-21",
+          "title": "1.1. Linear Models — scikit-learn 1.9.1 documentation",
+          "sha256": "d2bae900261ac8f09f2f8f4ef7f785fbe20da6e1120fbbb20a316e59443ac318",
+          "section": "Ordinary least squares, ridge and binary logistic regression",
+          "claims": [
+            "Least-squares and penalized objectives, sigmoid probability, solver conventions."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-svm-kernels",
+      "batch": "B",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-svm-kernels.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/svm.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/svm.html",
+          "accessed_at": "2026-12-21",
+          "title": "1.4. Support Vector Machines — scikit-learn 1.9.1 documentation",
+          "sha256": "ef27e1e0b55ce44bd1394e8a1bbb327c97e89706a638179ea96dcd36dbebaf59",
+          "section": "Classification, kernels and mathematical formulation",
+          "claims": [
+            "Margin tradeoff, RBF parameters, support vectors and scaling considerations."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-nearest-neighbors",
+      "batch": "B",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-nearest-neighbors.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/neighbors.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/neighbors.html",
+          "accessed_at": "2026-12-21",
+          "title": "1.6. Nearest Neighbors — scikit-learn 1.9.1 documentation",
+          "sha256": "89af31c01be868cd7114e82c98fad2b1ca8ec90d7eee7d31fa6fa868acef35fb",
+          "section": "Nearest-neighbor classification, regression and algorithms",
+          "claims": [
+            "Voting, averaging, distance weighting and dimensionality limitations."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-naive-bayes",
+      "batch": "B",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-naive-bayes.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/naive_bayes.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/naive_bayes.html",
+          "accessed_at": "2026-12-21",
+          "title": "1.9. Naive Bayes — scikit-learn 1.9.1 documentation",
+          "sha256": "9317628a279a42f01e28fd01a028096062b122df83636c6a5010a6c40d8b0cf5",
+          "section": "Conditional independence; Gaussian, multinomial and Bernoulli variants",
+          "claims": [
+            "Bayes scoring, smoothed count estimates and probability limitations."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-decision-trees",
+      "batch": "C",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-decision-trees.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/tree.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/tree.html",
+          "accessed_at": "2026-12-21",
+          "title": "1.10. Decision Trees — scikit-learn 1.9.1 documentation",
+          "sha256": "806ad55445439aadb063d2a9b4f71f3c36f4e1d370dc572c459b4187ceef2c8b",
+          "section": "Mathematical formulation; classification criteria; pruning",
+          "claims": [
+            "Weighted impurity splits and greedy tree complexity."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-random-forest",
+      "batch": "C",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-random-forest.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/ensemble.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/ensemble.html",
+          "accessed_at": "2026-12-21",
+          "title": "1.11. Ensembles: Gradient boosting, random forests, bagging, voting, stacking — scikit-learn 1.9.1 documentation",
+          "sha256": "5380619b99561557cb7de75559bf43fa63add3654b750fd1d6175d70ddcd170d",
+          "section": "Random forests; parameters; importance evaluation",
+          "claims": [
+            "Bootstrap and feature randomness; averaged class probabilities; importance caveats."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-bagging",
+      "batch": "C",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-bagging.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/ensemble.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/ensemble.html",
+          "accessed_at": "2026-12-21",
+          "title": "1.11. Ensembles: Gradient boosting, random forests, bagging, voting, stacking — scikit-learn 1.9.1 documentation",
+          "sha256": "5380619b99561557cb7de75559bf43fa63add3654b750fd1d6175d70ddcd170d",
+          "section": "Bagging meta-estimator",
+          "claims": [
+            "Bootstrap aggregation, sampling variants and base-estimator tradeoffs."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-gradient-boosting",
+      "batch": "C",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-gradient-boosting.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/ensemble.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/ensemble.html",
+          "accessed_at": "2026-12-21",
+          "title": "1.11. Ensembles: Gradient boosting, random forests, bagging, voting, stacking — scikit-learn 1.9.1 documentation",
+          "sha256": "5380619b99561557cb7de75559bf43fa63add3654b750fd1d6175d70ddcd170d",
+          "section": "Gradient-boosted trees; histogram-based gradient boosting",
+          "claims": [
+            "Sequential loss fitting, shrinkage and binning."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://xgboost.readthedocs.io/en/stable/tutorials/model.html",
+          "resolved_url": "https://xgboost.readthedocs.io/en/stable/tutorials/model.html",
+          "accessed_at": "2026-12-21",
+          "title": "Introduction to Boosted Trees — xgboost 3.4.2 documentation",
+          "sha256": "41df49ee73795ae3c6b1f171ad5871a320e8e6e4d7997e4423f97e303ab12c11",
+          "section": "Additive training; structure score",
+          "claims": [
+            "Second-order leaf objective and regularized leaf weight."
+          ],
+          "version": "3.4.2 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-clustering",
+      "batch": "D",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-clustering.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/clustering.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/clustering.html",
+          "accessed_at": "2026-12-21",
+          "title": "2.3. Clustering — scikit-learn 1.9.1 documentation",
+          "sha256": "3c8d5481d8092e86fe47ff269e134510dedd006360aeaf30b9b982c91a01de1c",
+          "section": "K-means; hierarchical clustering; DBSCAN",
+          "claims": [
+            "Centroid objective, linkage, density parameters and permutation-invariant evaluation."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-pca-workflow",
+      "batch": "D",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-pca-workflow.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/decomposition.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/decomposition.html",
+          "accessed_at": "2026-12-21",
+          "title": "2.5. Decomposing signals in components (matrix factorization problems) — scikit-learn 1.9.1 documentation",
+          "sha256": "67c884245c98c733e3c2aa058b3e9994177d2f9b3477d3128af684db636a966b",
+          "section": "Exact PCA; incremental and randomized PCA; truncated SVD",
+          "claims": [
+            "Centering versus scaling, projection, whitening and sparse alternatives."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-anomaly-detection",
+      "batch": "D",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-anomaly-detection.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/outlier_detection.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/outlier_detection.html",
+          "accessed_at": "2026-12-21",
+          "title": "2.7. Novelty and Outlier Detection — scikit-learn 1.9.1 documentation",
+          "sha256": "310cf68b93b0f8ca04e520418be50877b837ea945a346013953750528ce122ca",
+          "section": "Novelty versus outlier detection; Isolation Forest; LOF warning",
+          "claims": [
+            "Score/threshold separation, isolation paths and novelty API boundaries."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-classification-metrics",
+      "batch": "E",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-classification-metrics.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/model_evaluation.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/model_evaluation.html",
+          "accessed_at": "2026-12-21",
+          "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+          "sha256": "7e740e140ba75771bb1c7de132babfd958c277b5529d187e7ba744e69729120c",
+          "section": "Classification metrics: confusion matrix, precision/recall, ROC",
+          "claims": [
+            "Metric denominators, class aggregation and score/decision distinctions."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-regression-metrics",
+      "batch": "E",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-regression-metrics.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/model_evaluation.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/model_evaluation.html",
+          "accessed_at": "2026-12-21",
+          "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+          "sha256": "7e740e140ba75771bb1c7de132babfd958c277b5529d187e7ba744e69729120c",
+          "section": "Regression metrics: R-squared, MAE, MSE, percentage error",
+          "claims": [
+            "Loss definitions, target functionals and constant-target limitations."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-cross-validation",
+      "batch": "E",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-cross-validation.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/cross_validation.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/cross_validation.html",
+          "accessed_at": "2026-12-21",
+          "title": "3.1. Cross-validation: evaluating estimator performance — scikit-learn 1.9.1 documentation",
+          "sha256": "78d7587fa92ba3b3e480c9d841b50fedc14ac29d571ccb319d4068235154f0e2",
+          "section": "Group and temporal validation; held-out evaluation",
+          "claims": [
+            "Independence-aware folds and held-out performance."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://scikit-learn.org/1.9/modules/grid_search.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/grid_search.html",
+          "accessed_at": "2026-12-21",
+          "title": "3.2. Tuning the hyper-parameters of an estimator — scikit-learn 1.9.1 documentation",
+          "sha256": "eef80a6e882246526b64e889148df33a762008953683036bfc29a7e333861aa7",
+          "section": "Grid/randomized search; model development and evaluation",
+          "claims": [
+            "Parameter search, selection bias and nested evaluation."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "ml-imbalance-calibration",
+      "batch": "E",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-imbalance-calibration.md",
+      "sources": [
+        {
+          "url": "https://scikit-learn.org/1.9/modules/calibration.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/calibration.html",
+          "accessed_at": "2026-12-21",
+          "title": "1.16. Probability calibration — scikit-learn 1.9.1 documentation",
+          "sha256": "00860ac6c19e425758b76adf27721d343ad3d5cbc72f865da7a9fe1aa32b9864",
+          "section": "Calibration curves; disjoint calibration; sigmoid/isotonic methods",
+          "claims": [
+            "Reliability diagrams, probability scoring limitations and calibration data separation."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://scikit-learn.org/1.9/modules/model_evaluation.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/model_evaluation.html",
+          "accessed_at": "2026-12-21",
+          "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+          "sha256": "7e740e140ba75771bb1c7de132babfd958c277b5529d187e7ba744e69729120c",
+          "section": "Balanced accuracy and classification scoring",
+          "claims": [
+            "Imbalanced-class evaluation and explicit metric interpretation."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.utils.class_weight.compute_class_weight.html",
+          "resolved_url": "https://scikit-learn.org/1.9/modules/generated/sklearn.utils.class_weight.compute_class_weight.html",
+          "accessed_at": "2026-12-21",
+          "title": "compute_class_weight — scikit-learn 1.9.1 documentation",
+          "sha256": "04fd917ac1b9e0d332b508c64d26903aceec0549442d86e4cf282425c9cd8465",
+          "section": "Balanced formula",
+          "claims": [
+            "Balanced class weights and class-count denominator."
+          ],
+          "version": "1.9.1 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "dl-mlp-backprop",
+      "batch": "F",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-mlp-backprop.md",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Linear.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Linear.html",
+          "accessed_at": "2026-12-21",
+          "title": "Linear — PyTorch 2.9 documentation",
+          "sha256": "754bb35dac03d42b24a9c8a16775b8d1016bc8f267eabc99efd15558c653f355",
+          "section": "Affine definition and weight/input shapes",
+          "claims": [
+            "Linear layer orientation and shape contract."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/notes/autograd.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/notes/autograd.html",
+          "accessed_at": "2026-12-21",
+          "title": "Autograd mechanics — PyTorch 2.9 documentation",
+          "sha256": "79ce20408fb713a499e6559a6a095d7bc72bf1ad6c4f86be8f5c97c319db1e85",
+          "section": "Reverse graph and gradient accumulation",
+          "claims": [
+            "Executed computation graph and reverse chain rule."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "dl-convolution",
+      "batch": "F",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-convolution.md",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.MaxPool2d.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.MaxPool2d.html",
+          "accessed_at": "2026-12-21",
+          "title": "MaxPool2d — PyTorch 2.9 documentation",
+          "sha256": "50a562098ef0ba971825a4f80bfbaae81f27f0cd166a575854aa8c15148ff968",
+          "section": "Window definition and shapes",
+          "claims": [
+            "Local maximum pooling and output shape."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Conv2d.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Conv2d.html",
+          "accessed_at": "2026-12-21",
+          "title": "Conv2d — PyTorch 2.9 documentation",
+          "sha256": "75a620d96e766e5ecaa8de6e22b9761a60cf06b9eb0a4b3a2520f50c09dbb046",
+          "section": "Cross-correlation, parameters and output shape",
+          "claims": [
+            "Weight sharing, layout and convolution dimension formula."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "dl-recurrent-networks",
+      "batch": "F",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-recurrent-networks.md",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.RNN.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.RNN.html",
+          "accessed_at": "2026-12-21",
+          "title": "RNN — PyTorch 2.9 documentation",
+          "sha256": "dff17b4ee8fbcf5bd76edb93ca3ea0e517e9a0f790166a4341b5d421a128b424",
+          "section": "Recurrence and input/output shapes",
+          "claims": [
+            "Simple RNN recurrence and sequence layout."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.LSTM.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.LSTM.html",
+          "accessed_at": "2026-12-21",
+          "title": "LSTM — PyTorch 2.9 documentation",
+          "sha256": "d28bf0daddb55a9caca053f37321deff7382ce33ab7e4d5830f94e1112d0fb6a",
+          "section": "Gates, cell state and hidden shapes",
+          "claims": [
+            "LSTM recurrence and state continuation."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.GRU.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.GRU.html",
+          "accessed_at": "2026-12-21",
+          "title": "GRU — PyTorch 2.9 documentation",
+          "sha256": "ecf493e0a7d2135a3fa7d248b7039b01012759b1aa67aed722b9b8e1e6237c2c",
+          "section": "Gates and implementation notes",
+          "claims": [
+            "GRU gates and framework-specific conventions."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "dl-attention",
+      "batch": "F",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-attention.md",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.scaled_dot_product_attention.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.scaled_dot_product_attention.html",
+          "accessed_at": "2026-12-21",
+          "title": "torch.nn.functional.scaled_dot_product_attention — PyTorch 2.9 documentation",
+          "sha256": "da5f9dd5d69eeed94ddcb6f424bc0d3ed53514f1e66dd37d220b7a5095e36172",
+          "section": "Equivalent computation, mask and dropout warnings",
+          "claims": [
+            "Scaled score equation, Boolean allowed mask and explicit evaluation dropout."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "dl-transformer",
+      "batch": "F",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-transformer.md",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Transformer.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Transformer.html",
+          "accessed_at": "2026-12-21",
+          "title": "Transformer — PyTorch 2.9 documentation",
+          "sha256": "ea97a1a46278432f566a6ad1560875e8b0702a3f3dd16e3ce65f0d213f5df7df",
+          "section": "Architecture parameters, forward masks and shape contract",
+          "claims": [
+            "Reference encoder/decoder structure, normalization order and blocking masks."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "dl-autoencoders",
+      "batch": "F",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-autoencoders.md",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/1312.6114",
+          "resolved_url": "https://arxiv.org/html/1312.6114",
+          "accessed_at": "2026-12-21",
+          "title": "Auto-Encoding Variational Bayes",
+          "sha256": "fe1bfe2af335abfb569f267624329f6a65467dc776feb30a470265e5c3ed8529",
+          "section": "Sections 2.2, 2.4, 3 and Gaussian case",
+          "claims": [
+            "Variational lower bound, reparameterization and diagonal Gaussian KL."
+          ],
+          "version": "arXiv:1312.6114v11 (2022-12-10)",
+          "kind": "original-research-preprint"
+        },
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/distributions.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/distributions.html",
+          "accessed_at": "2026-12-21",
+          "title": "Probability distributions - torch.distributions — PyTorch 2.9 documentation",
+          "sha256": "4f70e78b25ab2f4b799a32258e08eb4002b6a86c734a567b89b16417974c2dcc",
+          "section": "Pathwise derivative; Normal; KL divergence",
+          "claims": [
+            "Differentiable sampling and distribution KL API."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "dl-tensors-autograd",
+      "batch": "G",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-tensors-autograd.md",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/notes/autograd.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/notes/autograd.html",
+          "accessed_at": "2026-12-21",
+          "title": "Autograd mechanics — PyTorch 2.9 documentation",
+          "sha256": "79ce20408fb713a499e6559a6a095d7bc72bf1ad6c4f86be8f5c97c319db1e85",
+          "section": "Grad modes; in-place operations; reverse graph",
+          "claims": [
+            "Leaf gradient accumulation, inference/eval distinction and storage concerns."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/notes/cuda.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/notes/cuda.html",
+          "accessed_at": "2026-12-21",
+          "title": "CUDA semantics — PyTorch 2.9 documentation",
+          "sha256": "5a242068bcfd1378cbbbf96515dc3ffcfa9e5eacde2bf9979e316225dac6e24a",
+          "section": "Device operations; asynchronous execution",
+          "claims": [
+            "Device placement, transfers and timing synchronization."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "dl-training-loops",
+      "batch": "G",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-training-loops.md",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/data.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/data.html",
+          "accessed_at": "2026-12-21",
+          "title": "torch.utils.data — PyTorch 2.9 documentation",
+          "sha256": "5d6b3324be11246c6230974e48d277cef2f1bab3bac683c513074ea11ab87073",
+          "section": "Dataset types; data order; batching; worker replicas",
+          "claims": [
+            "Dataset/DataLoader contracts and multiprocessing duplication."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/notes/autograd.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/notes/autograd.html",
+          "accessed_at": "2026-12-21",
+          "title": "Autograd mechanics — PyTorch 2.9 documentation",
+          "sha256": "79ce20408fb713a499e6559a6a095d7bc72bf1ad6c4f86be8f5c97c319db1e85",
+          "section": "Evaluation mode and grad modes",
+          "claims": [
+            "Validation mode is separate from disabling graph recording."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "dl-initialization-regularization",
+      "batch": "G",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-initialization-regularization.md",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/nn.init.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/nn.init.html",
+          "accessed_at": "2026-12-21",
+          "title": "torch.nn.init — PyTorch 2.9 documentation",
+          "sha256": "a1022b0bf88bc600d3b6945ca265a3692dd51f6d367a0eee77da52094d5d294c",
+          "section": "Xavier and Kaiming initialization",
+          "claims": [
+            "Fan-dependent initialization and activation gain."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.BatchNorm1d.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.BatchNorm1d.html",
+          "accessed_at": "2026-12-21",
+          "title": "BatchNorm1d — PyTorch 2.9 documentation",
+          "sha256": "1365402d5f282c3f0376e86a280f8f2e4c42708ed8d016942f9d8b2d410fe25f",
+          "section": "Formula and running-statistic semantics",
+          "claims": [
+            "Training/evaluation statistics and normalization parameters."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Dropout.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Dropout.html",
+          "accessed_at": "2026-12-21",
+          "title": "Dropout — PyTorch 2.9 documentation",
+          "sha256": "5c4b269b2d1e49036325d6138b10fc19d4bc3c90777be3301bd7c67fb1572311",
+          "section": "Training scaling and evaluation identity",
+          "claims": [
+            "Inverted dropout behavior."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "dl-training-diagnostics",
+      "batch": "G",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-training-diagnostics.md",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/notes/autograd.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/notes/autograd.html",
+          "accessed_at": "2026-12-21",
+          "title": "Autograd mechanics — PyTorch 2.9 documentation",
+          "sha256": "79ce20408fb713a499e6559a6a095d7bc72bf1ad6c4f86be8f5c97c319db1e85",
+          "section": "Division by zero; gradient modes",
+          "claims": [
+            "Invalid graph operations can affect backward even after masking."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.utils.clip_grad_norm_.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.utils.clip_grad_norm_.html",
+          "accessed_at": "2026-12-21",
+          "title": "torch.nn.utils.clip_grad_norm_ — PyTorch 2.9 documentation",
+          "sha256": "9692a797df157f3a3a1f91654a1704dca7eaee91c50fad2d912ef06892d8ff47",
+          "section": "Global norm and error_if_nonfinite",
+          "claims": [
+            "Clipping changes gradients and can reject nonfinite norms."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        }
+      ]
+    },
+    {
+      "id": "dl-checkpoints-inference",
+      "batch": "G",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-checkpoints-inference.md",
+      "sources": [
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/notes/randomness.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/notes/randomness.html",
+          "accessed_at": "2026-12-21",
+          "title": "Reproducibility — PyTorch 2.9 documentation",
+          "sha256": "5881fa70cd8e0ae4f7829a26e63b76734dddd3676d34a7ba9446d7b568f5165f",
+          "section": "Sources of randomness; deterministic algorithms; DataLoader",
+          "claims": [
+            "Reproducibility boundaries across versions/devices and RNG sources."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://docs.pytorch.org/docs/2.9/generated/torch.load.html",
+          "resolved_url": "https://docs.pytorch.org/docs/2.9/generated/torch.load.html",
+          "accessed_at": "2026-12-21",
+          "title": "torch.load — PyTorch 2.9 documentation",
+          "sha256": "761aae2270cedb264bd5f6c6b1adb4f13e0873d6554b77f88ca8f75095bdad59",
+          "section": "map_location and weights_only",
+          "claims": [
+            "Explicit device remapping and restricted loading semantics."
+          ],
+          "version": "2.9 documentation",
+          "kind": "official-documentation"
+        },
+        {
+          "url": "https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html",
+          "resolved_url": "https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html",
+          "accessed_at": "2026-12-21",
+          "title": "Saving and Loading Models — PyTorch Tutorials 2.16.0+cu132 documentation",
+          "sha256": "ddf3bf800003c737fa5f8ea28d5c81aec9a02e9bd3d486b64b9b54faf9ff040e",
+          "section": "General checkpoint; inference state dictionaries",
+          "claims": [
+            "Optimizer state and eval mode during restoration."
+          ],
+          "version": "2.16.0+cu132 tutorial site; page last updated 2025-06-26",
+          "kind": "official-documentation"
+        }
+      ]
+    }
+  ],
+  "access_notes": [
+    "Direct HTML source sections reviewed; response digests recorded without mirroring source text.",
+    "Raw GitHub hostname was unavailable; accessible arXiv HTML and official distribution documentation support the VAE entry.",
+    "Documentation versions are distinct from tested runtime versions.",
+    "Human content acceptance remains pending."
+  ],
+  "entry_count": 30,
+  "source_records": 47,
+  "unique_urls": 40
+}

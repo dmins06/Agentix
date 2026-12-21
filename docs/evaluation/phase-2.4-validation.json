@@ -1,0 +1,87 @@
+{
+  "status": "passed",
+  "executed_at": "2026-12-21T03:53:56.703260+00:00",
+  "environment": {
+    "python": "3.13.15",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "sklearn": "1.9.0",
+    "torch": "2.9.1+cu128",
+    "cuda": "12.8",
+    "cuda_available": true
+  },
+  "cpu_environment_override": "AGENTIX_DEVICE=cpu; BLAS/OpenMP threads=1",
+  "tests": {
+    "knowledge": 42,
+    "integration": 12,
+    "numerical_cpu": 50,
+    "standard_total": 104,
+    "cuda_additional_executions": 11,
+    "skipped": 0
+  },
+  "commands": [
+    {
+      "command": "python3 -m unittest discover -s tests/knowledge -v",
+      "exit_code": 0,
+      "output": "test_coverage_gap_is_not_perfect_recall (test_benchmark.BenchmarkMetricTests.test_coverage_gap_is_not_perfect_recall) ... ok\ntest_partial_output_denominators (test_benchmark.BenchmarkMetricTests.test_partial_output_denominators) ... ok\ntest_summary_separates_false_positives_and_missing_results (test_benchmark.BenchmarkMetricTests.test_summary_separates_false_positives_and_missing_results) ... ok\ntest_budget_enforces_rendered_bytes_and_valid_json (test_knowledge.KnowledgeTests.test_budget_enforces_rendered_bytes_and_valid_json) ... ok\ntest_catalog_check_detects_body_change_and_removal (test_knowledge.KnowledgeTests.test_catalog_check_detects_body_change_and_removal) ... ok\ntest_catalog_generation_is_deterministic (test_knowledge.KnowledgeTests.test_catalog_generation_is_deterministic) ... ok\ntest_cli_json_and_invalid_options (test_knowledge.KnowledgeTests.test_cli_json_and_invalid_options) ... ok\ntest_domain_and_tag_filters (test_knowledge.KnowledgeTests.test_domain_and_tag_filters) ... ok\ntest_duplicate_ids (test_knowledge.KnowledgeTests.test_duplicate_ids) ... ok\ntest_duplicate_sections_and_unclosed_fences (test_knowledge.KnowledgeTests.test_duplicate_sections_and_unclosed_fences) ... ok\ntest_function_words_do_not_create_spurious_matches (test_knowledge.KnowledgeTests.test_function_words_do_not_create_spurious_matches) ... ok\ntest_invalid_domain (test_knowledge.KnowledgeTests.test_invalid_domain) ... ok\ntest_invalid_metadata_does_not_overwrite_catalog (test_knowledge.KnowledgeTests.test_invalid_metadata_does_not_overwrite_catalog) ... ok\ntest_keyword_alias_and_title_ranking (test_knowledge.KnowledgeTests.test_keyword_alias_and_title_ranking) ... ok\ntest_malformed_catalog_domain_is_reported_cleanly (test_knowledge.KnowledgeTests.test_malformed_catalog_domain_is_reported_cleanly) ... ok\ntest_malformed_entries (test_knowledge.KnowledgeTests.test_malformed_entries) ... ok\ntest_missing_catalog_entry_file_is_rejected (test_knowledge.KnowledgeTests.test_missing_catalog_entry_file_is_rejected) ... ok\ntest_no_results_and_partial_query (test_knowledge.KnowledgeTests.test_no_results_and_partial_query) ... ok\ntest_parent_domain_includes_descendants (test_knowledge.KnowledgeTests.test_parent_domain_includes_descendants) ... ok\ntest_progressive_loading_does_not_read_bodies_for_metadata_or_summary (test_knowledge.KnowledgeTests.test_progressive_loading_does_not_read_bodies_for_metadata_or_summary) ... ok\ntest_related_references (test_knowledge.KnowledgeTests.test_related_references) ... ok\ntest_section_extraction_ignores_fenced_headings (test_knowledge.KnowledgeTests.test_section_extraction_ignores_fenced_headings) ... ok\ntest_selected_body_change_is_rejected (test_knowledge.KnowledgeTests.test_selected_body_change_is_rejected) ... ok\ntest_taxonomy_cycle_is_rejected (test_knowledge.KnowledgeTests.test_taxonomy_cycle_is_rejected) ... ok\ntest_top_k_and_stable_ties (test_knowledge.KnowledgeTests.test_top_k_and_stable_ties) ... ok\ntest_unsafe_catalog_path_is_rejected (test_knowledge.KnowledgeTests.test_unsafe_catalog_path_is_rejected) ... ok\ntest_verification_filter (test_knowledge.KnowledgeTests.test_verification_filter) ... ok\ntest_verification_requires_evidence (test_knowledge.KnowledgeTests.test_verification_requires_evidence) ... ok\ntest_version_filter_is_exact_and_unknown_is_excluded (test_knowledge.KnowledgeTests.test_version_filter_is_exact_and_unknown_is_excluded) ... ok\ntest_baseline_snapshot_detects_tampered_manifest (test_ml_dl.ExpandedLibraryTests.test_baseline_snapshot_detects_tampered_manifest) ... ok\ntest_combined_domain_and_tag_filters (test_ml_dl.ExpandedLibraryTests.test_combined_domain_and_tag_filters) ... ok\ntest_json_byte_budgets_and_determinism (test_ml_dl.ExpandedLibraryTests.test_json_byte_budgets_and_determinism) ... ok\ntest_new_aliases_remain_retrievable (test_ml_dl.ExpandedLibraryTests.test_new_aliases_remain_retrievable) ... ok\ntest_new_exact_titles_rank_first (test_ml_dl.ExpandedLibraryTests.test_new_exact_titles_rank_first) ... ok\ntest_summary_does_not_read_entry_bodies (test_ml_dl.ExpandedLibraryTests.test_summary_does_not_read_entry_bodies) ... ok\ntest_alias_requires_whole_words_and_order (test_relevance.RelevanceTests.test_alias_requires_whole_words_and_order) ... ok\ntest_domain_only_overlap_is_not_topical_evidence (test_relevance.RelevanceTests.test_domain_only_overlap_is_not_topical_evidence) ... ok\ntest_exact_title_and_alias_keep_bonus (test_relevance.RelevanceTests.test_exact_title_and_alias_keep_bonus) ... ok\ntest_incidental_summary_words_do_not_answer_multiword_requests (test_relevance.RelevanceTests.test_incidental_summary_words_do_not_answer_multiword_requests) ... ok\ntest_positive_queries_include_partial_and_embedded_aliases (test_relevance.RelevanceTests.test_positive_queries_include_partial_and_embedded_aliases) ... ok\ntest_real_foundation_titles_and_aliases_remain_retrievable (test_relevance.RelevanceTests.test_real_foundation_titles_and_aliases_remain_retrievable) ... ok\ntest_real_known_gaps_return_clear_no_result (test_relevance.RelevanceTests.test_real_known_gaps_return_clear_no_result) ... ok\n\n----------------------------------------------------------------------\nRan 42 tests in 3.629s\n\nOK"
+    },
+    {
+      "command": "python3 -m unittest discover -s tests/integration -v",
+      "exit_code": 0,
+      "output": "test_real_catalog_and_coverage_are_current (test_knowledge_lifecycle.KnowledgeLifecycleTests.test_real_catalog_and_coverage_are_current) ... ok\ntest_seed_retrieval_across_six_domains (test_knowledge_lifecycle.KnowledgeLifecycleTests.test_seed_retrieval_across_six_domains) ... ok\ntest_links_and_fragments (test_scaffold.ScaffoldValidationTests.test_links_and_fragments) ... ok\ntest_rejects_invalid_skill_metadata (test_scaffold.ScaffoldValidationTests.test_rejects_invalid_skill_metadata) ... ok\ntest_rejects_invalid_state (test_scaffold.ScaffoldValidationTests.test_rejects_invalid_state) ... ok\ntest_rejects_malformed_and_nonstandard_json (test_scaffold.ScaffoldValidationTests.test_rejects_malformed_and_nonstandard_json) ... ok\ntest_rejects_missing_and_escaping_mapped_paths (test_scaffold.ScaffoldValidationTests.test_rejects_missing_and_escaping_mapped_paths) ... ok\ntest_rejects_missing_required_files (test_scaffold.ScaffoldValidationTests.test_rejects_missing_required_files) ... ok\ntest_rejects_trailing_whitespace (test_scaffold.ScaffoldValidationTests.test_rejects_trailing_whitespace) ... ok\ntest_rejects_undeclared_diagram_nodes (test_scaffold.ScaffoldValidationTests.test_rejects_undeclared_diagram_nodes) ... ok\ntest_rejects_unknown_dependencies (test_scaffold.ScaffoldValidationTests.test_rejects_unknown_dependencies) ... ok\ntest_repository_is_valid (test_scaffold.ScaffoldValidationTests.test_repository_is_valid) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 4.210s\n\nOK"
+    },
+    {
+      "command": "scripts/ml_python.sh -m unittest discover -s tests/numerical -v",
+      "exit_code": 0,
+      "output": "test_math_calculus_backprop (test_foundation.FoundationExamples.test_math_calculus_backprop) ... ok\ntest_math_constrained_optimization (test_foundation.FoundationExamples.test_math_constrained_optimization) ... ok\ntest_math_factorization_conditioning (test_foundation.FoundationExamples.test_math_factorization_conditioning) ... ok\ntest_math_gradient_optimizers (test_foundation.FoundationExamples.test_math_gradient_optimizers) ... ok\ntest_math_graphs (test_foundation.FoundationExamples.test_math_graphs) ... ok\ntest_math_information_theory (test_foundation.FoundationExamples.test_math_information_theory) ... ok\ntest_math_linear_maps (test_foundation.FoundationExamples.test_math_linear_maps) ... ok\ntest_math_projections (test_foundation.FoundationExamples.test_math_projections) ... ok\ntest_math_stable_numerics (test_foundation.FoundationExamples.test_math_stable_numerics) ... ok\ntest_math_svd_pca (test_foundation.FoundationExamples.test_math_svd_pca) ... ok\ntest_stats_bayesian (test_foundation.FoundationExamples.test_stats_bayesian) ... ok\ntest_stats_continuous_distributions (test_foundation.FoundationExamples.test_stats_continuous_distributions) ... ok\ntest_stats_descriptive (test_foundation.FoundationExamples.test_stats_descriptive) ... ok\ntest_stats_discrete_distributions (test_foundation.FoundationExamples.test_stats_discrete_distributions) ... ok\ntest_stats_estimation (test_foundation.FoundationExamples.test_stats_estimation) ... ok\ntest_stats_experiments (test_foundation.FoundationExamples.test_stats_experiments) ... ok\ntest_stats_hypothesis_tests (test_foundation.FoundationExamples.test_stats_hypothesis_tests) ... ok\ntest_stats_monte_carlo (test_foundation.FoundationExamples.test_stats_monte_carlo) ... ok\ntest_stats_probability (test_foundation.FoundationExamples.test_stats_probability) ... ok\ntest_stats_regression (test_foundation.FoundationExamples.test_stats_regression) ... ok\ntest_dl_attention (test_ml_dl.MachineLearningExamples.test_dl_attention) ... ok\ntest_dl_autoencoders (test_ml_dl.MachineLearningExamples.test_dl_autoencoders) ... ok\ntest_dl_checkpoints_inference (test_ml_dl.MachineLearningExamples.test_dl_checkpoints_inference) ... ok\ntest_dl_convolution (test_ml_dl.MachineLearningExamples.test_dl_convolution) ... ok\ntest_dl_initialization_regularization (test_ml_dl.MachineLearningExamples.test_dl_initialization_regularization) ... ok\ntest_dl_mlp_backprop (test_ml_dl.MachineLearningExamples.test_dl_mlp_backprop) ... ok\ntest_dl_recurrent_networks (test_ml_dl.MachineLearningExamples.test_dl_recurrent_networks) ... ok\ntest_dl_tensors_autograd (test_ml_dl.MachineLearningExamples.test_dl_tensors_autograd) ... ok\ntest_dl_training_diagnostics (test_ml_dl.MachineLearningExamples.test_dl_training_diagnostics) ... ok\ntest_dl_training_loops (test_ml_dl.MachineLearningExamples.test_dl_training_loops) ... ok\ntest_dl_transformer (test_ml_dl.MachineLearningExamples.test_dl_transformer) ... ok\ntest_ml_anomaly_detection (test_ml_dl.MachineLearningExamples.test_ml_anomaly_detection) ... ok\ntest_ml_bagging (test_ml_dl.MachineLearningExamples.test_ml_bagging) ... ok\ntest_ml_classification_metrics (test_ml_dl.MachineLearningExamples.test_ml_classification_metrics) ... ok\ntest_ml_clustering (test_ml_dl.MachineLearningExamples.test_ml_clustering) ... ok\ntest_ml_cross_validation (test_ml_dl.MachineLearningExamples.test_ml_cross_validation) ... ok\ntest_ml_decision_trees (test_ml_dl.MachineLearningExamples.test_ml_decision_trees) ... ok\ntest_ml_feature_engineering (test_ml_dl.MachineLearningExamples.test_ml_feature_engineering) ... ok\ntest_ml_gradient_boosting (test_ml_dl.MachineLearningExamples.test_ml_gradient_boosting) ... ok\ntest_ml_imbalance_calibration (test_ml_dl.MachineLearningExamples.test_ml_imbalance_calibration) ... ok\ntest_ml_leakage_pipelines (test_ml_dl.MachineLearningExamples.test_ml_leakage_pipelines) ... ok\ntest_ml_learning_foundations (test_ml_dl.MachineLearningExamples.test_ml_learning_foundations) ... ok\ntest_ml_linear_logistic (test_ml_dl.MachineLearningExamples.test_ml_linear_logistic) ... ok\ntest_ml_naive_bayes (test_ml_dl.MachineLearningExamples.test_ml_naive_bayes) ... ok\ntest_ml_nearest_neighbors (test_ml_dl.MachineLearningExamples.test_ml_nearest_neighbors) ... ok\ntest_ml_pca_workflow (test_ml_dl.MachineLearningExamples.test_ml_pca_workflow) ... ok\ntest_ml_preprocessing_missing (test_ml_dl.MachineLearningExamples.test_ml_preprocessing_missing) ... ok\ntest_ml_random_forest (test_ml_dl.MachineLearningExamples.test_ml_random_forest) ... ok\ntest_ml_regression_metrics (test_ml_dl.MachineLearningExamples.test_ml_regression_metrics) ... ok\ntest_ml_svm_kernels (test_ml_dl.MachineLearningExamples.test_ml_svm_kernels) ... ok\n\n----------------------------------------------------------------------\nRan 50 tests in 7.511s\n\nOK"
+    },
+    {
+      "command": "python3 skills/agentix-knowledge/scripts/validate.py",
+      "exit_code": 0,
+      "output": "PASS: 56 entries, taxonomy, schema, template, relationships and catalog freshness\nSource claims and promotion approval require review; metadata validation cannot establish truth."
+    },
+    {
+      "command": "python3 skills/agentix-knowledge/scripts/index.py --check",
+      "exit_code": 0,
+      "output": "PASS: 56 entries; generated artifacts current"
+    },
+    {
+      "command": "python3 skills/agentix-knowledge/scripts/index.py",
+      "exit_code": 0,
+      "output": "PASS: 56 entries; generated artifacts synchronized"
+    },
+    {
+      "command": "python3 scripts/validate_scaffold.py",
+      "exit_code": 0,
+      "output": "PASS: required paths, local links, JSON, skill metadata, maps, diagrams and whitespace\nScope: static scaffold only; freshness and full Mermaid rendering are not checked."
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "output": ""
+    }
+  ],
+  "checks": {
+    "generated_artifacts_byte_identical": {
+      "catalog.json": "def4d86da2832c265c49e41a78b42907525cdf377d90ec69c13101db1a20cfe9",
+      "INDEX.md": "c4e24420f20c55a756ac616993446169ccd2da8f26728d207b87fec336c2d94d",
+      "COVERAGE.md": "b4d45dadd6fdcae27edff1c086e35ed562bb5fbbfde0ba3c61d67a78be4af0ae"
+    },
+    "baseline_entries_unchanged": 26,
+    "matcher_parser_schema_taxonomy_unchanged": true,
+    "phase_2_3_evidence_unchanged": true,
+    "benchmark_digests_match": true,
+    "workflow_global_byte_identical": true,
+    "workflow_sha256": "f7331279c307cf865fd09336281c46a40cb381607e0bb62eac2c1aae5d324105",
+    "git_head_unchanged": "bd37e2a828e6b43b0f82214fce4bdfadaf468897",
+    "real_index_empty": true
+  },
+  "gpu_evidence": "docs/evaluation/phase-2.4-gpu-validation.json",
+  "limitations": [
+    "Representative examples only; original seed snippets unexecuted.",
+    "Only recorded runtime and one GPU checked; no CPU/CUDA bitwise guarantee.",
+    "Source/relevance labels implementation-authored; human acceptance pending.",
+    "FlowMap manual; no full Mermaid rendering or live integration.",
+    "No controlled agent task or token-savings experiment."
+  ]
+}

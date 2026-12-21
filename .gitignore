@@ -10,6 +10,7 @@ credentials.json
 __pycache__/
 *.py[cod]
 .venv/
+.venv-ml/
 .pytest_cache/
 .coverage
 htmlcov/

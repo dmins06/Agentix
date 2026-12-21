@@ -1,0 +1,155 @@
+{
+  "scope": "Explicit allowlist of local Phase 2.4 examples; original six seeds excluded.",
+  "entries": [
+    {
+      "id": "ml-learning-foundations",
+      "batch": "A",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-learning-foundations.md"
+    },
+    {
+      "id": "ml-preprocessing-missing",
+      "batch": "A",
+      "path": "skills/agentix-knowledge/references/data-science/ml-preprocessing-missing.md"
+    },
+    {
+      "id": "ml-feature-engineering",
+      "batch": "A",
+      "path": "skills/agentix-knowledge/references/data-science/ml-feature-engineering.md"
+    },
+    {
+      "id": "ml-leakage-pipelines",
+      "batch": "A",
+      "path": "skills/agentix-knowledge/references/data-science/ml-leakage-pipelines.md"
+    },
+    {
+      "id": "ml-linear-logistic",
+      "batch": "B",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-linear-logistic.md"
+    },
+    {
+      "id": "ml-svm-kernels",
+      "batch": "B",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-svm-kernels.md"
+    },
+    {
+      "id": "ml-nearest-neighbors",
+      "batch": "B",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-nearest-neighbors.md"
+    },
+    {
+      "id": "ml-naive-bayes",
+      "batch": "B",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-naive-bayes.md"
+    },
+    {
+      "id": "ml-decision-trees",
+      "batch": "C",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-decision-trees.md"
+    },
+    {
+      "id": "ml-random-forest",
+      "batch": "C",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-random-forest.md"
+    },
+    {
+      "id": "ml-bagging",
+      "batch": "C",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-bagging.md"
+    },
+    {
+      "id": "ml-gradient-boosting",
+      "batch": "C",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-gradient-boosting.md"
+    },
+    {
+      "id": "ml-clustering",
+      "batch": "D",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-clustering.md"
+    },
+    {
+      "id": "ml-pca-workflow",
+      "batch": "D",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-pca-workflow.md"
+    },
+    {
+      "id": "ml-anomaly-detection",
+      "batch": "D",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-anomaly-detection.md"
+    },
+    {
+      "id": "ml-classification-metrics",
+      "batch": "E",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-classification-metrics.md"
+    },
+    {
+      "id": "ml-regression-metrics",
+      "batch": "E",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-regression-metrics.md"
+    },
+    {
+      "id": "ml-cross-validation",
+      "batch": "E",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-cross-validation.md"
+    },
+    {
+      "id": "ml-imbalance-calibration",
+      "batch": "E",
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-imbalance-calibration.md"
+    },
+    {
+      "id": "dl-mlp-backprop",
+      "batch": "F",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-mlp-backprop.md"
+    },
+    {
+      "id": "dl-convolution",
+      "batch": "F",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-convolution.md"
+    },
+    {
+      "id": "dl-recurrent-networks",
+      "batch": "F",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-recurrent-networks.md"
+    },
+    {
+      "id": "dl-attention",
+      "batch": "F",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-attention.md"
+    },
+    {
+      "id": "dl-transformer",
+      "batch": "F",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-transformer.md"
+    },
+    {
+      "id": "dl-autoencoders",
+      "batch": "F",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-autoencoders.md"
+    },
+    {
+      "id": "dl-tensors-autograd",
+      "batch": "G",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-tensors-autograd.md"
+    },
+    {
+      "id": "dl-training-loops",
+      "batch": "G",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-training-loops.md"
+    },
+    {
+      "id": "dl-initialization-regularization",
+      "batch": "G",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-initialization-regularization.md"
+    },
+    {
+      "id": "dl-training-diagnostics",
+      "batch": "G",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-training-diagnostics.md"
+    },
+    {
+      "id": "dl-checkpoints-inference",
+      "batch": "G",
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-checkpoints-inference.md"
+    }
+  ]
+}

@@ -19,7 +19,7 @@ class ScaffoldValidationTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name) / 'repo'
-        shutil.copytree(ROOT, self.root, ignore=shutil.ignore_patterns('.git', '__pycache__', '.venv'))
+        shutil.copytree(ROOT, self.root, ignore=shutil.ignore_patterns(*VALIDATOR.SKIP_DIRS))
 
     def write(self, name, content):
         (self.root / name).write_text(content, encoding='utf-8')

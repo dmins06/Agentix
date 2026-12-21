@@ -1,0 +1,227 @@
+{
+  "judgment_policy": "Implementation-authored relevance judgments frozen before final retrieval investigation; no independent labels. Broad algorithm question is intentionally under-specified. Legacy gold sets remain unchanged. New scenarios assess direct support, not all incidental mentions.",
+  "scenarios": [
+    {
+      "id": "leakage-task",
+      "query": "How can I prevent data leakage in preprocessing?",
+      "relevant_ids": [
+        "ml-leakage-pipelines"
+      ]
+    },
+    {
+      "id": "missing-task",
+      "query": "How should missing values be imputed?",
+      "relevant_ids": [
+        "ml-preprocessing-missing"
+      ]
+    },
+    {
+      "id": "svm-task",
+      "query": "When should I choose SVM with an RBF kernel?",
+      "relevant_ids": [
+        "ml-svm-kernels"
+      ]
+    },
+    {
+      "id": "knn-task",
+      "query": "Choose KNN for nearest neighbors classification",
+      "relevant_ids": [
+        "ml-nearest-neighbors"
+      ]
+    },
+    {
+      "id": "forest-task",
+      "query": "How does a Random Forest average predictions?",
+      "relevant_ids": [
+        "ml-random-forest"
+      ]
+    },
+    {
+      "id": "boost-task",
+      "query": "How does XGBoost gradient boosting regularize trees?",
+      "relevant_ids": [
+        "ml-gradient-boosting"
+      ]
+    },
+    {
+      "id": "cluster-task",
+      "query": "Choose K-Means or DBSCAN for clustering with noise",
+      "relevant_ids": [
+        "ml-clustering"
+      ]
+    },
+    {
+      "id": "pca-task",
+      "query": "How do I fit PCA without data leakage?",
+      "relevant_ids": [
+        "ml-pca-workflow",
+        "ml-leakage-pipelines"
+      ]
+    },
+    {
+      "id": "metrics-task",
+      "query": "Select classification metrics and a decision threshold",
+      "relevant_ids": [
+        "ml-classification-metrics"
+      ]
+    },
+    {
+      "id": "calibration-task",
+      "query": "How do class weights affect probability calibration?",
+      "relevant_ids": [
+        "ml-imbalance-calibration"
+      ]
+    },
+    {
+      "id": "group-task",
+      "query": "Cross validation for repeated patient groups",
+      "relevant_ids": [
+        "ml-cross-validation"
+      ]
+    },
+    {
+      "id": "train-task",
+      "query": "Debug NaN loss and exploding gradients",
+      "relevant_ids": [
+        "dl-training-diagnostics"
+      ]
+    },
+    {
+      "id": "cnn-task",
+      "query": "Calculate convolution output shape with padding and stride",
+      "relevant_ids": [
+        "dl-convolution"
+      ]
+    },
+    {
+      "id": "rnn-task",
+      "query": "Compare RNN LSTM and GRU hidden state shapes",
+      "relevant_ids": [
+        "dl-recurrent-networks"
+      ]
+    },
+    {
+      "id": "attention-task",
+      "query": "Prevent future token leakage with causal self attention",
+      "relevant_ids": [
+        "dl-attention",
+        "dl-transformer"
+      ]
+    },
+    {
+      "id": "checkpoint-task",
+      "query": "Resume a checkpoint with optimizer state",
+      "relevant_ids": [
+        "dl-checkpoints-inference"
+      ]
+    },
+    {
+      "id": "gpu-task",
+      "query": "Move PyTorch tensors and gradients to CUDA",
+      "relevant_ids": [
+        "dl-tensors-autograd"
+      ]
+    },
+    {
+      "id": "vae-task",
+      "query": "Explain VAE reparameterization and KL loss",
+      "relevant_ids": [
+        "dl-autoencoders"
+      ]
+    },
+    {
+      "id": "multitopic",
+      "query": "Preprocessing scaling and SVM classification pipeline",
+      "relevant_ids": [
+        "ml-feature-engineering",
+        "ml-svm-kernels",
+        "ml-leakage-pipelines"
+      ]
+    },
+    {
+      "id": "selection-vague",
+      "query": "Which algorithm should I use?",
+      "relevant_ids": []
+    },
+    {
+      "id": "unsupported-sql",
+      "query": "Optimize PostgreSQL vacuum and B-tree indexes",
+      "relevant_ids": []
+    },
+    {
+      "id": "unsupported-k8s",
+      "query": "Configure Kubernetes ingress TLS certificates",
+      "relevant_ids": []
+    },
+    {
+      "id": "unsupported-monitoring",
+      "query": "Deploy model monitoring drift alerts",
+      "relevant_ids": []
+    },
+    {
+      "id": "negative-forest",
+      "query": "forest fire evacuation procedures",
+      "relevant_ids": []
+    },
+    {
+      "id": "negative-transformer",
+      "query": "electrical transformer voltage wiring",
+      "relevant_ids": []
+    },
+    {
+      "id": "negative-attention",
+      "query": "attention deficit clinical diagnosis",
+      "relevant_ids": []
+    },
+    {
+      "id": "map-estimation",
+      "query": "MLE and MAP",
+      "relevant_ids": [
+        "stats-estimation"
+      ]
+    },
+    {
+      "id": "map-metric",
+      "query": "mAP",
+      "relevant_ids": [
+        "cv-coco-metrics"
+      ]
+    },
+    {
+      "id": "variance-wide",
+      "query": "variance",
+      "relevant_ids": [
+        "stats-descriptive",
+        "stats-probability",
+        "stats-estimation",
+        "math-svd-pca",
+        "stats-continuous-distributions",
+        "ml-learning-foundations",
+        "ml-bagging",
+        "ml-random-forest"
+      ]
+    },
+    {
+      "id": "body-only",
+      "query": "out-of-bag predictions",
+      "relevant_ids": [
+        "ml-random-forest",
+        "ml-bagging"
+      ]
+    },
+    {
+      "id": "vietnamese",
+      "query": "ng\u0103n r\u00f2 r\u1ec9 d\u1eef li\u1ec7u khi hu\u1ea5n luy\u1ec7n",
+      "relevant_ids": [
+        "ml-leakage-pipelines"
+      ]
+    },
+    {
+      "id": "topical-false-negative",
+      "query": "Keep tomorrow out of yesterday when fitting transforms",
+      "relevant_ids": [
+        "ml-leakage-pipelines"
+      ]
+    }
+  ]
+}

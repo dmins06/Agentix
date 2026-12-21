@@ -1,0 +1,9 @@
+{
+  "executed_at": "2026-12-21T03:47:42.978248+00:00",
+  "command": "AGENTIX_DEVICE=cuda CUBLAS_WORKSPACE_CONFIG=:4096:8 scripts/ml_python.sh -m unittest discover -s tests/numerical -p test_ml_dl.py -k test_dl_ -v",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "status": "passed",
+  "exit_code": 0,
+  "output": "test_dl_attention (test_ml_dl.MachineLearningExamples.test_dl_attention) ... ok\ntest_dl_autoencoders (test_ml_dl.MachineLearningExamples.test_dl_autoencoders) ... ok\ntest_dl_checkpoints_inference (test_ml_dl.MachineLearningExamples.test_dl_checkpoints_inference) ... ok\ntest_dl_convolution (test_ml_dl.MachineLearningExamples.test_dl_convolution) ... ok\ntest_dl_initialization_regularization (test_ml_dl.MachineLearningExamples.test_dl_initialization_regularization) ... ok\ntest_dl_mlp_backprop (test_ml_dl.MachineLearningExamples.test_dl_mlp_backprop) ... ok\ntest_dl_recurrent_networks (test_ml_dl.MachineLearningExamples.test_dl_recurrent_networks) ... ok\ntest_dl_tensors_autograd (test_ml_dl.MachineLearningExamples.test_dl_tensors_autograd) ... ok\ntest_dl_training_diagnostics (test_ml_dl.MachineLearningExamples.test_dl_training_diagnostics) ... ok\ntest_dl_training_loops (test_ml_dl.MachineLearningExamples.test_dl_training_loops) ... ok\ntest_dl_transformer (test_ml_dl.MachineLearningExamples.test_dl_transformer) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 8.569s\n\nOK",
+  "scope": "Same 11 authored DL examples on CUDA; CPU suite is validated separately. No cross-device bitwise guarantee."
+}

@@ -1,0 +1,67 @@
+{
+  "executed_at": "2026-12-21T03:46:43.946874+00:00",
+  "python": "3.13.15",
+  "torch": "2.9.1+cu128",
+  "cuda_runtime": "12.8",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_memory_bytes": 3953393664,
+  "cpu_threads": 4,
+  "dtype": "float32",
+  "tf32": false,
+  "repeats": 10,
+  "warmups": 3,
+  "rows": [
+    {
+      "matrix_shape": [
+        128,
+        128
+      ],
+      "cpu": {
+        "median_ms": 0.1105555,
+        "min_ms": 0.106314,
+        "max_ms": 0.198342
+      },
+      "cuda_resident": {
+        "median_ms": 0.0402165,
+        "min_ms": 0.037702,
+        "max_ms": 0.308822
+      },
+      "cuda_with_input_and_output_transfers": {
+        "median_ms": 0.173148,
+        "min_ms": 0.165713,
+        "max_ms": 0.584678
+      },
+      "resident_speedup": 2.7490084915395423,
+      "transfer_inclusive_speedup": 0.6385028992538175
+    },
+    {
+      "matrix_shape": [
+        1024,
+        1024
+      ],
+      "cpu": {
+        "median_ms": 22.078674,
+        "min_ms": 19.973863,
+        "max_ms": 23.003997
+      },
+      "cuda_resident": {
+        "median_ms": 0.9418219999999999,
+        "min_ms": 0.84029,
+        "max_ms": 1.187001
+      },
+      "cuda_with_input_and_output_transfers": {
+        "median_ms": 9.483777,
+        "min_ms": 5.616149,
+        "max_ms": 11.583402
+      },
+      "resident_speedup": 23.442512491744726,
+      "transfer_inclusive_speedup": 2.3280465156445582
+    }
+  ],
+  "limits": [
+    "Single-device microbenchmark with synchronized timing; startup excluded.",
+    "Resident timings exclude transfers; transfer-inclusive timings are separate.",
+    "CPU uses the recorded thread count; hardware contention and thermal state are uncontrolled.",
+    "No claim that all examples, scikit-learn workloads or the full phase become faster."
+  ]
+}

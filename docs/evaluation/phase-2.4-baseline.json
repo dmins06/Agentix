@@ -1,0 +1,371 @@
+{
+  "recorded_at": "2026-12-21T03:26:11.256811+00:00",
+  "phase_status": "Recovery record retained; Phase 2.4 completion is recorded in STATE.json and the final report.",
+  "git_head": "bd37e2a828e6b43b0f82214fce4bdfadaf468897",
+  "git_status_before_this_record": [
+    " M .agentix/ARCHITECTURE.mmd",
+    " M .agentix/DECISIONS.md",
+    " M .agentix/FILE_MAP.json",
+    " M .agentix/HANDOFF.md",
+    " M .agentix/INDEX.md",
+    " M .agentix/PROJECT_CONTEXT.md",
+    " M .agentix/STATE.json",
+    " M .agentix/flows/knowledge-ingestion.mmd",
+    " M .agentix/flows/search-engine.mmd",
+    " M .agentix/flows/source-verification.mmd",
+    " M AI_USAGE.md",
+    " M CHANGELOG.md",
+    " M README.md",
+    " M docs/architecture/knowledge-library.md",
+    " M docs/guides/knowledge-search.md",
+    " M docs/guides/validation.md",
+    " M docs/roadmap.md",
+    " M scripts/benchmark_knowledge.py",
+    " M skills/agentix-knowledge/COVERAGE.md",
+    " M skills/agentix-knowledge/INDEX.md",
+    " M skills/agentix-knowledge/catalog.json",
+    " M skills/agentix-knowledge/scripts/search.py",
+    " M tests/knowledge/test_benchmark.py",
+    "?? .agentix/flows/foundation-validation.mmd",
+    "?? docs/evaluation/foundation-source-review.json",
+    "?? docs/evaluation/phase-2.3-results.json",
+    "?? docs/evaluation/phase-2.3-retrieval.md",
+    "?? docs/evaluation/phase-2.3-validation.json",
+    "?? docs/guides/mathematics-statistics.md",
+    "?? docs/phase-2.3-report.md",
+    "?? requirements-numerical.txt",
+    "?? scripts/compare_retrieval.py",
+    "?? skills/agentix-knowledge/references/mathematics/math-calculus-backprop.md",
+    "?? skills/agentix-knowledge/references/mathematics/math-constrained-optimization.md",
+    "?? skills/agentix-knowledge/references/mathematics/math-factorization-conditioning.md",
+    "?? skills/agentix-knowledge/references/mathematics/math-gradient-optimizers.md",
+    "?? skills/agentix-knowledge/references/mathematics/math-graphs.md",
+    "?? skills/agentix-knowledge/references/mathematics/math-information-theory.md",
+    "?? skills/agentix-knowledge/references/mathematics/math-linear-maps.md",
+    "?? skills/agentix-knowledge/references/mathematics/math-projections.md",
+    "?? skills/agentix-knowledge/references/mathematics/math-stable-numerics.md",
+    "?? skills/agentix-knowledge/references/mathematics/math-svd-pca.md",
+    "?? skills/agentix-knowledge/references/probability-statistics/stats-bayesian.md",
+    "?? skills/agentix-knowledge/references/probability-statistics/stats-continuous-distributions.md",
+    "?? skills/agentix-knowledge/references/probability-statistics/stats-descriptive.md",
+    "?? skills/agentix-knowledge/references/probability-statistics/stats-discrete-distributions.md",
+    "?? skills/agentix-knowledge/references/probability-statistics/stats-estimation.md",
+    "?? skills/agentix-knowledge/references/probability-statistics/stats-experiments.md",
+    "?? skills/agentix-knowledge/references/probability-statistics/stats-hypothesis-tests.md",
+    "?? skills/agentix-knowledge/references/probability-statistics/stats-monte-carlo.md",
+    "?? skills/agentix-knowledge/references/probability-statistics/stats-probability.md",
+    "?? skills/agentix-knowledge/references/probability-statistics/stats-regression.md",
+    "?? tests/knowledge/scenarios-foundation.json",
+    "?? tests/knowledge/test_relevance.py",
+    "?? tests/numerical/"
+  ],
+  "environment": {
+    "python": "3.13.15",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "torch": null
+  },
+  "reproduced_tests": {
+    "knowledge": 36,
+    "integration": 12,
+    "numerical": 20,
+    "total": 68,
+    "failures": 0,
+    "skipped": 0
+  },
+  "checks": {
+    "entry_validation": "passed: 26 entries",
+    "index_check": "passed",
+    "catalog_rebuild": "byte-identical catalog.json, INDEX.md and COVERAGE.md",
+    "scaffold": "passed",
+    "workflow_global_comparison": "byte-identical"
+  },
+  "baseline_digests": {
+    "skills/diminn-workflow/SKILL.md": "f7331279c307cf865fd09336281c46a40cb381607e0bb62eac2c1aae5d324105",
+    "skills/agentix-knowledge/catalog.json": "e70c1a28b0770934915d031bdfc889963cedf2ea9633aad8f482c6f8acd753aa",
+    "skills/agentix-knowledge/scripts/search.py": "103c9660993275e6ed590843517cc026b135bddf0b48918324452a536575edf2",
+    "skills/agentix-knowledge/scripts/common.py": "095bc98209e7e065dae62045b13b175b2a003ab92a17fbbec603d7fd4540b650",
+    "tests/knowledge/scenarios-foundation.json": "8685bbfd9c42787f582de97f77ca9af556853b9c0b2c96aaf5f986fb128e718a"
+  },
+  "blocker": {
+    "dependency": "PyTorch",
+    "evidence": "importlib.util.find_spec(\"torch\") returned None; CPU wheel index lists 2.9.1+cpu for this interpreter",
+    "approval_reason": "Phase 2.4 brief section 8 prohibits dependency installation without approval; final instruction requires stopping for approval-dependent blockers",
+    "proposal": "Create .venv-ml with --system-site-packages to reuse existing numerical dependencies, then install torch==2.9.1+cpu from https://download.pytorch.org/whl/cpu inside that environment. No CUDA packages requested."
+  },
+  "scope_limits": [
+    "No Phase 2.4 entries authored or promoted yet.",
+    "Baseline source claims were not re-audited during this recovery check.",
+    "No dependency installation, Git staging, commit, push, reset or discard performed."
+  ],
+  "approval": {
+    "status": "approved",
+    "user_message": "ok",
+    "scope": "Create .venv-ml and install torch==2.9.1+cpu from official CPU index; no Git staging/commit/push approval."
+  },
+  "workspace_file_sha256": {
+    ".agentix/flows/foundation-validation.mmd": "3b3df4f23cb6c4f36c85fc413806856cbae9b6fac0358ad78fc5645b3562f5f4",
+    "docs/evaluation/foundation-source-review.json": "74c0e077ce0e0c374ee977bdb299bc627bda85c12121196c82083b4446ae0fab",
+    "docs/evaluation/phase-2.3-results.json": "63977fe3e39ee374bfce63e1cad799dde5ff1c64f77fe7934b2e7b0c948f4a86",
+    "docs/evaluation/phase-2.3-retrieval.md": "6c9ea803bdaef3b44d38c7398722e9ff8817dd7feee5bfdafb3162eaec3c55fc",
+    "docs/evaluation/phase-2.3-validation.json": "f7c16fff6c5ca26c5e8b955498ed21889e3e39729796b5bc3c9fd3a4c2ac6a1f",
+    "docs/guides/mathematics-statistics.md": "208709c19648df2ff09f18ed87c91d5ab47696cbafa8ed032972026b4f038dd4",
+    "docs/phase-2.3-report.md": "089afba8b60c44e165ebea5d104f3c7d17bf87ea63a399a041172b5917c3b6a4",
+    "requirements-numerical.txt": "216fc4a017e9231ca5cc2f8ea7519f834391845a8b256fa028d8b563f301cad3",
+    "scripts/compare_retrieval.py": "ce0c21a8789b9c1e8316de90dc02a77e6d755270f4885cb11a14d8d585df00b9",
+    "skills/agentix-knowledge/references/mathematics/math-calculus-backprop.md": "c2b9bf9ae5091b49df37c8b8017d824d7ab2e3a0823584e0cfc505f805d25854",
+    "skills/agentix-knowledge/references/mathematics/math-constrained-optimization.md": "d4fa47053ba25ea93d51a257a9d972c1021d909e26f0240c7e8e5888aed0e5f4",
+    "skills/agentix-knowledge/references/mathematics/math-factorization-conditioning.md": "5b2948e0d19b324f914f17936f32589e996225dd9ef4592c26569cf2c813474d",
+    "skills/agentix-knowledge/references/mathematics/math-gradient-optimizers.md": "e608d09897dc3d8c147b80faf9e73d39c5dbb7bca07927cb395aa1fbb1147a3e",
+    "skills/agentix-knowledge/references/mathematics/math-graphs.md": "c3f4e1b1cd3de4783bfb67792580af68ff3fdf880b2a115abf7d756b738ba571",
+    "skills/agentix-knowledge/references/mathematics/math-information-theory.md": "1f859bf247acc5e4e5db2efdf9d02a942c3fd91601d33b375962a2b5a82cde53",
+    "skills/agentix-knowledge/references/mathematics/math-linear-maps.md": "148172065be1bdbf9c0e35baaecaa1edda3565cfeb51ed24c1f82dc830b65242",
+    "skills/agentix-knowledge/references/mathematics/math-projections.md": "d4107798606b4af97fff7ba82de853eb75e2479a79ed17163bd7063a956dd8ed",
+    "skills/agentix-knowledge/references/mathematics/math-stable-numerics.md": "cbac3c2b432dc183590ac48ec8ccca55c208868f012981db9ab0806071ee5a3a",
+    "skills/agentix-knowledge/references/mathematics/math-svd-pca.md": "a421ffec7f305935b4e4683e3f2eb305254f2954b5361f71cae42b266b450a67",
+    "skills/agentix-knowledge/references/probability-statistics/stats-bayesian.md": "7cfcc6672d0130fa529abd4e649f3a82ccd5205c16a41fcbb7c31b42b5665944",
+    "skills/agentix-knowledge/references/probability-statistics/stats-continuous-distributions.md": "43b9ec80789036a6517ffbbe6700f6d3fc9a0efe876bc67f56b04bada83fe80a",
+    "skills/agentix-knowledge/references/probability-statistics/stats-descriptive.md": "85cc64c799cb6ea60e364dde0a47f45b52406e598bb65becb4ff534785d6a903",
+    "skills/agentix-knowledge/references/probability-statistics/stats-discrete-distributions.md": "a8604e473828f78cb955cd8c15cac72ce5b5549dd6fb2ad2db8fe540e03a9542",
+    "skills/agentix-knowledge/references/probability-statistics/stats-estimation.md": "00f87cc6fa01ca8585303ec23da41e9eabdcb00fa3346ef3a1c43fb18b64b974",
+    "skills/agentix-knowledge/references/probability-statistics/stats-experiments.md": "2c9c846b86766011ac180dfbdd3087da4d8c3d15ef0649b8018c846ce503a154",
+    "skills/agentix-knowledge/references/probability-statistics/stats-hypothesis-tests.md": "067d54bb740820d7d6115eb17cc2dcf8a07d5e96dc4c0480a1e110868df6a88d",
+    "skills/agentix-knowledge/references/probability-statistics/stats-monte-carlo.md": "69308fe7fd8d453ba8b7b40e464a868ddf2594a077ebfdde3835f430e0bf5949",
+    "skills/agentix-knowledge/references/probability-statistics/stats-probability.md": "fbaaffe2bc2f4a629ab35a9a1b1dd7250125150cdd87df3695f031d30589bc52",
+    "skills/agentix-knowledge/references/probability-statistics/stats-regression.md": "46841cc1c865fa16979a745180e410c091c16432786a2e31e95dd8f41a144589",
+    "tests/knowledge/scenarios-foundation.json": "8685bbfd9c42787f582de97f77ca9af556853b9c0b2c96aaf5f986fb128e718a",
+    "tests/knowledge/test_relevance.py": "37e56c25711e43dccaf3fab08a1eb9fc6ebc2477c118d1a4b064ef1b70b44345",
+    "tests/numerical/test_foundation.py": "f22a9b1805585f3bd2d4ca6969599c1b5552843cca6cea53562d7b5da0914115",
+    ".agentix/ARCHITECTURE.mmd": "4912f8516a22bb64d938aa46c4f26c9bd83f6d3152e80dd33db081f161dc5176",
+    ".agentix/DECISIONS.md": "d1e6dfa5ac19b019b241255c38bc27f05ff60208c26f1c914b91bb4c46a5b686",
+    ".agentix/FILE_MAP.json": "cee3d973ee3b90f4ad30576a87db6de9796b9618da7deeec9a04e1d164eaaa72",
+    ".agentix/HANDOFF.md": "409c8abe4042d5dd6afd41e909f12f63f4f139fda790947bbe6a42421603e5c0",
+    ".agentix/INDEX.md": "28c62c78c4dfd1f1623f5cbf6e87e0d2cdcfc4796d09aa4b5ca112397cc585f5",
+    ".agentix/PROJECT_CONTEXT.md": "b08efb6cd3273568f8c64b69775412bdc1095fc8a6e71d4329b445c8e2e971f2",
+    ".agentix/STATE.json": "f5d3271e80700e1fbea9d8c72f29a282f73ac662110752647860ec18f6497f6c",
+    ".agentix/flows/catalog-generation.mmd": "8efbf164cadf594a964e6d4bd8b8a3de6d76e2c656ef0798075fd2f53ababbee",
+    ".agentix/flows/context-recovery.mmd": "b849d3c6f5fd1b5fabffb9b14207e7ec8edb1ce94d13d77039de4fdf494eaad8",
+    ".agentix/flows/knowledge-ingestion.mmd": "261079a479aae2ceca10b3ce8e8a9afed67c0c679aeb41ed8b81f4db65ef7a30",
+    ".agentix/flows/knowledge-retrieval.mmd": "33ec43961b726539132e902ea2c874e49bd91b8a399af89a5ae6ed97868ae49a",
+    ".agentix/flows/search-engine.mmd": "0a12a547dcb67c29f238f9d8a2d83caea59ac98b2b6b7df4e7aade0311932a55",
+    ".agentix/flows/session-lifecycle.mmd": "6be0ba2afde53bdf73a8c6d38aa8819b737c0758a5b5cd550fa40ad0562926b6",
+    ".agentix/flows/source-verification.mmd": "f5c38a812f8b7bb5992fcdcde19e921734d1e6d92e5c554d8048b3478dd1e0ee",
+    ".gitignore": "d95d2ad8676164e373e02c28b9640146114dcda77d5cc6d18261e877c47da55c",
+    "AI_USAGE.md": "7acc8d54786045040320c36203d0dd870a11828d79b5743914a510fc94e78d41",
+    "CHANGELOG.md": "067ec12f5dd0b886ce3e160ca0218aedc6692b2aa58c779189f989fca76431cc",
+    "CONTRIBUTING.md": "5df6b87a778b599cfadc1e5ed118255b44621df0638def2158a77c1ea5dc5072",
+    "README.md": "0541273494820ab84db07007f40a574d1544f3a7a0c4609618bccf3c956325b0",
+    "docs/architecture/agentix.mmd": "70886de208001121facd7f39524e5f57a47dd306a24d789559424c86bb92dee4",
+    "docs/architecture/knowledge-library.md": "c7f0d3f658dd6b544ad5ba8c4b76d8f019e9e8526bfc3da2377b40996256492c",
+    "docs/architecture/lifecycle.md": "32a82a671db980bf158289db4f3ed56bb44b966b52819e3333ae9917083f9046",
+    "docs/architecture/overview.md": "0404585039876dd4044437a8c0fe19159921bb44170cf418d8cc78604eef1bb9",
+    "docs/architecture/workflow-import.md": "0d3b0c4078f6ce1817d9116bdf7c9a68ec7c4388c26c66edbf416cd4a3be3bdb",
+    "docs/evaluation/knowledge-retrieval.md": "76351fbdba78945a244ebeeda97be448ac79ff47828a6e1aa0b95e301635cfa3",
+    "docs/evaluation/retrieval-results.json": "2e977c66e5e5f02e571ab272d809016229eea161dc8da25ca1d43316a118e038",
+    "docs/guides/installation.md": "59d790f5affb27b14f34f2cdb8213ae38583f3f27cbd1abc7f9834d265b1d8a0",
+    "docs/guides/knowledge-search.md": "46510b8948b6914d418769cadf8808aa9be6f05f464b448bb7970343d34193e7",
+    "docs/guides/usage.md": "2ee2701ed0346c329180821abfea38947fff5061870ee5ea7a980806dead48aa",
+    "docs/guides/validation.md": "7b55e7b7ccc3f7ae353678682a2f85c87fcf85c220419a8025f51cf1017b5e5c",
+    "docs/phase-2-report.md": "c3e8785905e464ffd4515443e2501ee7e3d62f42e0393f4930b45c9287f2304a",
+    "docs/roadmap.md": "9f9daee6ab5cc48d42eeae1e807d623d0358c8cf653c94f55affc358191dd423",
+    "scripts/benchmark_knowledge.py": "d7473801d466603628cae36a36a32bb082a739afce875f489ae3722ed3dfd242",
+    "scripts/validate_scaffold.py": "a03214678d4f955dac3e2a3976a21bcc8827bd989a86de46de07f5181807d6c5",
+    "skills/agentix-flowmap/SKILL.md": "bda9ee66327c94a69cef44ecf9e99c0de833d4a2406f02c37f3cdc2360c78a9d",
+    "skills/agentix-flowmap/references/map-contract.md": "0c2a32aee040ae321cd2cc87f97b94d764531d3d3b409ddb1eabb2eba440e12b",
+    "skills/agentix-flowmap/scripts/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-flowmap/templates/ARCHITECTURE.mmd": "d7cfa8716adcd804fa9a08f3960d52a0ce5dd300c170e3541270ff0dfed3e50b",
+    "skills/agentix-flowmap/templates/DECISIONS.md": "e0225526aca9260db728b29e021fe3c10ef12bb4a40aea272a9e813100c6f1e2",
+    "skills/agentix-flowmap/templates/FILE_MAP.json": "06a11601241810979f1a76b9c08fc43c68c1610f689472fbca0d25e9ffd10633",
+    "skills/agentix-flowmap/templates/HANDOFF.md": "9e866ff8c8111fa29325b9a7acdcf65d0997867b8a64f8f63fbe3072a5764be7",
+    "skills/agentix-flowmap/templates/INDEX.md": "06d6af0600775e3f3e77080a14e2c52f3a93a40d096068bca401517d1f2dbb22",
+    "skills/agentix-flowmap/templates/PROJECT_CONTEXT.md": "460fbe99e0e6f4a0d08471ac93f48556695ee80288781db986a8dac14eef704c",
+    "skills/agentix-flowmap/templates/STATE.json": "010772dc99ba88fdfd29b117593702f6d409dc412acee63827a3bd32a4c1e739",
+    "skills/agentix-flowmap/templates/flows/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/COVERAGE.md": "cb1a728d5a63b81a60f0c1973a01661a4eb115f222294d33714602b7c7339686",
+    "skills/agentix-knowledge/INDEX.md": "9ae83721835717908a343d03da8dac08a6a9db125b384cce9693d87adc51dd8e",
+    "skills/agentix-knowledge/SKILL.md": "d572b260b7f64346f2fc5dcae17cbaa6f841ff0ee9cf732d6f2853a002c4aa14",
+    "skills/agentix-knowledge/catalog.json": "e70c1a28b0770934915d031bdfc889963cedf2ea9633aad8f482c6f8acd753aa",
+    "skills/agentix-knowledge/references/README.md": "06c06fcf2662472df5f17e2c72756abe978fcdea334107919d5a68040dde3e74",
+    "skills/agentix-knowledge/references/ai-ml/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/architecture/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/backend/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/big-data/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/cloud-computing/cloud-architecture-review.md": "6b4d3f927fc6536989461e72a31f6cae6a19f2268fceea946d237b653a69aaf2",
+    "skills/agentix-knowledge/references/computer-vision/cv-coco-metrics.md": "c71a78284863c0e97002f0b692f07bdcd2dc49842013053eee9cc6e9865ef59b",
+    "skills/agentix-knowledge/references/data-engineering/de-idempotent-etl.md": "1e464f1f4ce8259b814266cbed267b300fc7b91dc70ecf10cd0a167edfcb5087",
+    "skills/agentix-knowledge/references/data-science/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/data-visualization/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/database/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/deep-learning/dl-pytorch-cnn.md": "3305152732b6435386449b7a1ba21bd8edc5fd2cddb3673fcb40314a13d54d0d",
+    "skills/agentix-knowledge/references/devops/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/frontend/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/generative-ai/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/high-performance-computing/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/llm-agents/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/machine-learning/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/mathematics/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/mlops/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/model-optimization/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/nlp/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/probability-statistics/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/programming/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/reinforcement-learning/rl-ppo-dqn.md": "eda71145aec59d08230c383ec4df1b519d5d3bef9d4e33df51dd13bbb444b5cc",
+    "skills/agentix-knowledge/references/research/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/responsible-ai/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/security/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/testing/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/references/time-series/ts-temporal-validation.md": "1b23e3a367d5e1eca769c0ad2d45615bc992c81b84c6d6ae80088c6ce8d17412",
+    "skills/agentix-knowledge/references/troubleshooting/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "skills/agentix-knowledge/schemas/knowledge.schema.json": "59c3993cea2638ebd0830e5f8ce14f87c7f0e5e2123f10de6a6ef9cc2ab17fe1",
+    "skills/agentix-knowledge/scripts/common.py": "095bc98209e7e065dae62045b13b175b2a003ab92a17fbbec603d7fd4540b650",
+    "skills/agentix-knowledge/scripts/index.py": "95bfb3f448b39e27adf3369884477285024e81b00d0b4e2ec41d8bfefd926328",
+    "skills/agentix-knowledge/scripts/search.py": "103c9660993275e6ed590843517cc026b135bddf0b48918324452a536575edf2",
+    "skills/agentix-knowledge/scripts/validate.py": "2aa6def33acca27c4b189a6ff808934c1cb01e7871fb12dc9fc4c247c87ee897",
+    "skills/agentix-knowledge/taxonomy.json": "fb8586b927d0f39f3092a098e471ddd2c386a72fc4456e3c7fe10d375ee089d9",
+    "skills/agentix-knowledge/templates/knowledge-entry.md": "3b07e8f7c7b4e20b223e159f442d12db0ed2ae9cd44a4b8c03b2146ce78755f0",
+    "skills/diminn-workflow/SKILL.md": "f7331279c307cf865fd09336281c46a40cb381607e0bb62eac2c1aae5d324105",
+    "tests/flowmap/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/integration/test_knowledge_lifecycle.py": "ed36bff1744f6a518c0c11796f32deca4dac5457f538d19dd96eecdb9f45a512",
+    "tests/integration/test_scaffold.py": "51aa5a70c821253a67cde25c4740852023c976fe7ee6772cbc89bb54bd42c10c",
+    "tests/knowledge/scenarios.json": "ec4126bc8be111fe1b428fcfd663cf3a12f4a96b14b8681a4f81f74b7a3b6304",
+    "tests/knowledge/test_benchmark.py": "7bb494fe858ba33b4227825af9d664023663d0fbccc94af6cbc3e038143c82ee",
+    "tests/knowledge/test_knowledge.py": "8d95315b860e584e286f1cf438ea587b42afc63889a42b9311953e5a7288735c"
+  },
+  "baseline_entries": [
+    {
+      "id": "cloud-architecture-review",
+      "path": "references/cloud-computing/cloud-architecture-review.md",
+      "sha256": "6b4d3f927fc6536989461e72a31f6cae6a19f2268fceea946d237b653a69aaf2"
+    },
+    {
+      "id": "cv-coco-metrics",
+      "path": "references/computer-vision/cv-coco-metrics.md",
+      "sha256": "c71a78284863c0e97002f0b692f07bdcd2dc49842013053eee9cc6e9865ef59b"
+    },
+    {
+      "id": "de-idempotent-etl",
+      "path": "references/data-engineering/de-idempotent-etl.md",
+      "sha256": "1e464f1f4ce8259b814266cbed267b300fc7b91dc70ecf10cd0a167edfcb5087"
+    },
+    {
+      "id": "dl-pytorch-cnn",
+      "path": "references/deep-learning/dl-pytorch-cnn.md",
+      "sha256": "3305152732b6435386449b7a1ba21bd8edc5fd2cddb3673fcb40314a13d54d0d"
+    },
+    {
+      "id": "math-calculus-backprop",
+      "path": "references/mathematics/math-calculus-backprop.md",
+      "sha256": "c2b9bf9ae5091b49df37c8b8017d824d7ab2e3a0823584e0cfc505f805d25854"
+    },
+    {
+      "id": "math-constrained-optimization",
+      "path": "references/mathematics/math-constrained-optimization.md",
+      "sha256": "d4fa47053ba25ea93d51a257a9d972c1021d909e26f0240c7e8e5888aed0e5f4"
+    },
+    {
+      "id": "math-factorization-conditioning",
+      "path": "references/mathematics/math-factorization-conditioning.md",
+      "sha256": "5b2948e0d19b324f914f17936f32589e996225dd9ef4592c26569cf2c813474d"
+    },
+    {
+      "id": "math-gradient-optimizers",
+      "path": "references/mathematics/math-gradient-optimizers.md",
+      "sha256": "e608d09897dc3d8c147b80faf9e73d39c5dbb7bca07927cb395aa1fbb1147a3e"
+    },
+    {
+      "id": "math-graphs",
+      "path": "references/mathematics/math-graphs.md",
+      "sha256": "c3f4e1b1cd3de4783bfb67792580af68ff3fdf880b2a115abf7d756b738ba571"
+    },
+    {
+      "id": "math-information-theory",
+      "path": "references/mathematics/math-information-theory.md",
+      "sha256": "1f859bf247acc5e4e5db2efdf9d02a942c3fd91601d33b375962a2b5a82cde53"
+    },
+    {
+      "id": "math-linear-maps",
+      "path": "references/mathematics/math-linear-maps.md",
+      "sha256": "148172065be1bdbf9c0e35baaecaa1edda3565cfeb51ed24c1f82dc830b65242"
+    },
+    {
+      "id": "math-projections",
+      "path": "references/mathematics/math-projections.md",
+      "sha256": "d4107798606b4af97fff7ba82de853eb75e2479a79ed17163bd7063a956dd8ed"
+    },
+    {
+      "id": "math-stable-numerics",
+      "path": "references/mathematics/math-stable-numerics.md",
+      "sha256": "cbac3c2b432dc183590ac48ec8ccca55c208868f012981db9ab0806071ee5a3a"
+    },
+    {
+      "id": "math-svd-pca",
+      "path": "references/mathematics/math-svd-pca.md",
+      "sha256": "a421ffec7f305935b4e4683e3f2eb305254f2954b5361f71cae42b266b450a67"
+    },
+    {
+      "id": "rl-ppo-dqn",
+      "path": "references/reinforcement-learning/rl-ppo-dqn.md",
+      "sha256": "eda71145aec59d08230c383ec4df1b519d5d3bef9d4e33df51dd13bbb444b5cc"
+    },
+    {
+      "id": "stats-bayesian",
+      "path": "references/probability-statistics/stats-bayesian.md",
+      "sha256": "7cfcc6672d0130fa529abd4e649f3a82ccd5205c16a41fcbb7c31b42b5665944"
+    },
+    {
+      "id": "stats-continuous-distributions",
+      "path": "references/probability-statistics/stats-continuous-distributions.md",
+      "sha256": "43b9ec80789036a6517ffbbe6700f6d3fc9a0efe876bc67f56b04bada83fe80a"
+    },
+    {
+      "id": "stats-descriptive",
+      "path": "references/probability-statistics/stats-descriptive.md",
+      "sha256": "85cc64c799cb6ea60e364dde0a47f45b52406e598bb65becb4ff534785d6a903"
+    },
+    {
+      "id": "stats-discrete-distributions",
+      "path": "references/probability-statistics/stats-discrete-distributions.md",
+      "sha256": "a8604e473828f78cb955cd8c15cac72ce5b5549dd6fb2ad2db8fe540e03a9542"
+    },
+    {
+      "id": "stats-estimation",
+      "path": "references/probability-statistics/stats-estimation.md",
+      "sha256": "00f87cc6fa01ca8585303ec23da41e9eabdcb00fa3346ef3a1c43fb18b64b974"
+    },
+    {
+      "id": "stats-experiments",
+      "path": "references/probability-statistics/stats-experiments.md",
+      "sha256": "2c9c846b86766011ac180dfbdd3087da4d8c3d15ef0649b8018c846ce503a154"
+    },
+    {
+      "id": "stats-hypothesis-tests",
+      "path": "references/probability-statistics/stats-hypothesis-tests.md",
+      "sha256": "067d54bb740820d7d6115eb17cc2dcf8a07d5e96dc4c0480a1e110868df6a88d"
+    },
+    {
+      "id": "stats-monte-carlo",
+      "path": "references/probability-statistics/stats-monte-carlo.md",
+      "sha256": "69308fe7fd8d453ba8b7b40e464a868ddf2594a077ebfdde3835f430e0bf5949"
+    },
+    {
+      "id": "stats-probability",
+      "path": "references/probability-statistics/stats-probability.md",
+      "sha256": "fbaaffe2bc2f4a629ab35a9a1b1dd7250125150cdd87df3695f031d30589bc52"
+    },
+    {
+      "id": "stats-regression",
+      "path": "references/probability-statistics/stats-regression.md",
+      "sha256": "46841cc1c865fa16979a745180e410c091c16432786a2e31e95dd8f41a144589"
+    },
+    {
+      "id": "ts-temporal-validation",
+      "path": "references/time-series/ts-temporal-validation.md",
+      "sha256": "1b23e3a367d5e1eca769c0ad2d45615bc992c81b84c6d6ae80088c6ce8d17412"
+    }
+  ],
+  "gpu_approval": {
+    "user_message": "t muon chuyen sang GPU de nhanh toc do",
+    "scope": "Switch project ML environment to CUDA and measure actual GPU execution; CPU support remains required."
+  }
+}

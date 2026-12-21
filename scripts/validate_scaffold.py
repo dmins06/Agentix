@@ -44,7 +44,7 @@ REQUIRED_DIRS = [
     'skills/agentix-flowmap/templates/flows',
     'tests/knowledge', 'tests/flowmap', 'tests/integration',
 ] + [f'skills/agentix-knowledge/references/{domain}' for domain in DOMAINS]
-SKIP_DIRS = {'.git', '.venv', '__pycache__', '.pytest_cache', 'node_modules'}
+SKIP_DIRS = {'.git', '.venv', '.venv-ml', '__pycache__', '.pytest_cache', 'node_modules'}
 
 
 def source_files(root):
