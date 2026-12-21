@@ -7,8 +7,91 @@ Read the [coverage tracker](COVERAGE.md) for intended domains and gaps, the [ent
 | Domain | Entry | Status | Versions |
 | --- | --- | --- | --- |
 | cloud-computing | [Cloud data architecture review dimensions](references/cloud-computing/cloud-architecture-review.md) | verified | google-cloud-framework=accessed-2026-12-20 |
+| computer-vision | [Image augmentation, geometric transforms and camera geometry](references/computer-vision/cv-augmentation-geometry.md) | verified | numpy=2.5.1; python=3.13.15; scipy=1.18.0 |
+| computer-vision | [Image classification architectures: CNN families and Vision Transformers](references/computer-vision/cv-classification-architectures.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
 | computer-vision | [COCO object detection evaluation metrics](references/computer-vision/cv-coco-metrics.md) | verified | cocoapi=master-accessed-2026-12-20 |
+| computer-vision | [Object detection architectures: Faster R-CNN, SSD, YOLO and DETR](references/computer-vision/cv-detection-architectures.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| computer-vision | [Object detection foundations: bounding boxes, IoU, NMS and mAP](references/computer-vision/cv-detection-foundations.md) | verified | numpy=2.5.1; python=3.13.15 |
+| computer-vision | [Image filtering, edge detection and morphological operations](references/computer-vision/cv-filtering-morphology.md) | verified | numpy=2.5.1; python=3.13.15; scipy=1.18.0 |
+| computer-vision | [Digital image representation, color spaces and thresholding](references/computer-vision/cv-image-foundations.md) | verified | numpy=2.5.1; python=3.13.15; scipy=1.18.0 |
+| computer-vision | [Image segmentation: semantic, instance, panoptic and core architectures](references/computer-vision/cv-segmentation-architectures.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| computer-vision | [Segmentation evaluation metrics and Dice loss](references/computer-vision/cv-segmentation-metrics.md) | verified | numpy=2.5.1; python=3.13.15; scipy=1.18.0 |
+| computer-vision | [Object tracking, optical flow, multimodal vision and edge CV](references/computer-vision/cv-tracking-video-multimodal.md) | verified | numpy=2.5.1; python=3.13.15; scipy=1.18.0 |
+| computer-vision | [Transfer learning, fine-tuning and class imbalance in computer vision](references/computer-vision/cv-transfer-learning.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
 | data-engineering | [Retry-safe ETL tasks with Airflow](references/data-engineering/de-idempotent-etl.md) | verified | apache-airflow=2.10.5 |
+| deep-learning | [Attention and self-attention mechanisms](references/deep-learning/dl-attention.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
+| deep-learning | [Autoencoders and Variational Autoencoders](references/deep-learning/dl-autoencoders.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
+| deep-learning | [Reproducibility, checkpoints and inference correctness](references/deep-learning/dl-checkpoints-inference.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
+| deep-learning | [CNN convolution, padding, stride and pooling](references/deep-learning/dl-convolution.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
+| deep-learning | [Initialization, normalization and regularization](references/deep-learning/dl-initialization-regularization.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
+| deep-learning | [MLP forward propagation and backpropagation](references/deep-learning/dl-mlp-backprop.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
 | deep-learning | [PyTorch CNN classification and CUDA memory checks](references/deep-learning/dl-pytorch-cnn.md) | verified | pytorch=2.9; torchvision=0.24 |
+| deep-learning | [RNN, LSTM and GRU sequence modeling](references/deep-learning/dl-recurrent-networks.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
+| deep-learning | [PyTorch tensors, autograd and device management](references/deep-learning/dl-tensors-autograd.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
+| deep-learning | [Training diagnostics and numerical debugging](references/deep-learning/dl-training-diagnostics.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
+| deep-learning | [Dataset, DataLoader and training loops](references/deep-learning/dl-training-loops.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
+| deep-learning | [Transformer architecture and sequence masks](references/deep-learning/dl-transformer.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
+| mathematics | [Calculus, chain rule and backpropagation](references/mathematics/math-calculus-backprop.md) | verified | numpy=2.5.1 |
+| mathematics | [Convex objectives, Newton steps and constrained optimization](references/mathematics/math-constrained-optimization.md) | verified | numpy=2.5.1 |
+| mathematics | [QR, Cholesky and numerical conditioning](references/mathematics/math-factorization-conditioning.md) | verified | numpy=2.5.1 |
+| mathematics | [Gradient descent, momentum, RMSProp, Adam and AdamW](references/mathematics/math-gradient-optimizers.md) | verified | numpy=2.5.1 |
+| mathematics | [Sets, combinatorics, graphs and dependency DAGs](references/mathematics/math-graphs.md) | verified | numpy=2.5.1 |
+| mathematics | [Entropy, cross-entropy, KL divergence and mutual information](references/mathematics/math-information-theory.md) | verified | numpy=2.5.1; scipy=1.18.0 |
+| mathematics | [Vectors, matrices, tensors and linear maps](references/mathematics/math-linear-maps.md) | verified | numpy=2.5.1 |
+| mathematics | [Norms, orthogonal projections and least squares](references/mathematics/math-projections.md) | verified | numpy=2.5.1 |
+| mathematics | [Floating-point precision, stable softmax and numerical differentiation](references/mathematics/math-stable-numerics.md) | verified | numpy=2.5.1; scipy=1.18.0 |
+| mathematics | [Eigenvectors, SVD and principal component analysis](references/mathematics/math-svd-pca.md) | verified | numpy=2.5.1 |
+| machine-learning | [Anomaly detection and novelty scoring](references/machine-learning/ml-anomaly-detection.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| machine-learning | [Bagging and ensemble variance reduction](references/machine-learning/ml-bagging.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| machine-learning | [Classification metrics and decision thresholds](references/machine-learning/ml-classification-metrics.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| machine-learning | [K-Means, hierarchical clustering and DBSCAN](references/machine-learning/ml-clustering.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| machine-learning | [Cross-validation and hyperparameter optimization](references/machine-learning/ml-cross-validation.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| machine-learning | [Decision Trees and splitting criteria](references/machine-learning/ml-decision-trees.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| data-science | [Feature engineering, scaling and encoding](references/data-science/ml-feature-engineering.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| machine-learning | [Gradient Boosting, XGBoost and histogram implementations](references/machine-learning/ml-gradient-boosting.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| machine-learning | [Imbalanced learning, calibration and sampling](references/machine-learning/ml-imbalance-calibration.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| data-science | [Data leakage and reproducible pipelines](references/data-science/ml-leakage-pipelines.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| machine-learning | [Learning paradigms, generalization and bias-variance](references/machine-learning/ml-learning-foundations.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| machine-learning | [Linear and logistic regression implementation](references/machine-learning/ml-linear-logistic.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| machine-learning | [Naive Bayes and conditional independence](references/machine-learning/ml-naive-bayes.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| machine-learning | [K-Nearest Neighbors classification and regression](references/machine-learning/ml-nearest-neighbors.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| machine-learning | [PCA and dimensionality reduction workflows](references/machine-learning/ml-pca-workflow.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| data-science | [Data preprocessing and missing values](references/data-science/ml-preprocessing-missing.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| machine-learning | [Random Forest training and evaluation](references/machine-learning/ml-random-forest.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| machine-learning | [Regression metrics and residual diagnostics](references/machine-learning/ml-regression-metrics.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| machine-learning | [Support Vector Machines and kernel methods](references/machine-learning/ml-svm-kernels.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| nlp | [Text classification, sentiment analysis, NER and information extraction](references/nlp/nlp-classification-ner.md) | verified | python=3.13.15; scikit-learn=1.9.0 |
+| nlp | [Word embeddings, contextual representations and cosine similarity](references/nlp/nlp-embeddings-similarity.md) | verified | numpy=2.5.1; python=3.13.15 |
+| nlp | [NLP evaluation metrics: F1, perplexity, BLEU, ROUGE, BERTScore and leakage](references/nlp/nlp-evaluation-leakage.md) | verified | numpy=2.5.1; python=3.13.15 |
+| nlp | [Translation, summarization, question answering and semantic retrieval](references/nlp/nlp-generation-retrieval.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0 |
+| nlp | [Pretrained NLP Transformer families: BERT, RoBERTa, GPT, T5 and PhoBERT](references/nlp/nlp-pretrained-transformers.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| nlp | [NLP sequence modeling: seq2seq, teacher forcing and attention masks](references/nlp/nlp-sequence-modeling.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| nlp | [NLP text preprocessing, tokenization, Bag of Words and TF-IDF](references/nlp/nlp-text-foundations.md) | verified | python=3.13.15; scikit-learn=1.9.0 |
+| nlp | [Vietnamese NLP: Unicode normalization, word segmentation and PhoBERT](references/nlp/nlp-vietnamese-processing.md) | verified | python=3.13.15; scikit-learn=1.9.0 |
+| reinforcement-learning | [Continuous control RL: DDPG, TD3, SAC and algorithm selection](references/reinforcement-learning/rl-continuous-control.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| reinforcement-learning | [Deep Q-Networks: replay buffers, target networks, Double and Dueling DQN](references/reinforcement-learning/rl-dqn-variants.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| reinforcement-learning | [Multi-armed bandits, exploration and dynamic programming](references/reinforcement-learning/rl-dynamic-programming-bandits.md) | verified | numpy=2.5.1; python=3.13.15 |
+| reinforcement-learning | [RL environments, terminated vs truncated episodes and reproducibility](references/reinforcement-learning/rl-environments-reproducibility.md) | verified | numpy=2.5.1; python=3.13.15 |
+| reinforcement-learning | [Markov Decision Processes, returns and Bellman equations](references/reinforcement-learning/rl-mdp-bellman.md) | verified | numpy=2.5.1; python=3.13.15 |
+| reinforcement-learning | [Monte Carlo, Temporal Difference, SARSA and Q-Learning](references/reinforcement-learning/rl-monte-carlo-td.md) | verified | numpy=2.5.1; python=3.13.15 |
+| reinforcement-learning | [Policy gradients, Actor-Critic, GAE and clipped surrogate objectives](references/reinforcement-learning/rl-policy-gradients-ppo.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
 | reinforcement-learning | [PPO and DQN algorithm selection](references/reinforcement-learning/rl-ppo-dqn.md) | verified | Conceptual; no software compatibility claim |
+| reinforcement-learning | [Reward design, unstable rewards, offline, model-based and safe RL](references/reinforcement-learning/rl-reward-advanced.md) | verified | numpy=2.5.1; python=3.13.15 |
+| probability-statistics | [Bayesian inference, conjugate updates and posterior decisions](references/probability-statistics/stats-bayesian.md) | verified | numpy=2.5.1; scipy=1.18.0 |
+| probability-statistics | [Continuous distributions and parameter conventions](references/probability-statistics/stats-continuous-distributions.md) | verified | numpy=2.5.1; scipy=1.18.0 |
+| probability-statistics | [Descriptive statistics, robust summaries and outliers](references/probability-statistics/stats-descriptive.md) | verified | numpy=2.5.1; scipy=1.18.0 |
+| probability-statistics | [Bernoulli, binomial, multinomial and Poisson distributions](references/probability-statistics/stats-discrete-distributions.md) | verified | numpy=2.5.1; scipy=1.18.0 |
+| probability-statistics | [Statistical estimation, MLE versus MAP, confidence intervals and bootstrap](references/probability-statistics/stats-estimation.md) | verified | numpy=2.5.1; scipy=1.18.0 |
+| probability-statistics | [Randomized experiments, A/B testing, effect size and sample size](references/probability-statistics/stats-experiments.md) | verified | numpy=2.5.1; scipy=1.18.0 |
+| probability-statistics | [Hypothesis tests, t-test assumptions, power and multiple comparisons](references/probability-statistics/stats-hypothesis-tests.md) | verified | numpy=2.5.1; scipy=1.18.0 |
+| probability-statistics | [Monte Carlo estimation, random seeds and reproducibility](references/probability-statistics/stats-monte-carlo.md) | verified | numpy=2.5.1; scipy=1.18.0 |
+| probability-statistics | [Probability, Bayes theorem, moments and limit laws](references/probability-statistics/stats-probability.md) | verified | numpy=2.5.1 |
+| probability-statistics | [Linear regression assumptions, residuals and logistic regression](references/probability-statistics/stats-regression.md) | verified | numpy=2.5.1; scipy=1.18.0 |
+| time-series | [Probabilistic time series, quantile loss, anomaly detection and concept drift](references/time-series/ts-advanced-probabilistic.md) | verified | numpy=2.5.1; python=3.13.15 |
+| time-series | [ARIMA, SARIMAX, VAR, state-space Kalman filtering and Prophet](references/time-series/ts-arima-state-space.md) | verified | numpy=2.5.1; python=3.13.15; statsmodels=0.15.0 |
+| time-series | [Deep learning for time series: LSTM, TCN, N-BEATS, TFT and patch models](references/time-series/ts-dl-forecasting.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| time-series | [Naive baselines, moving averages, exponential smoothing and ETS](references/time-series/ts-exponential-smoothing.md) | verified | numpy=2.5.1; python=3.13.15; statsmodels=0.15.0 |
+| time-series | [Forecast evaluation metrics, rolling-origin backtesting and leakage diagnostics](references/time-series/ts-forecast-evaluation.md) | verified | numpy=2.5.1; python=3.13.15 |
+| time-series | [Time series foundations: decomposition, stationarity, differencing, ACF and PACF](references/time-series/ts-foundations-stationarity.md) | verified | numpy=2.5.1; pandas=3.0.3; python=3.13.15; statsmodels=0.15.0 |
+| time-series | [Machine learning for time series: lags, rolling features and multi-step strategies](references/time-series/ts-ml-forecasting.md) | verified | numpy=2.5.1; pandas=3.0.3; python=3.13.15; scikit-learn=1.9.0 |
 | time-series | [Temporal validation and data leakage prevention](references/time-series/ts-temporal-validation.md) | verified | scikit-learn=1.6.1 |

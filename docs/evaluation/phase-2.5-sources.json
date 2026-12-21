@@ -1,0 +1,1064 @@
+{
+  "scope": "Phase 2.5 Specialized AI source verification ledger (33 new entries); manual review, not independent human acceptance.",
+  "entry_count": 33,
+  "unique_urls": 46,
+  "total_source_records": 72,
+  "entries": [
+    {
+      "id": "cv-augmentation-geometry",
+      "domain": "computer-vision",
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-augmentation-geometry.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Joint transformation of images, bounding boxes and segmentation masks; geometric and photometric augmentation semantics."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original explanation and examples; no source documentation mirrored.",
+          "title": "Transforming images, videos, boxes and more — Torchvision 0.29 documentation",
+          "url": "https://docs.pytorch.org/vision/stable/transforms.html",
+          "version": "0.29 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Affine transformations using inverse coordinate mapping and spline interpolation."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original explanation and examples; no source documentation mirrored.",
+          "title": "Multidimensional image processing (scipy.ndimage) — SciPy v1.18.0 Manual",
+          "url": "https://docs.scipy.org/doc/scipy/reference/ndimage.html",
+          "version": "1.18.0 documentation"
+        }
+      ]
+    },
+    {
+      "id": "cv-classification-architectures",
+      "domain": "computer-vision",
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-classification-architectures.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Residual skip connections y = F(x) + x mitigate optimization degradation in deep CNNs."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Deep Residual Learning for Image Recognition",
+          "url": "https://arxiv.org/abs/1512.03385",
+          "version": "arXiv:1512.03385 (CVPR 2016)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Depthwise separable convolutions factorize spatial and channel mixing to cut FLOPs and parameters."
+          ],
+          "kind": "original-research-preprint",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications",
+          "url": "https://arxiv.org/abs/1704.04861",
+          "version": "arXiv:1704.04861v1 (2017)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Compound scaling balances network depth, width and input resolution jointly."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+          "url": "https://arxiv.org/abs/1905.11946",
+          "version": "arXiv:1905.11946 (ICML 2019)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Patch tokenization with positional embeddings and Transformer encoder for image classification; weaker spatial inductive bias than CNNs."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "url": "https://arxiv.org/abs/2010.11929",
+          "version": "arXiv:2010.11929 (ICLR 2021)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Canonical classification model families (ResNet, DenseNet, MobileNet, EfficientNet, ViT) and multi-weight API."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Models and pre-trained weights — Torchvision 0.29 documentation",
+          "url": "https://docs.pytorch.org/vision/stable/models.html",
+          "version": "0.29 documentation"
+        }
+      ]
+    },
+    {
+      "id": "cv-detection-architectures",
+      "domain": "computer-vision",
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-detection-architectures.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Two-stage detection with shared convolutional features, Region Proposal Network (RPN) and RoI classification/regression."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+          "url": "https://arxiv.org/abs/1506.01497",
+          "version": "arXiv:1506.01497 (NeurIPS 2015)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Single-stage dense grid regression of bounding boxes and class probabilities in one forward pass."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "You Only Look Once: Unified, Real-Time Object Detection",
+          "url": "https://arxiv.org/abs/1506.02640",
+          "version": "arXiv:1506.02640 (CVPR 2016)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Set-based Transformer detection with learned object queries and bipartite Hungarian matching eliminating anchors and NMS."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "End-to-End Object Detection with Transformers",
+          "url": "https://arxiv.org/abs/2005.12872",
+          "version": "arXiv:2005.12872 (ECCV 2020)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Canonical detector families available in TorchVision (Faster R-CNN, FCOS, RetinaNet, SSD)."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Models and pre-trained weights — Torchvision 0.29 documentation",
+          "url": "https://docs.pytorch.org/vision/stable/models.html",
+          "version": "0.29 documentation"
+        }
+      ]
+    },
+    {
+      "id": "cv-detection-foundations",
+      "domain": "computer-vision",
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-detection-foundations.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Standard box coordinate conversions (xyxy, xywh, cxcywh), pairwise box_iou and greedy NMS semantics."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and independent NumPy implementation; no documentation mirrored.",
+          "title": "Operators — Torchvision 0.29 documentation",
+          "url": "https://docs.pytorch.org/vision/stable/ops.html",
+          "version": "0.29 documentation"
+        },
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "IoU-threshold matching and precision-recall interpolation conventions for AP/mAP."
+          ],
+          "kind": "maintainer-source",
+          "reuse": "Original summary only; no implementation copied.",
+          "title": "COCO API cocoeval.py",
+          "url": "https://raw.githubusercontent.com/cocodataset/cocoapi/master/PythonAPI/pycocotools/cocoeval.py",
+          "version": "master accessed 2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "cv-filtering-morphology",
+      "domain": "computer-vision",
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-filtering-morphology.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Spatial convolution/correlation, Gaussian/median filters, Sobel gradient operators, and binary morphological erosion/dilation/opening/closing."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original explanation and examples; no source documentation mirrored.",
+          "title": "Multidimensional image processing (scipy.ndimage) — SciPy v1.18.0 Manual",
+          "url": "https://docs.scipy.org/doc/scipy/reference/ndimage.html",
+          "version": "1.18.0 documentation"
+        }
+      ]
+    },
+    {
+      "id": "cv-image-foundations",
+      "domain": "computer-vision",
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-image-foundations.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "N-dimensional image array representation, spline interpolation resizing (zoom) and intensity operations."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original explanation and examples; no source documentation mirrored.",
+          "title": "Multidimensional image processing (scipy.ndimage) — SciPy v1.18.0 Manual",
+          "url": "https://docs.scipy.org/doc/scipy/reference/ndimage.html",
+          "version": "1.18.0 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Channel-first tensor conventions, dtype scaling and per-channel normalization semantics."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original explanation and examples; no source documentation mirrored.",
+          "title": "Transforming images, videos, boxes and more — Torchvision 0.29 documentation",
+          "url": "https://docs.pytorch.org/vision/stable/transforms.html",
+          "version": "0.29 documentation"
+        }
+      ]
+    },
+    {
+      "id": "cv-segmentation-architectures",
+      "domain": "computer-vision",
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-segmentation-architectures.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Symmetric encoder-decoder with spatial skip connections preserving fine localization."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+          "url": "https://arxiv.org/abs/1505.04597",
+          "version": "arXiv:1505.04597 (MICCAI 2015)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "DeepLabv3 atrous (dilated) convolutions and Atrous Spatial Pyramid Pooling (ASPP) for multi-scale dense context."
+          ],
+          "kind": "original-research-preprint",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Rethinking Atrous Convolution for Semantic Image Segmentation",
+          "url": "https://arxiv.org/abs/1706.05587",
+          "version": "arXiv:1706.05587v3 (2017)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "RoIAlign and parallel per-instance binary mask branch added to Faster R-CNN."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Mask R-CNN",
+          "url": "https://arxiv.org/abs/1703.06870",
+          "version": "arXiv:1703.06870 (ICCV 2017)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Promptable segmentation using an image encoder, prompt encoder (points/boxes/masks) and lightweight mask decoder."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Segment Anything",
+          "url": "https://arxiv.org/abs/2304.02643",
+          "version": "arXiv:2304.02643 (ICCV 2023)"
+        }
+      ]
+    },
+    {
+      "id": "cv-segmentation-metrics",
+      "domain": "computer-vision",
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-segmentation-metrics.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Differentiable Dice objective for foreground-background imbalanced segmentation."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "V-Net: Fully Convolutional Neural Networks for Volumetric Medical Image Segmentation",
+          "url": "https://arxiv.org/abs/1606.04797",
+          "version": "arXiv:1606.04797 (3DV 2016)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Binary morphological boundary extraction (mask XOR eroded mask) and distance transforms."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Multidimensional image processing (scipy.ndimage) — SciPy v1.18.0 Manual",
+          "url": "https://docs.scipy.org/doc/scipy/reference/ndimage.html",
+          "version": "1.18.0 documentation"
+        }
+      ]
+    },
+    {
+      "id": "cv-tracking-video-multimodal",
+      "domain": "computer-vision",
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-tracking-video-multimodal.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Tracking-by-detection using a constant-velocity Kalman filter and Hungarian IoU data association."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Simple Online and Realtime Tracking",
+          "url": "https://arxiv.org/abs/1602.00763",
+          "version": "arXiv:1602.00763 (ICIP 2016)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Contrastive image-text dual-encoder embeddings enabling zero-shot visual classification and cross-modal retrieval."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Learning Transferable Visual Models From Natural Language Supervision",
+          "url": "https://arxiv.org/abs/2103.00020",
+          "version": "arXiv:2103.00020 (ICML 2021)"
+        }
+      ]
+    },
+    {
+      "id": "cv-transfer-learning",
+      "domain": "computer-vision",
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-transfer-learning.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Pretrained backbone weight loading, classifier head replacement and associated input preprocessing transforms."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Models and pre-trained weights — Torchvision 0.29 documentation",
+          "url": "https://docs.pytorch.org/vision/stable/models.html",
+          "version": "0.29 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Precision, recall, macro/weighted F1 and confusion matrices for imbalanced multi-class evaluation."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+          "url": "https://scikit-learn.org/1.9/modules/model_evaluation.html",
+          "version": "1.9.1 documentation"
+        }
+      ]
+    },
+    {
+      "id": "nlp-classification-ner",
+      "domain": "nlp",
+      "path": "skills/agentix-knowledge/references/nlp/nlp-classification-ner.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "TF-IDF text vectorization for linear text classification and keyword weighting."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "8.2. Feature extraction — scikit-learn 1.9.1 documentation",
+          "url": "https://scikit-learn.org/1.9/modules/feature_extraction.html",
+          "version": "1.9.1 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Sequence classification and token-level BIO Named Entity Recognition formulations."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "url": "https://arxiv.org/abs/1810.04805",
+          "version": "arXiv:1810.04805 (NAACL 2019)"
+        }
+      ]
+    },
+    {
+      "id": "nlp-embeddings-similarity",
+      "domain": "nlp",
+      "path": "skills/agentix-knowledge/references/nlp/nlp-embeddings-similarity.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Continuous Bag-of-Words (CBOW) and Skip-gram dense distributed word representations."
+          ],
+          "kind": "original-research-preprint",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Efficient Estimation of Word Representations in Vector Space",
+          "url": "https://arxiv.org/abs/1301.3781",
+          "version": "arXiv:1301.3781v3 (ICLR Workshop 2013)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Deep bidirectional contextual token representations where the same surface word receives context-dependent vectors."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "url": "https://arxiv.org/abs/1810.04805",
+          "version": "arXiv:1810.04805 (NAACL 2019)"
+        }
+      ]
+    },
+    {
+      "id": "nlp-evaluation-leakage",
+      "domain": "nlp",
+      "path": "skills/agentix-knowledge/references/nlp/nlp-evaluation-leakage.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Accuracy, precision, recall, and macro/micro/weighted F1 definitions."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.9.1 documentation",
+          "url": "https://scikit-learn.org/1.9/modules/model_evaluation.html",
+          "version": "1.9.1 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Contextual-embedding greedy token cosine matching (precision, recall, F1) complementing lexical n-gram overlap metrics."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "BERTScore: Evaluating Text Generation with BERT",
+          "url": "https://arxiv.org/abs/1904.09675",
+          "version": "arXiv:1904.09675 (ICLR 2020)"
+        }
+      ]
+    },
+    {
+      "id": "nlp-generation-retrieval",
+      "domain": "nlp",
+      "path": "skills/agentix-knowledge/references/nlp/nlp-generation-retrieval.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Encoder-decoder text-to-text formulation for machine translation, abstractive summarization and question answering."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+          "url": "https://arxiv.org/abs/1910.10683",
+          "version": "arXiv:1910.10683 (JMLR 2020)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "TF-IDF cosine document similarity for lexical information retrieval."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "8.2. Feature extraction — scikit-learn 1.9.1 documentation",
+          "url": "https://scikit-learn.org/1.9/modules/feature_extraction.html",
+          "version": "1.9.1 documentation"
+        }
+      ]
+    },
+    {
+      "id": "nlp-pretrained-transformers",
+      "domain": "nlp",
+      "path": "skills/agentix-knowledge/references/nlp/nlp-pretrained-transformers.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Encoder-only bidirectional Transformer pretrained with Masked Language Modeling (MLM) and fine-tuned for sequence and token classification."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "url": "https://arxiv.org/abs/1810.04805",
+          "version": "arXiv:1810.04805 (NAACL 2019)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Encoder-decoder text-to-text T5 formulation pretrained with span corruption."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+          "url": "https://arxiv.org/abs/1910.10683",
+          "version": "arXiv:1910.10683 (JMLR 2020)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "RoBERTa-based monolingual Vietnamese pretrained encoder."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "PhoBERT: Pre-trained language models for Vietnamese",
+          "url": "https://arxiv.org/abs/2003.00744",
+          "version": "arXiv:2003.00744 (Findings of EMNLP 2020)"
+        }
+      ]
+    },
+    {
+      "id": "nlp-sequence-modeling",
+      "domain": "nlp",
+      "path": "skills/agentix-knowledge/references/nlp/nlp-sequence-modeling.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Encoder-decoder Transformer architecture, sinusoidal positional encoding, scaled dot-product self-attention and causal decoder masking."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "version": "arXiv:1706.03762 (NeurIPS 2017)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Key padding mask and additive/boolean causal attention mask conventions in PyTorch."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "Transformer — PyTorch 2.9 documentation",
+          "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Transformer.html",
+          "version": "2.9 documentation"
+        }
+      ]
+    },
+    {
+      "id": "nlp-text-foundations",
+      "domain": "nlp",
+      "path": "skills/agentix-knowledge/references/nlp/nlp-text-foundations.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Bag-of-Words count vectorization, N-gram extraction, smooth IDF weighting and L2 normalization in TfidfVectorizer."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "8.2. Feature extraction — scikit-learn 1.9.1 documentation",
+          "url": "https://scikit-learn.org/1.9/modules/feature_extraction.html",
+          "version": "1.9.1 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Canonical Unicode normalization forms (NFC, NFD, NFKC, NFKD) for consistent text preprocessing."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "unicodedata — Unicode Database — Python 3.15.3 documentation",
+          "url": "https://docs.python.org/3/library/unicodedata.html",
+          "version": "3.15.3 documentation (executed on Python 3.13.15)"
+        }
+      ]
+    },
+    {
+      "id": "nlp-vietnamese-processing",
+      "domain": "nlp",
+      "path": "skills/agentix-knowledge/references/nlp/nlp-vietnamese-processing.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Monolingual Vietnamese RoBERTa pretraining using word-level segmentation (compound words joined by underscores) before BPE tokenization."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "PhoBERT: Pre-trained language models for Vietnamese",
+          "url": "https://arxiv.org/abs/2003.00744",
+          "version": "arXiv:2003.00744 (Findings of EMNLP 2020)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Canonical NFC normalization resolving precomposed vs combining-diacritic Vietnamese Unicode variants."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "unicodedata — Unicode Database — Python 3.15.3 documentation",
+          "url": "https://docs.python.org/3/library/unicodedata.html",
+          "version": "3.15.3 documentation (executed on Python 3.13.15)"
+        }
+      ]
+    },
+    {
+      "id": "rl-continuous-control",
+      "domain": "reinforcement-learning",
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-continuous-control.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Maximum-entropy off-policy actor-critic with twin critics and reparameterized squashed Gaussian policy for continuous control."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+          "url": "https://arxiv.org/abs/1801.01290",
+          "version": "arXiv:1801.01290 (ICML 2018)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "TD3 clipped double Q-learning, delayed policy updates and target policy smoothing reducing critic overestimation in DDPG."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Addressing Function Approximation Error in Actor-Critic Methods",
+          "url": "https://arxiv.org/abs/1802.09477",
+          "version": "arXiv:1802.09477 (ICML 2018)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Action-space compatibility matrix (Discrete vs Box continuous) across DQN, PPO, A2C, DDPG, TD3 and SAC."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "RL Algorithms — Stable Baselines3 2.10.0a0 documentation",
+          "url": "https://stable-baselines3.readthedocs.io/en/master/guide/algos.html",
+          "version": "2.10.0a0 documentation"
+        }
+      ]
+    },
+    {
+      "id": "rl-dqn-variants",
+      "domain": "reinforcement-learning",
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-dqn-variants.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Off-policy Q-learning with neural function approximation and uniform experience replay."
+          ],
+          "kind": "original-research-preprint",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Playing Atari with Deep Reinforcement Learning",
+          "url": "https://arxiv.org/pdf/1312.5602",
+          "version": "arXiv:1312.5602v1 (2013)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Decoupling action selection (online network) from action evaluation (target network) reduces Q-value overestimation bias."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Deep Reinforcement Learning with Double Q-learning",
+          "url": "https://arxiv.org/abs/1509.06461",
+          "version": "arXiv:1509.06461 (AAAI 2016)"
+        }
+      ]
+    },
+    {
+      "id": "rl-dynamic-programming-bandits",
+      "domain": "reinforcement-learning",
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-dynamic-programming-bandits.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Exploration-exploitation trade-off, Bellman backup operators and optimal policy derivation from value functions."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "Part 1: Key Concepts in RL — Spinning Up documentation",
+          "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "rl-environments-reproducibility",
+      "domain": "reinforcement-learning",
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-environments-reproducibility.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Standard reset(seed=...) -> (obs, info) and step(action) -> (obs, reward, terminated, truncated, info) API; separation of MDP termination from external time-limit truncation."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and independent contract fixture; no documentation mirrored.",
+          "title": "Env — Gymnasium Documentation",
+          "url": "https://gymnasium.farama.org/api/env/",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Gymnasium-compatible vectorized environments, separate evaluation environments and standardized training loops."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "RL Algorithms — Stable Baselines3 2.10.0a0 documentation",
+          "url": "https://stable-baselines3.readthedocs.io/en/master/guide/algos.html",
+          "version": "2.10.0a0 documentation"
+        }
+      ]
+    },
+    {
+      "id": "rl-mdp-bellman",
+      "domain": "reinforcement-learning",
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-mdp-bellman.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Agent-environment interaction, trajectories, discounted returns, stochastic policies, V/Q value functions and Bellman equations."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "Part 1: Key Concepts in RL — Spinning Up documentation",
+          "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "rl-monte-carlo-td",
+      "domain": "reinforcement-learning",
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-monte-carlo-td.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Model-free sample-based value updates, bootstrapping, on-policy versus off-policy distinctions."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "Part 1: Key Concepts in RL — Spinning Up documentation",
+          "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "rl-policy-gradients-ppo",
+      "domain": "reinforcement-learning",
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-policy-gradients-ppo.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Exponentially weighted TD-residual Generalized Advantage Estimation trading off bias and variance via lambda."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "High-Dimensional Continuous Control Using Generalized Advantage Estimation",
+          "url": "https://arxiv.org/abs/1506.02438",
+          "version": "arXiv:1506.02438 (ICLR 2016)"
+        },
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Clipped probability-ratio surrogate objective and multi-epoch minibatch updates on on-policy rollouts."
+          ],
+          "kind": "original-research-preprint",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Proximal Policy Optimization Algorithms",
+          "url": "https://arxiv.org/pdf/1707.06347",
+          "version": "arXiv:1707.06347v2 (2017)"
+        }
+      ]
+    },
+    {
+      "id": "rl-reward-advanced",
+      "domain": "reinforcement-learning",
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-reward-advanced.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Distributional shift and out-of-distribution action extrapolation error in offline RL; conservative value/policy regularization."
+          ],
+          "kind": "original-research-preprint",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Offline Reinforcement Learning: Tutorial, Review, and Perspectives on Open Problems",
+          "url": "https://arxiv.org/abs/2005.01643",
+          "version": "arXiv:2005.01643v1 (2020)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Model-free versus model-based RL distinctions and reward-driven objective optimization."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Part 1: Key Concepts in RL — Spinning Up documentation",
+          "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "ts-advanced-probabilistic",
+      "domain": "time-series",
+      "path": "skills/agentix-knowledge/references/time-series/ts-advanced-probabilistic.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Distributional/quantile prediction intervals, hierarchical reconciliation coherence and intermittent demand considerations."
+          ],
+          "kind": "textbook",
+          "reuse": "Original summary only; no textbook prose reproduced.",
+          "title": "Forecasting: Principles and Practice (3rd ed.)",
+          "url": "https://otexts.com/fpp3/",
+          "version": "3rd edition accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Pinball (quantile) loss for multi-horizon prediction intervals."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Temporal Fusion Transformers for Interpretable Multi-horizon Time Series Forecasting",
+          "url": "https://arxiv.org/abs/1912.09363",
+          "version": "arXiv:1912.09363 (IJF 2021)"
+        }
+      ]
+    },
+    {
+      "id": "ts-arima-state-space",
+      "domain": "time-series",
+      "path": "skills/agentix-knowledge/references/time-series/ts-arima-state-space.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "ARIMA/SARIMAX state-space estimation via Kalman filter, AIC/BIC selection and residual Ljung-Box diagnostics."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "Time Series Analysis by State Space Methods statespace — statsmodels 0.15.0",
+          "url": "https://www.statsmodels.org/stable/statespace.html",
+          "version": "0.15.0 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "AR(p), MA(q), ARMA, ARIMA(p,d,q), seasonal SARIMA, dynamic regression (SARIMAX) and VAR formulations."
+          ],
+          "kind": "textbook",
+          "reuse": "Original summary only; no textbook prose reproduced.",
+          "title": "Forecasting: Principles and Practice (3rd ed.)",
+          "url": "https://otexts.com/fpp3/",
+          "version": "3rd edition accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "ts-dl-forecasting",
+      "domain": "time-series",
+      "path": "skills/agentix-knowledge/references/time-series/ts-dl-forecasting.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Pure MLP backward/forward residual basis expansion blocks decomposing forecasts into trend and seasonality without recurrence."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "N-BEATS: Neural basis expansion analysis for interpretable time series forecasting",
+          "url": "https://arxiv.org/abs/1905.10437",
+          "version": "arXiv:1905.10437 (ICLR 2020)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Multi-horizon quantile forecasting combining static metadata encoders, variable selection networks, LSTM local processing and interpretable multi-head attention."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistribution.",
+          "title": "Temporal Fusion Transformers for Interpretable Multi-horizon Time Series Forecasting",
+          "url": "https://arxiv.org/abs/1912.09363",
+          "version": "arXiv:1912.09363 (IJF 2021)"
+        }
+      ]
+    },
+    {
+      "id": "ts-exponential-smoothing",
+      "domain": "time-series",
+      "path": "skills/agentix-knowledge/references/time-series/ts-exponential-smoothing.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Naive/seasonal naive benchmarks, SES, Holt linear/damped trend, Holt-Winters seasonal smoothing and ETS (Error-Trend-Seasonality) taxonomy."
+          ],
+          "kind": "textbook",
+          "reuse": "Original summary and examples; no textbook prose reproduced.",
+          "title": "Forecasting: Principles and Practice (3rd ed.)",
+          "url": "https://otexts.com/fpp3/",
+          "version": "3rd edition accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "ExponentialSmoothing (Holt-Winters) and ETSModel estimation APIs."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "Time Series analysis tsa — statsmodels 0.15.0",
+          "url": "https://www.statsmodels.org/stable/tsa.html",
+          "version": "0.15.0 documentation"
+        }
+      ]
+    },
+    {
+      "id": "ts-forecast-evaluation",
+      "domain": "time-series",
+      "path": "skills/agentix-knowledge/references/time-series/ts-forecast-evaluation.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Scale-dependent (MAE, RMSE), percentage (MAPE, sMAPE) and scale-free (MASE) forecast accuracy metrics, plus time-series cross-validation (rolling-origin backtesting)."
+          ],
+          "kind": "textbook",
+          "reuse": "Original summary and examples; no textbook prose reproduced.",
+          "title": "Forecasting: Principles and Practice (3rd ed.)",
+          "url": "https://otexts.com/fpp3/",
+          "version": "3rd edition accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Chronological expanding/sliding temporal splits with explicit horizon and gap parameters."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "scikit-learn TimeSeriesSplit",
+          "url": "https://scikit-learn.org/1.6/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+          "version": "1.6.1 documentation (executed on scikit-learn 1.9.0)"
+        }
+      ]
+    },
+    {
+      "id": "ts-foundations-stationarity",
+      "domain": "time-series",
+      "path": "skills/agentix-knowledge/references/time-series/ts-foundations-stationarity.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Trend/seasonal/cyclic decomposition, weak stationarity, differencing, autocovariance, ACF and PACF."
+          ],
+          "kind": "textbook",
+          "reuse": "Original summary and examples; no textbook prose reproduced.",
+          "title": "Forecasting: Principles and Practice (3rd ed.)",
+          "url": "https://otexts.com/fpp3/",
+          "version": "3rd edition accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "ADF stationarity test (adfuller), acf, pacf and seasonal_decompose APIs."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "Time Series analysis tsa — statsmodels 0.15.0",
+          "url": "https://www.statsmodels.org/stable/tsa.html",
+          "version": "0.15.0 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "DatetimeIndex resampling, missing timestamp reindexing and timezone-aware UTC normalization."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "Time series / date functionality — pandas 3.1.2 documentation",
+          "url": "https://pandas.pydata.org/docs/user_guide/timeseries.html",
+          "version": "3.1.2 documentation (executed on pandas 3.0.3)"
+        }
+      ]
+    },
+    {
+      "id": "ts-ml-forecasting",
+      "domain": "time-series",
+      "path": "skills/agentix-knowledge/references/time-series/ts-ml-forecasting.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Ordered temporal splitting for tabularized lag-feature forecasting pipelines."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "scikit-learn TimeSeriesSplit",
+          "url": "https://scikit-learn.org/1.6/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+          "version": "1.6.1 documentation (executed on scikit-learn 1.9.0)"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Causal shift() lag construction and trailing rolling-window aggregations."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "Time series / date functionality — pandas 3.1.2 documentation",
+          "url": "https://pandas.pydata.org/docs/user_guide/timeseries.html",
+          "version": "3.1.2 documentation (executed on pandas 3.0.3)"
+        }
+      ]
+    }
+  ]
+}

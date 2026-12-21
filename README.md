@@ -8,7 +8,7 @@ Agentix combines development instructions, reusable technical knowledge and a pr
 
 ## Current status
 
-**Phase 2.1–2.2 — Knowledge architecture, catalog and local search are implemented.** The library has six source-checked seed entries across Deep Learning, Reinforcement Learning, Computer Vision, Time Series, Data Engineering and Cloud Computing. Its taxonomy covers all 23 requested groups through 44 domain nodes; most intended content remains planned.
+**Phase 2.5 — Specialized AI (CV, NLP, RL, Time Series) is implemented.** The library contains 89 verified entries: 33 new Specialized AI entries, 30 ML/DL entries, 20 mathematical/statistical foundations and six original seeds. The taxonomy remains 44 nodes and 23 groups. See the [Phase 2.5 report](docs/phase-2.5-report.md) and [Specialized AI coverage](docs/guides/specialized-ai.md).
 
 The imported **Diminn Development Workflow v1.2** remains unchanged. See the [import record](docs/architecture/workflow-import.md). FlowMap synchronization is still manual, and live Antigravity invocation is unverified.
 
@@ -34,7 +34,7 @@ flowchart TD
 | Skill | Responsibility | Implemented capability |
 | --- | --- | --- |
 | [diminn-workflow](skills/diminn-workflow/SKILL.md) | Lifecycle, tests, review, Git and documentation | Preserved upstream workflow |
-| [agentix-knowledge](skills/agentix-knowledge/SKILL.md) | Selective technical retrieval | Taxonomy/schema, deterministic indexing, validation, ranked CLI search and six seeds |
+| [agentix-knowledge](skills/agentix-knowledge/SKILL.md) | Selective technical retrieval | Taxonomy/schema, deterministic indexing, validation, ranked CLI search and 89 verified entries |
 | [agentix-flowmap](skills/agentix-flowmap/SKILL.md) | Project context and session continuity | Manual checkpoints, templates and self-applied maps |
 
 The workflow coordinates explicit checkpoints; no independent background execution is assumed. Source files remain authoritative. See [architecture](docs/architecture/overview.md), [knowledge design](docs/architecture/knowledge-library.md) and [lifecycle](docs/architecture/lifecycle.md).
@@ -50,13 +50,13 @@ Agentix/
 │   └── agentix-flowmap/       # Map contract and templates
 ├── docs/                     # Architecture, guides, evaluations and roadmap
 ├── scripts/                  # Scaffold validation and retrieval benchmarking
-├── tests/                    # Knowledge and integration tests
+├── tests/                    # Knowledge, numerical and integration tests
 └── .agentix/                 # Context, state, file map, decisions and flows
 ```
 
 ## Getting started
 
-Use the [installation guide](docs/guides/installation.md) for manual skill installation. Python 3.10+ and Git are sufficient for repository tooling; no packages, paid APIs, accounts or environment variables are required. Seed examples describe external technologies but do not install or run them.
+Use the [installation guide](docs/guides/installation.md) for manual skill installation. Python 3.10+ and Git are sufficient for retrieval and static validation; no paid APIs, accounts or environment variables are required. Foundation tests use `requirements-numerical.txt`; ML/DL examples additionally use `requirements-ml.txt` in an approved project environment. CPU execution remains supported; CUDA is optional. See the ML/DL guide for the tested environment and driver setup. Python 3.13.15 is the executed interpreter. Original seed examples remain unexecuted.
 
 Start project work at [.agentix/INDEX.md](.agentix/INDEX.md). Start knowledge retrieval with the [knowledge index](skills/agentix-knowledge/INDEX.md) and [coverage tracker](skills/agentix-knowledge/COVERAGE.md).
 
@@ -78,17 +78,21 @@ python3 skills/agentix-knowledge/scripts/index.py --check
 python3 skills/agentix-knowledge/scripts/validate.py
 python3 -m unittest discover -s tests/knowledge -v
 python3 -m unittest discover -s tests/integration -v
+# With the optional numerical dependencies installed:
+AGENTIX_DEVICE=cpu scripts/ml_python.sh -m unittest discover -s tests/numerical -v
 ```
 
-The [validation guide](docs/guides/validation.md) defines each check's scope. The [retrieval evaluation](docs/evaluation/knowledge-retrieval.md) reports actual results for ten scenarios, including coverage gaps and false-positive matches. It is an in-sample retrieval smoke benchmark, not proof of agent task correctness or token savings. Full Mermaid rendering and live Antigravity integration remain untested.
+The [validation guide](docs/guides/validation.md) defines each check's scope. The [Phase 2.4 retrieval evaluation](docs/evaluation/phase-2.4-retrieval.md) isolates catalog growth with an unchanged matcher and reports legacy, foundation and new ML/DL queries. These are declared-query measurements, not independent held-out judgments or proof of agent task correctness or token savings. Full Mermaid rendering and live Antigravity integration remain untested.
 
 ## Roadmap
 
 1. **Foundation — delivered:** preserved workflow, scaffold and manual FlowMap lifecycle.
 2. **Phase 2.1–2.2 — delivered:** knowledge architecture, catalog/search/validation, six verified seeds and retrieval smoke evaluation.
-3. **Phase 2.3–2.9 — planned:** foundational mathematics/statistics and progressively broader AI, infrastructure, production and research content.
-4. **Phase 2.10 — planned:** comprehensive quality/source audit and controlled agent-with/without-retrieval evaluation.
-5. **FlowMap automation — planned:** Git-aware freshness detection and incremental synchronization.
+3. **Phase 2.3 — delivered:** mathematics/statistics, representative numerical checks and retrieval relevance evaluation.
+4. **Phase 2.4 — implemented:** Machine Learning & Deep Learning foundations, CPU/CUDA checks and comparative retrieval evaluation.
+5. **Phase 2.5–2.9 — planned:** Specialized AI next, then infrastructure, production and research content.
+5. **Phase 2.10 — planned:** comprehensive quality/source audit and controlled agent-with/without-retrieval evaluation.
+6. **FlowMap automation — planned:** Git-aware freshness detection and incremental synchronization.
 
 See the [roadmap](docs/roadmap.md) and [handoff](.agentix/HANDOFF.md) for remaining work.
 
@@ -96,4 +100,6 @@ See the [roadmap](docs/roadmap.md) and [handoff](.agentix/HANDOFF.md) for remain
 
 Diminn owns direction and acceptance. [AI_USAGE.md](AI_USAGE.md) records AI assistance and actual checks; [CONTRIBUTING.md](CONTRIBUTING.md) defines contribution practices.
 
-Six seeds do not constitute a comprehensive knowledge library. Search is lexical, can return partial matches, and checks exact version labels rather than compatibility ranges. Catalog validation cannot prove factual correctness; source checking and future verified promotion require review. No license has been selected or added.
+The 56 entries are a foundation, not a comprehensive knowledge library. Search is lexical, can return partial matches, and checks exact version labels rather than compatibility ranges. Catalog validation cannot prove factual correctness; source checking and future verified promotion require review. No license has been selected or added.
+
+Phase 2.4 validation: 104 standard tests passed (42 knowledge, 12 integration, 50 numerical), plus 11 DL examples on CUDA. [Device results](docs/evaluation/phase-2.4-device-results.json) are microbenchmarks; [retrieval results](docs/evaluation/phase-2.4-retrieval.md) retain known lexical limitations. Next milestone: Phase 2.5 Specialized AI.

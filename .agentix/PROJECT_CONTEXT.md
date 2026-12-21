@@ -1,18 +1,11 @@
 # Agentix project context
 
-- Project: Agentix (P07).
-- Author and owner: Diminn.
-- Repository: `https://github.com/dmins06/Agentix` (matches local origin; remote availability not checked).
-- Target platform: Antigravity; live integration unverified.
-- Purpose: modular agent skills for reliable development, selective knowledge retrieval, project understanding and session continuity.
-- Current phase: Phase 2.1–2.2 complete; broader Phase 2 content expansion pending.
+Agentix (P07), owned by Diminn, combines a preserved development workflow, local knowledge retrieval and manual project maps. Repository: `https://github.com/dmins06/Agentix`. Target integration is Antigravity; live invocation remains unverified.
 
-Delivered: unchanged workflow v1.2; knowledge taxonomy with 44 nodes across all 23 requested groups; metadata schema/template; source verification and approval contract; deterministic catalog/index/coverage generation; keyword/alias ranking and domain/tag/status/exact-version filters; metadata/summary/section/full retrieval with byte budgets; six source-checked seeds; validation/tests; retrieval-only evaluation and manual project maps.
+Phase 2.5 adds 33 reviewed Specialized AI entries across Computer Vision (+10), Natural Language Processing (+8, including Vietnamese NLP), Reinforcement Learning (+8) and Time Series (+7) to the 56-entry Phase 2.4 library. All 89 entries are verified within recorded source-review scope; zero drafts. Schema and taxonomy remain unchanged (44 nodes, 23 groups). All 56 prior reference bodies remain byte-identical. Local deterministic retrieval remains Python standard-library-only; metadata filters, selective reads and byte budgets remain supported.
 
-The six seeds cover Deep Learning, Reinforcement Learning, Computer Vision, Time Series, Data Engineering and Cloud Computing. Most taxonomy topics have no entries. Verified means cited claims were source-checked within the recorded scope; it does not mean example code or end-to-end tasks were executed.
+Optional numerical execution uses NumPy/SciPy/scikit-learn/statsmodels/pandas and project-local PyTorch 2.9.1+cu128 (OpenCV, TorchVision and Gymnasium were not installed globally or locally without approval). CPU executes all 83 authored examples; CUDA additionally executes 21 PyTorch examples (11 Phase 2.4 DL + 10 Phase 2.5 CV/NLP/RL/TS) plus 3 synchronized CV/NLP/TS inference microbenchmarks on RTX 3050. Source documentation versions and runtime versions are recorded separately.
 
-Planned: Phase 2.3–2.9 content, Phase 2.10 comprehensive evaluation and controlled agent comparison, automatic FlowMap freshness/change detection/synchronization and live Antigravity integration. Do not claim those capabilities are complete.
+The search matcher was preserved unchanged. Catalog growth from 56 to 89 entries, dev/held-out Specialized AI scenarios, cross-domain disambiguation, MRR and unsupported-query behavior are evaluated in `docs/evaluation/phase-2.5-results.json`. Labels remain implementation-authored; no end-to-end agent task correctness or token savings was measured.
 
-Constraints: Markdown, Mermaid, JSON-compatible frontmatter, Python standard library, Git review and progressive loading. No runtime external APIs, embeddings, vector databases, paid dependencies or complex orchestration. No license, commit or push has been added. The global workflow installation is unchanged.
-
-Use [FILE_MAP.json](FILE_MAP.json) to select relevant sources. See [STATE.json](STATE.json) for validation scope, [HANDOFF.md](HANDOFF.md) for continuation tasks and [evaluation](../docs/evaluation/knowledge-retrieval.md) for actual measurements and limits.
+Git HEAD remains `bd37e2a`; preexisting uncommitted Phase 2.3 and Phase 2.4 work is preserved alongside Phase 2.5 changes. No stage/reset/commit/push occurred. Workflow v1.2 and its global copy remain unchanged. Maps are manually synchronized, not automatically fresh. Human content acceptance remains pending. Next: Phase 2.6 — Data Engineering, Databases, Big Data, Distributed Systems and Cloud Computing.

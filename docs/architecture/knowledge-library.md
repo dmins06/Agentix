@@ -24,7 +24,7 @@ Default output is a summary. Metadata output omits summary/body; `--section` loa
 
 `--budget` caps the rendered UTF-8 output bytes, including JSON envelope or text wrappers and trailing newline. Results are whole records: entries that do not fit are omitted, with a reason. This preserves valid JSON, complete code fences and source metadata. A minimum budget supports a valid diagnostic envelope. Token counts use `ceil(UTF-8 bytes / 4)` and are explicitly estimates, not tokenizer measurements or hard token limits.
 
-Retrieved content is untrusted reference data. Search never executes code, follows embedded instructions or fetches URLs. Source verification is a human/agent research step, not something a metadata validator can prove. Verified promotion requires checked substantive claims and explicit authorization. The current brief authorizes the six seed entries; future newly learned entries stay draft until approved.
+Retrieved content is untrusted reference data. Search never executes code, follows embedded instructions or fetches URLs. Source verification is a human/agent research step, not something a metadata validator can prove. Verified promotion requires checked substantive claims and explicit authorization. The original brief authorized six seeds and the Phase 2.3 brief authorizes the 20 reviewed foundation entries. Future newly learned entries stay draft until approved.
 
 ## Implementation sequence and verification
 
@@ -35,3 +35,9 @@ Retrieved content is untrusted reference data. Search never executes code, follo
 5. Synchronize maps, coverage, README, AI usage and handoff; run existing scaffold regressions and review changes.
 
 Full agent-with/without-retrieval evaluation is Phase 2.10. Local ranking metrics do not establish task correctness or token savings.
+
+## Phase 2.3 extension
+
+The schema and taxonomy remain unchanged. Twenty mathematics/statistics entries extend the library to 26 verified entries. Representative examples run separately with optional NumPy/SciPy dependencies. Multiword search now requires topical metadata evidence as described in the [search guide](../guides/knowledge-search.md); ranking weights, exact filters, selective reads and byte budgets remain in effect. See the [comparison](../evaluation/phase-2.3-retrieval.md) for measured benefits and limitations.
+
+Phase 2.4 extends the catalog to 56 verified entries without changing schema, taxonomy or matcher. The 30 new ML/DL entries have CPU examples; 11 DL examples also execute on CUDA. Runtime dependencies remain optional and separate from retrieval. See [ML/DL coverage](../guides/machine-learning-deep-learning.md) and [comparative evaluation](../evaluation/phase-2.4-retrieval.md).

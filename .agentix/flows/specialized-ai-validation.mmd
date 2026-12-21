@@ -1,0 +1,24 @@
+flowchart TD
+    Q[Specialized AI query or task]
+    S[Lexical search with domain/tag/version filters]
+    CV[Computer Vision: 11 verified entries]
+    NLP[NLP: 8 verified entries incl. Vietnamese]
+    RL[Reinforcement Learning: 9 verified entries]
+    TS[Time Series: 8 verified entries]
+    F[Cross-linked Math, Stats, ML and DL foundations]
+    CPU[CPU numerical suite: 83 tests]
+    GPU[Optional CUDA checks: 21 PyTorch executions + 3 inference probes]
+    Q --> S
+    S --> CV
+    S --> NLP
+    S --> RL
+    S --> TS
+    CV --> F
+    NLP --> F
+    RL --> F
+    TS --> F
+    CV --> CPU
+    NLP --> CPU
+    RL --> CPU
+    TS --> CPU
+    CPU --> GPU

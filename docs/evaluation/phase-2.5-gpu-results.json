@@ -1,0 +1,108 @@
+{
+  "executed_at": "2026-12-21T04:15:58.530746+00:00",
+  "python": "3.13.15",
+  "torch": "2.9.1+cu128",
+  "cuda_runtime": "12.8",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_memory_bytes": 3953393664,
+  "cpu_threads": 4,
+  "dtype": "float32",
+  "tf32": false,
+  "warmups": 3,
+  "repeats": 10,
+  "rows": [
+    {
+      "workload": "cv-cnn-inference",
+      "batch_size": 16,
+      "input_shape": [
+        16,
+        3,
+        64,
+        64
+      ],
+      "cpu": {
+        "median_ms": 23.1986545,
+        "min_ms": 21.181867,
+        "max_ms": 31.737576,
+        "peak_gpu_memory_bytes": null
+      },
+      "cuda_resident": {
+        "median_ms": 1.283801,
+        "min_ms": 1.234185,
+        "max_ms": 2.063142,
+        "peak_gpu_memory_bytes": 27362304
+      },
+      "cuda_transfer_inclusive": {
+        "median_ms": 1.4994185,
+        "min_ms": 1.473609,
+        "max_ms": 1.682311,
+        "peak_gpu_memory_bytes": 28148736
+      },
+      "resident_speedup": 18.07028854160419,
+      "transfer_inclusive_speedup": 15.471767555222241
+    },
+    {
+      "workload": "nlp-transformer-encoder-inference",
+      "batch_size": 16,
+      "input_shape": [
+        16,
+        64,
+        128
+      ],
+      "cpu": {
+        "median_ms": 3.8936145,
+        "min_ms": 3.505349,
+        "max_ms": 4.231912,
+        "peak_gpu_memory_bytes": null
+      },
+      "cuda_resident": {
+        "median_ms": 0.654104,
+        "min_ms": 0.622713,
+        "max_ms": 0.7994,
+        "peak_gpu_memory_bytes": 13998592
+      },
+      "cuda_transfer_inclusive": {
+        "median_ms": 1.383873,
+        "min_ms": 1.247152,
+        "max_ms": 2.589889,
+        "peak_gpu_memory_bytes": 14521856
+      },
+      "resident_speedup": 5.952592401208371,
+      "transfer_inclusive_speedup": 2.8135634556061144
+    },
+    {
+      "workload": "ts-lstm-forecast-inference",
+      "batch_size": 32,
+      "input_shape": [
+        32,
+        64,
+        16
+      ],
+      "cpu": {
+        "median_ms": 13.8129785,
+        "min_ms": 12.194226,
+        "max_ms": 15.120573,
+        "peak_gpu_memory_bytes": null
+      },
+      "cuda_resident": {
+        "median_ms": 1.7222309999999998,
+        "min_ms": 1.578769,
+        "max_ms": 2.064335,
+        "peak_gpu_memory_bytes": 37402624
+      },
+      "cuda_transfer_inclusive": {
+        "median_ms": 2.516389,
+        "min_ms": 2.293548,
+        "max_ms": 3.892151,
+        "peak_gpu_memory_bytes": 37009408
+      },
+      "resident_speedup": 8.020398250873432,
+      "transfer_inclusive_speedup": 5.489206358794288
+    }
+  ],
+  "limits": [
+    "Lightweight synthetic inference microbenchmarks; excludes interpreter startup and data loading.",
+    "GPU-resident timing excludes host-to-device and device-to-host transfers; transfer-inclusive timing is reported separately.",
+    "Single laptop GPU with uncontrolled thermal/power state; do not extrapolate to all model sizes or training loops."
+  ]
+}

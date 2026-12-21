@@ -2,6 +2,29 @@
 
 ## Unreleased
 
+### Phase 2.5
+
+- Added 33 source-verified Specialized AI entries across Computer Vision (+10), Natural Language Processing (+8, including Vietnamese NLP), Reinforcement Learning (+8) and Time Series (+7); total 89 verified entries, 0 drafts.
+- Added 33 executable numerical examples (83 total CPU numerical tests) and 10 additional CUDA-capable PyTorch examples (21 total CUDA executions on RTX 3050).
+- Added Specialized AI retrieval scenarios (dev/held-out/ambiguous/unsupported), contract tests, 56-vs-89 catalog comparison with MRR, and synchronized CPU vs CUDA CV/NLP/TS inference microbenchmarks.
+- Preserved all 56 prior entries, the lexical matcher, schema, taxonomy, and workflow v1.2 unchanged. Synchronized manual FlowMap maps and Phase 2.5 report.
+
+### Phase 2.4
+
+- Added 30 source-reviewed ML/DL entries and explicit CPU numerical examples; total 56 verified, zero drafts.
+- Added six real-library retrieval contracts, preserved-baseline catalog comparison, natural-language/ambiguity/budget probes and runtime/source evidence.
+- Installed user-approved project-local PyTorch, then switched to CUDA on request; checked 11 DL examples on RTX 3050 and measured transfer-inclusive timing.
+- Excluded the optional ML environment from Git and scaffold test copies. Matcher, schema, taxonomy, original 26 entries and workflow v1.2 are unchanged.
+- Synchronized manual maps and documented limitations, inventory and Phase 2.5 handoff.
+
+### Phase 2.3
+
+- Added 20 source-checked mathematics/statistics entries across seven batches and explicit coverage/depth gaps.
+- Executed 20 numerical examples with NumPy/SciPy as optional test-only dependencies; retrieval remains standard-library-only.
+- Added a topical-evidence gate for multiword search and independent-vocabulary regression fixtures.
+- Added 24 foundation retrieval scenarios and reproducible old/new matcher and catalog comparisons with explicit precision, recall, unsupported-query false-positive rate and context metrics.
+- Synchronized manual maps against the actual existing baseline commit `bd37e2a`; no commit or push performed in this phase.
+
 ### Phase 2.1–2.2
 
 - Added the complete intended taxonomy with 44 nodes across 23 requested groups, retaining existing reference domains.
@@ -11,7 +34,7 @@
 - Added knowledge tests, CLI integration tests and reproducible retrieval-only evaluation across ten scenarios, including explicit content gaps and false positives.
 - Synchronized project maps and added retrieval, ingestion, catalog, source verification, search and context recovery diagrams.
 
-Phase 2.3–2.10 content expansion/full evaluation, automatic FlowMap synchronization and live platform integration remain planned. No dependencies, license, commit or push were added.
+At the Phase 2.1–2.2 checkpoint, Phase 2.3–2.10 content expansion/full evaluation, automatic FlowMap synchronization and live platform integration remain planned. No dependencies, license, commit or push were added.
 
 ### Phase 1 foundation
 
