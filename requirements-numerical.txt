@@ -1,0 +1,4 @@
+# Optional test environment only; knowledge retrieval uses the standard library.
+# These are the versions actually executed for Phase 2.3, not minimum versions.
+numpy==2.5.1
+scipy==1.18.0

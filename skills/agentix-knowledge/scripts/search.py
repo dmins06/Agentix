@@ -18,19 +18,39 @@ def tokens(text):
     return set(re.findall(r'[^\W_]+', text.casefold(), re.UNICODE)) - STOP_WORDS
 
 
+def contains_alias(query, alias):
+    """Match complete word sequences, retaining function words and word boundaries."""
+    words = re.findall(r'[^\W_]+', query.casefold(), re.UNICODE)
+    phrase = re.findall(r'[^\W_]+', alias.casefold(), re.UNICODE)
+    return bool(phrase) and any(words[i:i + len(phrase)] == phrase
+                                for i in range(len(words) - len(phrase) + 1))
+
+
 def rank(entry, query):
     query_tokens = tokens(query)
     weights = [('title', 8), ('aliases', 7), ('tags', 5), ('subdomain', 3), ('domain', 2), ('summary', 1)]
-    score, matched = 0, set()
+    score, matched, focused = 0, set(), set()
     for field, weight in weights:
         value = entry[field]
         available = tokens(' '.join(value) if isinstance(value, list) else value)
         overlap = query_tokens & available
         score += len(overlap) * weight
         matched.update(overlap)
+        if field in {'title', 'aliases', 'tags'}:
+            focused.update(overlap)
     phrase = ' '.join(query.casefold().split())
-    if phrase in [' '.join(value.casefold().split()) for value in [entry['title'], *entry['aliases']]]:
+    exact = phrase in [' '.join(value.casefold().split()) for value in [entry['title'], *entry['aliases']]]
+    if exact:
         score += 20
+    # A multiword request needs topical metadata evidence, not incidental prose.
+    # Preserve short exploratory queries and explicit aliases, including partial
+    # requests. This gate is a lexical heuristic, not a semantic relevance score.
+    if not exact and len(query_tokens) > 1:
+        alias_match = any(contains_alias(query, alias) for alias in entry['aliases'])
+        supported = focused and (len(focused) >= 2 or
+                                 len(matched) / len(query_tokens) >= 0.5 or alias_match)
+        if not supported:
+            score = 0
     return score, sorted(query_tokens - matched)
 
 

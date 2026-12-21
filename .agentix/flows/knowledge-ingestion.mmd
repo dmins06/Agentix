@@ -1,14 +1,16 @@
 flowchart TD
-    E[Check existing catalog for reusable knowledge]
+    E[Check existing catalog and define batch coverage]
     D[Draft entry in matching domain]
-    S[Review authoritative evidence]
-    P[Obtain explicit promotion approval]
-    V[Validate metadata and relationships]
+    S[Review exact authoritative sources and formulas]
+    N[Execute representative numerical examples]
+    P[Check explicit promotion authorization]
+    V[Validate metadata and real related IDs]
     I[Generate catalog index and coverage]
-    T[Run tests and update project map]
+    T[Test retrieval and manually synchronize affected maps]
     E --> D
     D --> S
-    S --> P
+    S --> N
+    N --> P
     P --> V
     V --> I
     I --> T

@@ -1,0 +1,1139 @@
+{
+  "scope": "Manual source-review ledger generated from reviewed entry metadata, not an automated truth or availability audit.",
+  "date": "2026-12-20",
+  "entries": 20,
+  "source_records": 76,
+  "unique_urls": 74,
+  "access_notes": [
+    "Relevant sections were read through browser extraction or direct official HTML retrieval.",
+    "Some direct requests returned HTTP 403; browser extraction provided the NIST and NumPy sections used.",
+    "The combined Boyd PDF and two guessed probability-course URLs were unavailable; accessible chapter slides and Stanford/Berkeley materials replaced them. Those failed URLs are not evidence sources.",
+    "No cited entry retains an unresolved source-access gap. Full-source correctness and future availability are not guaranteed."
+  ],
+  "sources": [
+    {
+      "url": "https://cs229.stanford.edu/notes2021fall/cs229-notes5.pdf",
+      "accessed_at": "2026-12-20",
+      "version": "Fall 2021 archive",
+      "kind": "university-course",
+      "evidence": [
+        {
+          "entry_id": "stats-bayesian",
+          "section": "Stanford CS229 \u2014 notes 5, section 3",
+          "claims": [
+            "Prior, posterior, posterior predictive integration and MAP distinction."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cs229.stanford.edu/section/cs229-prob.pdf",
+      "accessed_at": "2026-12-20",
+      "version": "Maleki and Do; undated course notes accessed 2026-12-20",
+      "kind": "university-course",
+      "evidence": [
+        {
+          "entry_id": "stats-probability",
+          "section": "Stanford CS229 Review of Probability \u2014 sections 1\u20133",
+          "claims": [
+            "Events, conditional probability, Bayes theorem, random variables and moments."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cs231n.github.io/optimization-2/",
+      "accessed_at": "2026-12-20",
+      "version": "unversioned course notes accessed 2026-12-20",
+      "kind": "university-course",
+      "evidence": [
+        {
+          "entry_id": "math-calculus-backprop",
+          "section": "Stanford CS231n \u2014 Compound expressions and backward flow",
+          "claims": [
+            "Chain rule, accumulated gradients and vectorized backward operations."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.python.org/3.13/library/graphlib.html",
+      "accessed_at": "2026-12-20",
+      "version": "3.13 documentation accessed 2026-12-20",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-graphs",
+          "section": "Python graphlib \u2014 TopologicalSorter and CycleError",
+          "claims": [
+            "Predecessor mapping, topological ordering and cycle rejection."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.python.org/3.13/library/math.html#math.comb",
+      "accessed_at": "2026-12-20",
+      "version": "3.13 documentation accessed 2026-12-20",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-graphs",
+          "section": "Python math \u2014 comb and perm",
+          "claims": [
+            "Combinations without replacement and ordered permutations."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.python.org/3.13/library/stdtypes.html#set-types-set-frozenset",
+      "accessed_at": "2026-12-20",
+      "version": "3.13 documentation accessed 2026-12-20",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-graphs",
+          "section": "Python set types \u2014 operations",
+          "claims": [
+            "Set uniqueness, union, intersection and membership."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.AdamW.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.9",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-gradient-optimizers",
+          "section": "PyTorch AdamW \u2014 algorithm",
+          "claims": [
+            "Moment bias correction and decoupled parameter decay."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.RMSprop.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.9",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-gradient-optimizers",
+          "section": "PyTorch RMSprop \u2014 algorithm and epsilon note",
+          "claims": [
+            "Squared-gradient accumulator and epsilon outside square root."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.SGD.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.9",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-gradient-optimizers",
+          "section": "PyTorch SGD \u2014 algorithm and momentum note",
+          "claims": [
+            "SGD, momentum convention and learning-rate placement."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.differentiate.hessian.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-calculus-backprop",
+          "section": "SciPy differentiate.hessian \u2014 Parameters and Notes",
+          "claims": [
+            "Hessian as derivative of gradient; finite difference method, Notes."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.differentiate.jacobian.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-calculus-backprop",
+          "section": "SciPy differentiate.jacobian \u2014 Parameters and Notes",
+          "claims": [
+            "Output-by-input Jacobian convention, Notes."
+          ]
+        },
+        {
+          "entry_id": "math-stable-numerics",
+          "section": "SciPy differentiate.jacobian \u2014 Parameters and Notes",
+          "claims": [
+            "Finite-difference step reduction and cancellation limits."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.special.logsumexp.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-stable-numerics",
+          "section": "SciPy special.logsumexp \u2014 Parameters and Notes",
+          "claims": [
+            "Stable logarithm of summed exponentials."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.special.softmax.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-stable-numerics",
+          "section": "SciPy special.softmax \u2014 Parameters and Notes",
+          "claims": [
+            "Shifted exponentials avoid overflow; axis controls normalization."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.bernoulli.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-discrete-distributions",
+          "section": "SciPy stats.bernoulli \u2014 Parameters and Notes",
+          "claims": [
+            "Bernoulli PMF and probability parameter."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.beta.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-continuous-distributions",
+          "section": "SciPy stats.beta \u2014 Parameters and Notes",
+          "claims": [
+            "Positive shape parameters and unit-interval support."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.binom.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-discrete-distributions",
+          "section": "SciPy stats.binom \u2014 Parameters and Notes",
+          "claims": [
+            "Binomial PMF and support."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.bootstrap.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-estimation",
+          "section": "SciPy stats.bootstrap \u2014 Parameters and Notes",
+          "claims": [
+            "Resampling with replacement; percentile/basic/BCa methods; degenerate intervals."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.chi2.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-continuous-distributions",
+          "section": "SciPy stats.chi2 \u2014 Parameters and Notes",
+          "claims": [
+            "Gamma equivalence with shape df/2 and scale 2."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.chisquare.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-hypothesis-tests",
+          "section": "SciPy stats.chisquare \u2014 Parameters and Notes",
+          "claims": [
+            "Goodness-of-fit statistic, expected-count limitations and adjusted degrees of freedom."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.entropy.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-information-theory",
+          "section": "SciPy stats.entropy \u2014 Parameters and Notes",
+          "claims": [
+            "Entropy, relative entropy, cross-entropy identity and log-base units."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.expon.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-continuous-distributions",
+          "section": "SciPy stats.expon \u2014 Parameters and Notes",
+          "claims": [
+            "Rate equals inverse scale."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.f_oneway.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-hypothesis-tests",
+          "section": "SciPy stats.f_oneway \u2014 Parameters and Notes",
+          "claims": [
+            "One-way ANOVA independence, normality and common variance assumptions."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.false_discovery_control.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-hypothesis-tests",
+          "section": "SciPy stats.false_discovery_control \u2014 Parameters and Notes",
+          "claims": [
+            "BH dependence assumptions and BY alternative."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.gamma.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-continuous-distributions",
+          "section": "SciPy stats.gamma \u2014 Parameters and Notes",
+          "claims": [
+            "Shape/scale versus shape/rate parameterization."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.kurtosis.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-descriptive",
+          "section": "SciPy stats.kurtosis \u2014 Parameters and Notes",
+          "claims": [
+            "Fisher excess versus Pearson kurtosis."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.mannwhitneyu.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-hypothesis-tests",
+          "section": "SciPy stats.mannwhitneyu \u2014 Parameters and Notes",
+          "claims": [
+            "Independent samples, distributional hypothesis, ties and paired-test distinction."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.multinomial.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-discrete-distributions",
+          "section": "SciPy stats.multinomial \u2014 Parameters and Notes",
+          "claims": [
+            "Count-vector PMF, support and probability normalization behavior."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.multivariate_normal.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-continuous-distributions",
+          "section": "SciPy stats.multivariate_normal \u2014 Parameters and Notes",
+          "claims": [
+            "Covariance requirements, density and singular option."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.norm.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-continuous-distributions",
+          "section": "SciPy stats.norm \u2014 Parameters and Notes",
+          "claims": [
+            "Normal density and location/scale transform."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.poisson.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-discrete-distributions",
+          "section": "SciPy stats.poisson \u2014 Parameters and Notes",
+          "claims": [
+            "Poisson PMF, support and zero-mean boundary."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.sem.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-monte-carlo",
+          "section": "SciPy stats.sem \u2014 Parameters and Notes",
+          "claims": [
+            "Standard error of the mean and ddof=1 default."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.skew.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-descriptive",
+          "section": "SciPy stats.skew \u2014 Parameters and Notes",
+          "claims": [
+            "Standardized third central moment and bias correction."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.t.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-continuous-distributions",
+          "section": "SciPy stats.t \u2014 Parameters and Notes",
+          "claims": [
+            "Student density and positive degrees of freedom."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.ttest_ind.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-hypothesis-tests",
+          "section": "SciPy stats.ttest_ind \u2014 Parameters and Notes",
+          "claims": [
+            "Independent two-sample means; equal_var=False selects Welch; p-value interpretation."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.uniform.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-continuous-distributions",
+          "section": "SciPy stats.uniform \u2014 Parameters and Notes",
+          "claims": [
+            "Support loc to loc+scale."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/reference/sparse.csgraph.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-graphs",
+          "section": "SciPy sparse.csgraph \u2014 graph representations and routines",
+          "claims": [
+            "Adjacency representation, traversal and connected components."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.16.2/tutorial/optimize.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.16.2",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-constrained-optimization",
+          "section": "SciPy optimization tutorial \u2014 Newton-CG",
+          "claims": [
+            "Local quadratic approximation and Hessian solve for Newton direction."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.finfo.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.4",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-stable-numerics",
+          "section": "NumPy finfo \u2014 Parameters and Notes",
+          "claims": [
+            "Machine epsilon, maximum finite value and subnormal precision."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.linalg.cholesky.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.4",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-factorization-conditioning",
+          "section": "NumPy linalg.cholesky \u2014 Parameters and Notes",
+          "claims": [
+            "Positive-definite input; symmetry is not checked automatically."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.linalg.cond.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.4",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-factorization-conditioning",
+          "section": "NumPy linalg.cond \u2014 Parameters and Notes",
+          "claims": [
+            "Condition number definition and spectral-norm option."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.linalg.eigh.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.4",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-svd-pca",
+          "section": "NumPy linalg.eigh \u2014 Parameters and Notes",
+          "claims": [
+            "Real symmetric/Hermitian requirement and eigenvectors in columns."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.linalg.lstsq.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.4",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-projections",
+          "section": "NumPy linalg.lstsq \u2014 Parameters and Notes",
+          "claims": [
+            "Minimum residual and minimum-norm solution if nonunique."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.linalg.matrix_rank.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.4",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-linear-maps",
+          "section": "NumPy linalg.matrix_rank \u2014 Parameters and Notes",
+          "claims": [
+            "SVD tolerance determines numerical rank."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.linalg.norm.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.4",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-projections",
+          "section": "NumPy linalg.norm \u2014 Parameters and Notes",
+          "claims": [
+            "Vector 1/2/infinity and matrix Frobenius/spectral norms, Notes table."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.linalg.pinv.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.4",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-projections",
+          "section": "NumPy linalg.pinv \u2014 Parameters and Notes",
+          "claims": [
+            "SVD pseudoinverse and singular-value cutoff."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.linalg.qr.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.4",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-factorization-conditioning",
+          "section": "NumPy linalg.qr \u2014 Parameters and Notes",
+          "claims": [
+            "Reduced QR shapes and orthonormal/triangular factors."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.linalg.svd.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.4",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-svd-pca",
+          "section": "NumPy linalg.svd \u2014 Parameters and Notes",
+          "claims": [
+            "Reduced factors, descending singular values and relation to Gram eigenvectors in Notes."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.matmul.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.4",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-linear-maps",
+          "section": "NumPy matmul \u2014 Parameters and Notes",
+          "claims": [
+            "Signature, scalar exclusion, stacked matrix broadcasting and @ operation."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.quantile.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.4",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-descriptive",
+          "section": "NumPy quantile \u2014 Parameters and Notes",
+          "claims": [
+            "Linear interpolation and alternative quantile methods."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://numpy.org/doc/2.4/reference/random/compatibility.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.4",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-monte-carlo",
+          "section": "NumPy random \u2014 Compatibility policy",
+          "claims": [
+            "Same bit generator, seed, call sequence, build and environment required for stream compatibility."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://numpy.org/doc/2.4/reference/random/parallel.html",
+      "accessed_at": "2026-12-20",
+      "version": "2.4",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-monte-carlo",
+          "section": "NumPy random \u2014 Parallel random number generation",
+          "claims": [
+            "SeedSequence spawning for separate worker streams."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-9-independence-basis-and-dimension/",
+      "accessed_at": "2026-12-20",
+      "version": "Spring 2010 course; lecture recorded 1999",
+      "kind": "university-course",
+      "evidence": [
+        {
+          "entry_id": "math-linear-maps",
+          "section": "MIT 18.06 Lecture 9 \u2014 overview",
+          "claims": [
+            "Basis as an independent spanning set; dimension."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/2-4-continuity",
+      "accessed_at": "2026-12-20",
+      "version": "web edition accessed 2026-12-20",
+      "kind": "textbook",
+      "evidence": [
+        {
+          "entry_id": "math-calculus-backprop",
+          "section": "OpenStax Calculus Volume 1 \u2014 2.2 and 2.4",
+          "claims": [
+            "Continuity at a point: defined value, existing limit and equality."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-3/pages/4-3-partial-derivatives",
+      "accessed_at": "2026-12-20",
+      "version": "web edition accessed 2026-12-20",
+      "kind": "textbook",
+      "evidence": [
+        {
+          "entry_id": "math-calculus-backprop",
+          "section": "OpenStax Calculus Volume 3 \u2014 4.3",
+          "claims": [
+            "Partial derivatives hold other coordinates fixed; higher partial derivatives."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics",
+      "accessed_at": "2026-12-20",
+      "version": "2nd edition; web accessed 2026-12-20",
+      "kind": "textbook",
+      "evidence": [
+        {
+          "entry_id": "stats-experiments",
+          "section": "OpenStax Introductory Statistics 2e \u2014 1.4",
+          "claims": [
+            "Experimental units, random assignment, confounding and control groups."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/1.6/modules/generated/sklearn.decomposition.PCA.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.6.1",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-svd-pca",
+          "section": "scikit-learn PCA \u2014 description and attributes",
+          "claims": [
+            "Centered but not automatically scaled inputs; components and explained variance."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/1.6/modules/generated/sklearn.metrics.mutual_info_score.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.6.1",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "math-information-theory",
+          "section": "scikit-learn mutual_info_score \u2014 definition",
+          "claims": [
+            "Discrete mutual information from a contingency table; symmetry and nats."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://scikit-learn.org/1.6/modules/linear_model.html",
+      "accessed_at": "2026-12-20",
+      "version": "1.6.1",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-regression",
+          "section": "scikit-learn \u2014 Linear Models, 1.1.1 and 1.1.11.1",
+          "claims": [
+            "OLS objective and collinearity; binary logistic probabilities and loss."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://stat210a.berkeley.edu/fall-2024/reader/bayes-estimation.html",
+      "accessed_at": "2026-12-20",
+      "version": "Fall 2024",
+      "kind": "university-course",
+      "evidence": [
+        {
+          "entry_id": "stats-bayesian",
+          "section": "Berkeley Stat 210A \u2014 Bayes estimation, squared-error loss",
+          "claims": [
+            "Posterior expected loss and posterior mean under squared-error loss."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://web.stanford.edu/class/archive/cs/cs109/cs109.1234/lectures/21_beta.pdf",
+      "accessed_at": "2026-12-20",
+      "version": "Winter 2023",
+      "kind": "university-course",
+      "evidence": [
+        {
+          "entry_id": "stats-bayesian",
+          "section": "Stanford CS109 \u2014 Beta lecture, posterior update slides",
+          "claims": [
+            "Beta prior plus binary counts yields updated beta shapes."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://web.stanford.edu/class/ee364a/lectures/duality.pdf",
+      "accessed_at": "2026-12-20",
+      "version": "revised slides, accessed 2026-12-20",
+      "kind": "university-course",
+      "evidence": [
+        {
+          "entry_id": "math-constrained-optimization",
+          "section": "Boyd and Vandenberghe \u2014 Duality, slides 5.2 and KKT conditions",
+          "claims": [
+            "Lagrangian, feasibility, stationarity and complementary slackness."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://web.stanford.edu/class/ee364a/lectures/functions.pdf",
+      "accessed_at": "2026-12-20",
+      "version": "revised slides, accessed 2026-12-20",
+      "kind": "university-course",
+      "evidence": [
+        {
+          "entry_id": "math-constrained-optimization",
+          "section": "Boyd and Vandenberghe \u2014 Convex functions, slide 3.1",
+          "claims": [
+            "Convexity inequality and convex domain."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+      "accessed_at": "2026-12-20",
+      "version": "web handbook accessed 2026-12-20",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-descriptive",
+          "section": "NIST handbook \u2014 1.3.5.1 Measures of Location",
+          "claims": [
+            "Mean, median and mode definitions."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm",
+      "accessed_at": "2026-12-20",
+      "version": "web handbook accessed 2026-12-20",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-estimation",
+          "section": "NIST \u2014 1.3.5.2 Confidence Limits for the Mean",
+          "claims": [
+            "Student interval and repeated-sampling confidence interpretation."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm",
+      "accessed_at": "2026-12-20",
+      "version": "web handbook accessed 2026-12-20",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-descriptive",
+          "section": "NIST handbook \u2014 1.3.5.6 Measures of Scale",
+          "claims": [
+            "Variance, standard deviation, MAD and interquartile range."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/pmd/section2/pmd21.htm",
+      "accessed_at": "2026-12-20",
+      "version": "web handbook accessed 2026-12-20",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-regression",
+          "section": "NIST \u2014 4.2.1 Process modeling assumptions",
+          "claims": [
+            "Mean-zero errors, independence, constant variation and normality."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm",
+      "accessed_at": "2026-12-20",
+      "version": "web handbook accessed 2026-12-20",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-regression",
+          "section": "NIST \u2014 4.4.4 Model validation",
+          "claims": [
+            "Residual-based model checking; R-squared alone is insufficient."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/prc/section1/prc13.htm",
+      "accessed_at": "2026-12-20",
+      "version": "web handbook accessed 2026-12-20",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-hypothesis-tests",
+          "section": "NIST \u2014 7.1.3 Statistical tests",
+          "claims": [
+            "Null/alternative, Type I/II errors and power."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc222.htm",
+      "accessed_at": "2026-12-20",
+      "version": "web handbook accessed 2026-12-20",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-experiments",
+          "section": "NIST \u2014 7.2.2.2 Sample sizes required",
+          "claims": [
+            "Sample size depends on alpha, beta, variance and target difference; normal approximation."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri331.htm",
+      "accessed_at": "2026-12-20",
+      "version": "web handbook accessed 2026-12-20",
+      "kind": "official-documentation",
+      "evidence": [
+        {
+          "entry_id": "stats-experiments",
+          "section": "NIST \u2014 5.3.3.1 Completely randomized designs",
+          "claims": [
+            "Random allocation of factor levels to experimental units."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.probabilitycourse.com/chapter7/7_1_1_law_of_large_numbers.php",
+      "accessed_at": "2026-12-20",
+      "version": "online textbook accessed 2026-12-20",
+      "kind": "textbook",
+      "evidence": [
+        {
+          "entry_id": "stats-probability",
+          "section": "Pishro-Nik probability course \u2014 7.1.1",
+          "claims": [
+            "IID sample mean and weak law."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.probabilitycourse.com/chapter7/7_1_2_central_limit_theorem.php",
+      "accessed_at": "2026-12-20",
+      "version": "online textbook accessed 2026-12-20",
+      "kind": "textbook",
+      "evidence": [
+        {
+          "entry_id": "stats-monte-carlo",
+          "section": "Pishro-Nik \u2014 7.1.2 CLT",
+          "claims": [
+            "Finite-variance IID scaling of uncertainty for averages."
+          ]
+        },
+        {
+          "entry_id": "stats-probability",
+          "section": "Pishro-Nik probability course \u2014 7.1.2",
+          "claims": [
+            "IID finite positive variance CLT and normalization."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.probabilitycourse.com/chapter8/8_2_3_max_likelihood_estimation.php",
+      "accessed_at": "2026-12-20",
+      "version": "online textbook accessed 2026-12-20",
+      "kind": "textbook",
+      "evidence": [
+        {
+          "entry_id": "stats-estimation",
+          "section": "Pishro-Nik \u2014 8.2.3 Maximum likelihood estimation",
+          "claims": [
+            "Likelihood maximization and independent-sample likelihood."
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.probabilitycourse.com/chapter9/9_1_2_MAP_estimation.php",
+      "accessed_at": "2026-12-20",
+      "version": "online textbook accessed 2026-12-20",
+      "kind": "textbook",
+      "evidence": [
+        {
+          "entry_id": "stats-estimation",
+          "section": "Pishro-Nik \u2014 9.1.2 MAP estimation",
+          "claims": [
+            "Posterior mode as a point estimate."
+          ]
+        }
+      ]
+    }
+  ]
+}

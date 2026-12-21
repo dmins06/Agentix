@@ -25,6 +25,25 @@ class BenchmarkMetricTests(unittest.TestCase):
         self.assertIsNone(result['hit_at_1'])
         self.assertTrue(result['gap_returned_no_results'])
         self.assertFalse(BENCHMARK.metrics(['irrelevant'], [], 3)['gap_returned_no_results'])
+        self.assertTrue(BENCHMARK.metrics(['irrelevant'], [], 3)['false_positive_query'])
+        self.assertIsNone(BENCHMARK.metrics([], ['missing'], 3)['false_positive_query'])
+
+    def test_summary_separates_false_positives_and_missing_results(self):
+        def row(returned, relevant, status):
+            return {**BENCHMARK.metrics(returned, relevant, 3), 'returned_ids': returned,
+                    'relevant_ids': relevant, 'retrieval_status': status,
+                    'latency_ms_median': 2., 'context_bytes': 100, 'estimated_tokens': 25}
+        summary = BENCHMARK.summarize([
+            row(['r', 'wrong'], ['r'], 'ok'), row([], ['r'], 'budget-exhausted'),
+            row([], [], 'no-results'), row(['wrong'], [], 'ok')])
+        self.assertEqual(summary['hit_at_1_covered'], 0.5)
+        self.assertEqual(summary['mean_precision_at_k_covered'], 1 / 6)
+        self.assertEqual(summary['mean_precision_returned_covered_nonempty'], 0.5)
+        self.assertEqual(summary['precision_returned_denominator_queries'], 1)
+        self.assertEqual(summary['false_positive_rate_unsupported'], 0.5)
+        self.assertEqual(summary['gap_no_result_count'], 1)
+        self.assertEqual(summary['covered_no_result_count'], 1)
+        self.assertEqual(summary['status_counts']['budget-exhausted'], 1)
 
 
 if __name__ == '__main__':

@@ -1,0 +1,16 @@
+flowchart TD
+    S[Read reviewed local foundation entry]
+    E[Extract its single Python example]
+    D[Require optional numerical dependencies]
+    T[Execute assertions against analytical results and invariants]
+    L[Record runtime tolerances and validation limits]
+    C[Validate metadata and regenerate catalog]
+    R[Test retrieval and review coverage]
+    M[Manually update affected maps and handoff]
+    S --> E
+    E --> D
+    D --> T
+    T --> L
+    L --> C
+    C --> R
+    R --> M

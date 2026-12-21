@@ -2,14 +2,16 @@ flowchart TD
     Q[Parse query filters and byte budget]
     C[Load catalog and schema without entry bodies]
     F[Filter domains tags statuses and exact versions]
-    R[Rank tokens and break ties by ID]
+    G[Require topical evidence for multiword queries]
+    R[Rank accepted matches and break ties by ID]
     S[Select top candidates and requested sections]
     L[Load and digest-check selected bodies only if requested]
     B[Serialize whole records within output byte budget]
     O[Return results gaps and approximate token count]
     Q --> C
     C --> F
-    F --> R
+    F --> G
+    G --> R
     R --> S
     S --> L
     L --> B

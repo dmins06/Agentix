@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "judgment_policy": "Phase 2.3 requested questions plus independently worded positive, ambiguous and unsupported queries, declared before matcher changes. Direct topical support only; incidental mentions are not relevant. Authored and reviewed by the implementation agent, not independently judged or held out. Relevance sets are not exhaustive semantic judgments.",
+  "scenarios": [
+    {"id":"chain-rule","query":"Why does backpropagation use the chain rule?","relevant_ids":["math-calculus-backprop"]},
+    {"id":"svd-pca","query":"How does SVD relate to PCA?","relevant_ids":["math-svd-pca"]},
+    {"id":"softmax-overflow","query":"How can softmax overflow be prevented?","relevant_ids":["math-stable-numerics"]},
+    {"id":"adamw","query":"When should AdamW be used?","relevant_ids":["math-gradient-optimizers"]},
+    {"id":"kl-meaning","query":"How is KL divergence interpreted?","relevant_ids":["math-information-theory"]},
+    {"id":"mle-map","query":"What is the difference between MLE and MAP?","relevant_ids":["stats-estimation"]},
+    {"id":"t-test","query":"When is a t-test appropriate?","relevant_ids":["stats-hypothesis-tests"]},
+    {"id":"regression","query":"What assumptions does linear regression require?","relevant_ids":["stats-regression"]},
+    {"id":"ab-test","query":"How should an A/B test be evaluated?","relevant_ids":["stats-experiments"]},
+    {"id":"monte-carlo","query":"How can Monte Carlo simulation be reproduced?","relevant_ids":["stats-monte-carlo"]},
+    {"id":"positive-cholesky","query":"Cholesky factor for a positive definite covariance matrix","relevant_ids":["math-factorization-conditioning"]},
+    {"id":"positive-quantiles","query":"Summarize skewed observations with median and interquartile range","relevant_ids":["stats-descriptive"]},
+    {"id":"positive-bayes","query":"Calculate conditional probability with Bayes theorem","relevant_ids":["stats-probability"]},
+    {"id":"positive-graphs","query":"Find a topological order for dependency DAGs","relevant_ids":["math-graphs"]},
+    {"id":"positive-posterior","query":"Update a conjugate prior and form a posterior predictive distribution","relevant_ids":["stats-bayesian"]},
+    {"id":"ambiguous-projection","query":"projection","relevant_ids":["math-projections"]},
+    {"id":"ambiguous-variance","query":"variance","relevant_ids":["stats-probability","stats-descriptive","stats-estimation","stats-continuous-distributions","stats-discrete-distributions","stats-monte-carlo","math-svd-pca"],"coverage":"Broad word; several entries discuss variance, no unique answer expected. Some body-only relevance may not be lexically indexed."},
+    {"id":"negative-monitoring","query":"Deploy and monitor an ML model","relevant_ids":[]},
+    {"id":"negative-sql","query":"Optimize a SQL query","relevant_ids":[]},
+    {"id":"negative-kubernetes","query":"Configure Kubernetes readiness probes","relevant_ids":[]},
+    {"id":"negative-css","query":"Center a modal with CSS flexbox","relevant_ids":[]},
+    {"id":"negative-auth","query":"Rotate OAuth refresh tokens","relevant_ids":[]},
+    {"id":"negative-monitor-errors","query":"Monitor production model errors","relevant_ids":[]},
+    {"id":"negative-density","query":"Deploy a Docker container","relevant_ids":[]}
+  ]
+}
