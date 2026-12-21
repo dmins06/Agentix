@@ -43,8 +43,10 @@ class RelevanceTests(unittest.TestCase):
         self.assertEqual(search.rank(self.entry, 'horticulture drone installation')[0], 0)
 
     def test_real_known_gaps_return_clear_no_result(self):
+        # Note: 'Optimize a SQL query' and 'Configure Kubernetes readiness probes'
+        # graduated from coverage gaps to covered topics in Phase 2.6.
         for query in ('Deploy and monitor an ML model', 'Monitor production model errors',
-                      'Optimize a SQL query', 'Configure Kubernetes readiness probes'):
+                      'Configure GraphQL schema federation', 'Solidity smart contract gas optimization'):
             with self.subTest(query=query):
                 payload, output = search.search(LIB, query, output_format='json')
                 self.assertEqual((payload['status'], payload['reason']), ('no-results', 'no-match'))

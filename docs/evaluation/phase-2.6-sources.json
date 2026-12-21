@@ -1,0 +1,842 @@
+{
+  "scope": "Phase 2.6 Data Infrastructure source verification ledger (30 new entries); manual review, not independent human acceptance.",
+  "entry_count": 30,
+  "unique_urls": 31,
+  "total_source_records": 54,
+  "entries": [
+    {
+      "id": "bd-apache-kafka",
+      "domain": "big-data",
+      "path": "skills/agentix-knowledge/references/big-data/bd-apache-kafka.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Topic partitions, consumer groups, committed offsets, replication, log compaction, idempotent producers and transactional Kafka-to-Kafka EOS boundaries."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local consumer-offset simulation; no documentation mirrored.",
+          "title": "Apache Kafka Documentation",
+          "url": "https://kafka.apache.org/documentation/",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "bd-apache-spark",
+      "domain": "big-data",
+      "path": "skills/agentix-knowledge/references/big-data/bd-apache-spark.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Catalyst optimization, Adaptive Query Execution (AQE) coalescing post-shuffle partitions, broadcast hash joins, skew join handling and caching."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local simulation; no documentation mirrored.",
+          "title": "Performance Tuning — Spark 4.3.0 Documentation",
+          "url": "https://spark.apache.org/docs/latest/sql-performance-tuning.html",
+          "version": "4.3.0 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Event-time watermarks, stateful streaming checkpoints and micro-batch execution semantics."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Structured Streaming Programming Guide — Spark 4.3.0 Documentation",
+          "url": "https://spark.apache.org/docs/latest/structured-streaming-programming-guide.html",
+          "version": "4.3.0 documentation"
+        }
+      ]
+    },
+    {
+      "id": "bd-foundations-hadoop",
+      "domain": "big-data",
+      "path": "skills/agentix-knowledge/references/big-data/bd-foundations-hadoop.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "HDFS NameNode metadata management, DataNode block storage, rack-aware replication and data locality principles."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local MapReduce simulation; no documentation mirrored.",
+          "title": "Apache Hadoop 3.3.5 — HDFS Architecture",
+          "url": "https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html",
+          "version": "3.3.5 documentation"
+        }
+      ]
+    },
+    {
+      "id": "bd-stream-processing-flink",
+      "domain": "big-data",
+      "path": "skills/agentix-knowledge/references/big-data/bd-stream-processing-flink.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Event time vs processing time, monotonic watermarks for out-of-order streams, tumbling/sliding/session windows and late-event side outputs."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local event-time window simulation; no documentation mirrored.",
+          "title": "Timely Stream Processing — Apache Flink",
+          "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/",
+          "version": "stable accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "cloud-aws-data-engineering",
+      "domain": "cloud-computing",
+      "path": "skills/agentix-knowledge/references/cloud-computing/cloud-aws-data-engineering.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Object storage durability, strong read-after-write consistency, lifecycle tiers and encryption."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "What is Amazon S3? — Amazon Simple Storage Service",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Six-pillar architectural review, least-privilege IAM, observability (CloudWatch) and cost optimization."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local S3-partition simulator; no documentation mirrored.",
+          "title": "AWS Well-Architected Framework",
+          "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "cloud-containers-kubernetes",
+      "domain": "cloud-computing",
+      "path": "skills/agentix-knowledge/references/cloud-computing/cloud-containers-kubernetes.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Multi-stage builds, pinned base images, layer cache ordering, non-root users and minimal attack surface."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local static Dockerfile/YAML validator; no documentation mirrored.",
+          "title": "Building best practices — Docker Docs",
+          "url": "https://docs.docker.com/build/building/best-practices/",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Declarative Pod replicas, rolling updates, resource requests/limits, readiness/liveness probes and workload controllers."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local static manifest validator; no documentation mirrored.",
+          "title": "Deployments — Kubernetes Documentation",
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "cloud-cross-cloud-patterns",
+      "domain": "cloud-computing",
+      "path": "skills/agentix-knowledge/references/cloud-computing/cloud-cross-cloud-patterns.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "AWS reference service roles across storage, compute, warehousing, streaming and governance."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "AWS Well-Architected Framework",
+          "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "GCP serverless warehousing and analytics architecture trade-offs."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "BigQuery overview — Google Cloud Documentation",
+          "url": "https://cloud.google.com/bigquery/docs/introduction",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Azure/Fabric unified SaaS analytics versus modular PaaS service trade-offs."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "What is Microsoft Fabric — Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/fabric/get-started/microsoft-fabric-overview",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "cloud-fundamentals-networking",
+      "domain": "cloud-computing",
+      "path": "skills/agentix-knowledge/references/cloud-computing/cloud-fundamentals-networking.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Shared responsibility model, multi-AZ fault isolation, VPC network segmentation, private endpoints and TLS in transit."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local CIDR subnet validator; no documentation mirrored.",
+          "title": "AWS Well-Architected Framework",
+          "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "cloud-gcp-azure-data",
+      "domain": "cloud-computing",
+      "path": "skills/agentix-knowledge/references/cloud-computing/cloud-gcp-azure-data.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Serverless columnar data warehouse separating storage and compute, partitioned/clustered tables and on-demand vs capacity billing."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "BigQuery overview — Google Cloud Documentation",
+          "url": "https://cloud.google.com/bigquery/docs/introduction",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Managed serverless data integration and pipeline orchestration across hybrid and Azure data stores."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Introduction to Azure Data Factory — Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/data-factory/introduction",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Unified SaaS analytics platform (OneLake + Delta Parquet) unifying data engineering, warehousing, real-time intelligence and BI alongside existing Azure Synapse offerings."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "What is Microsoft Fabric — Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/fabric/get-started/microsoft-fabric-overview",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Five-pillar Azure architecture review (Reliability, Security, Cost Optimization, Operational Excellence, Performance Efficiency)."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Azure Well-Architected Framework — Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/framework/",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "cloud-iac-terraform",
+      "domain": "cloud-computing",
+      "path": "skills/agentix-knowledge/references/cloud-computing/cloud-iac-terraform.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Terraform state mapping real-world resources, remote encrypted backends, state locking preventing concurrent corruption, and sensitive-data protection."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and static HCL configuration validator; no documentation mirrored.",
+          "title": "State — Terraform | HashiCorp Developer",
+          "url": "https://developer.hashicorp.com/terraform/language/state",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "cloud-security-finops",
+      "domain": "cloud-computing",
+      "path": "skills/agentix-knowledge/references/cloud-computing/cloud-security-finops.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Least-privilege IAM, short-lived workload identity, KMS encryption at rest, TLS in transit, audit logging, tagging, lifecycle policies and FinOps cost visibility."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local IAM/FinOps checker; no documentation mirrored.",
+          "title": "AWS Well-Architected Framework — Security and Cost Optimization Pillars",
+          "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Zero-trust identity, managed identities, secrets vaults, budget alerts and right-sizing trade-offs."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Azure Well-Architected Framework — Security and Cost Optimization",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/framework/",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "db-advanced-sql",
+      "domain": "database",
+      "path": "skills/agentix-knowledge/references/database/db-advanced-sql.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Window partitioning, ordering, frame clauses (ROWS vs RANGE), ROW_NUMBER, RANK, DENSE_RANK, LAG, LEAD, FIRST_VALUE and LAST_VALUE."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "PostgreSQL 19 Documentation — 3.5. Window Functions",
+          "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+          "version": "19 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "SQLite support for SQL standard window functions and frame specifications."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local SQLite 3.50.4 queries; no documentation mirrored.",
+          "title": "Window Functions — SQLite Documentation",
+          "url": "https://www.sqlite.org/windowfunctions.html",
+          "version": "executed on SQLite 3.50.4"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "PostgreSQL-inspired ON CONFLICT DO UPDATE syntax in SQLite."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local SQLite example; no documentation mirrored.",
+          "title": "UPSERT — SQLite Documentation",
+          "url": "https://www.sqlite.org/lang_upsert.html",
+          "version": "executed on SQLite 3.50.4"
+        }
+      ]
+    },
+    {
+      "id": "db-engine-selection",
+      "domain": "database",
+      "path": "skills/agentix-knowledge/references/database/db-engine-selection.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "General-purpose ACID relational engine with B-tree, GIN/JSONB, GiST and extensible indexing."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "PostgreSQL 19 Documentation — Index Types and Relational Capabilities",
+          "url": "https://www.postgresql.org/docs/current/indexes-types.html",
+          "version": "19 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "In-process columnar vectorized OLAP engine querying Parquet files directly."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Parquet Overview — DuckDB Documentation",
+          "url": "https://duckdb.org/docs/stable/data/parquet/overview",
+          "version": "stable accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "db-operations-security",
+      "domain": "database",
+      "path": "skills/agentix-knowledge/references/database/db-operations-security.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "WAL durability and checkpointing fundamentals for backup consistency."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local parameterized-query check; no documentation mirrored.",
+          "title": "Write-Ahead Logging — SQLite Documentation",
+          "url": "https://www.sqlite.org/wal.html",
+          "version": "executed on SQLite 3.50.4"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Operational indexing and maintenance considerations on live tables."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "PostgreSQL 19 Documentation — 11.2. Index Types",
+          "url": "https://www.postgresql.org/docs/current/indexes-types.html",
+          "version": "19 documentation"
+        }
+      ]
+    },
+    {
+      "id": "db-query-optimization",
+      "domain": "database",
+      "path": "skills/agentix-knowledge/references/database/db-query-optimization.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Query planner cost estimation, EXPLAIN vs EXPLAIN ANALYZE execution semantics (ANALYZE executes the query), scan and join strategies."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "PostgreSQL 19 Documentation — 14.1. Using EXPLAIN",
+          "url": "https://www.postgresql.org/docs/current/using-explain.html",
+          "version": "19 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "B-tree, Hash, GiST, GIN and BRIN index structures, leftmost composite prefix and partial/covering indexes."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "PostgreSQL 19 Documentation — 11.2. Index Types",
+          "url": "https://www.postgresql.org/docs/current/indexes-types.html",
+          "version": "19 documentation"
+        }
+      ]
+    },
+    {
+      "id": "db-relational-foundations",
+      "domain": "database",
+      "path": "skills/agentix-knowledge/references/database/db-relational-foundations.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Relational ACID transaction guarantees and integrity semantics."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and independent SQLite 3.50.4 fixture; no documentation mirrored.",
+          "title": "PostgreSQL 19 Documentation — Transaction Isolation and Relational Constraints",
+          "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+          "version": "19 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Atomic, durable transactional commits in SQLite; note foreign keys require PRAGMA foreign_keys = ON per connection."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local SQLite example; no documentation mirrored.",
+          "title": "Write-Ahead Logging — SQLite Documentation",
+          "url": "https://www.sqlite.org/wal.html",
+          "version": "executed on SQLite 3.50.4"
+        }
+      ]
+    },
+    {
+      "id": "db-transactions-concurrency",
+      "domain": "database",
+      "path": "skills/agentix-knowledge/references/database/db-transactions-concurrency.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "MVCC snapshot isolation, Read Committed, Repeatable Read, Serializable (SSI), read anomalies and serialization-failure retry requirements."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "PostgreSQL 19 Documentation — 13.2. Transaction Isolation",
+          "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+          "version": "19 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "SQLite WAL concurrent reader/single-writer model and crash recovery."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local SQLite 3.50.4 example; no documentation mirrored.",
+          "title": "Write-Ahead Logging — SQLite Documentation",
+          "url": "https://www.sqlite.org/wal.html",
+          "version": "executed on SQLite 3.50.4"
+        }
+      ]
+    },
+    {
+      "id": "de-case-studies-pipelines",
+      "domain": "data-engineering",
+      "path": "skills/agentix-knowledge/references/data-engineering/de-case-studies-pipelines.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Retry-safe partition-scoped batch pipelines with atomic publication."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original reusable case-study architecture and synthetic validation; no external project accessed.",
+          "title": "Apache Airflow Best Practices",
+          "url": "https://airflow.apache.org/docs/apache-airflow/2.10.5/best-practices.html",
+          "version": "2.10.5 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Event-time window aggregation, watermarks and late-event handling for telemetry streams."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original reusable case-study architecture and synthetic validation; no external project accessed.",
+          "title": "Timely Stream Processing — Apache Flink",
+          "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/",
+          "version": "stable accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "de-dimensional-modeling",
+      "domain": "data-engineering",
+      "path": "skills/agentix-knowledge/references/data-engineering/de-dimensional-modeling.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Referential integrity (relationships), uniqueness and not-null assertions on analytical fact and dimension models."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local star-schema fixture; no documentation mirrored.",
+          "title": "Add data tests to your DAG — dbt Developer Hub",
+          "url": "https://docs.getdbt.com/docs/build/data-tests",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "de-foundations-architecture",
+      "domain": "data-engineering",
+      "path": "skills/agentix-knowledge/references/data-engineering/de-foundations-architecture.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Directed workflow stages separating ingestion, transformation and serving dependencies."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "Dags — Airflow 3.4.1 Documentation",
+          "url": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html",
+          "version": "3.4.1 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "ELT transformation-layer testing and schema contract enforcement inside analytical warehouses."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Add data tests to your DAG — dbt Developer Hub",
+          "url": "https://docs.getdbt.com/docs/build/data-tests",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "de-ingestion-reliability",
+      "domain": "data-engineering",
+      "path": "skills/agentix-knowledge/references/data-engineering/de-ingestion-reliability.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Idempotent, partition-scoped extraction and retry-safe task boundaries."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Apache Airflow Best Practices",
+          "url": "https://airflow.apache.org/docs/apache-airflow/2.10.5/best-practices.html",
+          "version": "2.10.5 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Keyed ON CONFLICT DO UPDATE semantics for duplicate-safe incremental database ingestion."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local SQLite example; no documentation mirrored.",
+          "title": "UPSERT — SQLite Documentation",
+          "url": "https://www.sqlite.org/lang_upsert.html",
+          "version": "executed on SQLite 3.50.4"
+        }
+      ]
+    },
+    {
+      "id": "de-lakehouse-formats",
+      "domain": "data-engineering",
+      "path": "skills/agentix-knowledge/references/data-engineering/de-lakehouse-formats.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Columnar storage layout, row-group statistics for predicate pushdown, column projection and compression efficiency."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local PyArrow example; no documentation mirrored.",
+          "title": "Overview — Apache Parquet",
+          "url": "https://parquet.apache.org/docs/overview/",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Open table format snapshot isolation, hidden partitioning, schema evolution and time-travel metadata."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Spec — Apache Iceberg",
+          "url": "https://iceberg.apache.org/spec/",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "ACID transaction log over Parquet files enabling lakehouse reliability, compaction and time travel."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Welcome to the Delta Lake documentation",
+          "url": "https://docs.delta.io/latest/delta-intro.html",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "de-orchestration-dags",
+      "domain": "data-engineering",
+      "path": "skills/agentix-knowledge/references/data-engineering/de-orchestration-dags.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Directed Acyclic Graph task dependencies, scheduling, data intervals, catchup/backfill and retry policies."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local DAG executor; no documentation mirrored.",
+          "title": "Dags — Airflow 3.4.1 Documentation",
+          "url": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html",
+          "version": "3.4.1 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "SQL transformation DAG lineage and automated data tests integrated into orchestration."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Add data tests to your DAG — dbt Developer Hub",
+          "url": "https://docs.getdbt.com/docs/build/data-tests",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "de-quality-governance",
+      "domain": "data-engineering",
+      "path": "skills/agentix-knowledge/references/data-engineering/de-quality-governance.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Generic data quality assertions (unique, not_null, accepted_values, relationships) and custom singular tests integrated into transformation pipelines."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local quality-gate fixture; no documentation mirrored.",
+          "title": "Add data tests to your DAG — dbt Developer Hub",
+          "url": "https://docs.getdbt.com/docs/build/data-tests",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "de-transformation-scd",
+      "domain": "data-engineering",
+      "path": "skills/agentix-knowledge/references/data-engineering/de-transformation-scd.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Deterministic partition-scoped transformations and replayable backfills."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Apache Airflow Best Practices",
+          "url": "https://airflow.apache.org/docs/apache-airflow/2.10.5/best-practices.html",
+          "version": "2.10.5 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "ID-based schema evolution rules (adding/renaming/widening columns safely without breaking historical reads)."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Spec — Apache Iceberg",
+          "url": "https://iceberg.apache.org/spec/",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "ds-coordination-consensus",
+      "domain": "big-data",
+      "path": "skills/agentix-knowledge/references/big-data/ds-coordination-consensus.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Leader election with monotonic terms, majority quorum voting, log replication and split-brain prevention."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local fencing-token/Lamport-clock simulation; no paper redistributed.",
+          "title": "In Search of an Understandable Consensus Algorithm (Raft)",
+          "url": "https://raft.github.io/raft.pdf",
+          "version": "USENIX ATC 2014"
+        }
+      ]
+    },
+    {
+      "id": "ds-distributed-transactions",
+      "domain": "big-data",
+      "path": "skills/agentix-knowledge/references/big-data/ds-distributed-transactions.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Sequence of local ACID transactions with explicit compensating transactions replacing distributed 2PC locks."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local Saga/Outbox simulation; no documentation mirrored.",
+          "title": "Pattern: Saga — microservices.io",
+          "url": "https://microservices.io/patterns/data/saga.html",
+          "version": "accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Atomic write of domain state and outbox event in one local DB transaction, published asynchronously via relay/CDC."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local SQLite outbox example; no documentation mirrored.",
+          "title": "Pattern: Transactional outbox — microservices.io",
+          "url": "https://microservices.io/patterns/data/transactional-outbox.html",
+          "version": "accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "ds-event-driven-architecture",
+      "domain": "big-data",
+      "path": "skills/agentix-knowledge/references/big-data/ds-event-driven-architecture.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Publish-subscribe log retention, consumer groups, ordering keys and decoupled event streaming."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local Event Sourcing/DLQ simulation; no documentation mirrored.",
+          "title": "Apache Kafka Documentation",
+          "url": "https://kafka.apache.org/documentation/",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "ds-foundations-consistency",
+      "domain": "big-data",
+      "path": "skills/agentix-knowledge/references/big-data/ds-foundations-consistency.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Majority quorum intersection, partial failure tolerance and linearizable replicated state-machine consistency."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local quorum simulation; no paper redistributed.",
+          "title": "In Search of an Understandable Consensus Algorithm (Raft)",
+          "url": "https://raft.github.io/raft.pdf",
+          "version": "USENIX ATC 2014"
+        }
+      ]
+    },
+    {
+      "id": "ds-resilience-patterns",
+      "domain": "big-data",
+      "path": "skills/agentix-knowledge/references/big-data/ds-resilience-patterns.md",
+      "last_verified": "2026-12-21",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Fault isolation (bulkheads), bounded retries with exponential backoff and jitter, graceful degradation and RTO/RPO disaster recovery targets."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local circuit-breaker simulation; no documentation mirrored.",
+          "title": "AWS Well-Architected Framework — Reliability Pillar",
+          "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+          "version": "latest accessed 2026-12-21"
+        }
+      ]
+    }
+  ]
+}

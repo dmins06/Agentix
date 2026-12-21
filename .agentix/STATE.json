@@ -1,25 +1,24 @@
 {
   "schema_version": 1,
   "project": "Agentix",
-  "phase": "Phase 2.5 complete — Specialized AI (CV, NLP, RL, Time Series)",
+  "phase": "Phase 2.6 complete \u2014 Data Engineering, Databases, Big Data, Distributed Systems & Cloud Computing",
   "updated_at": "2026-12-21",
-  "git_baseline": "bd37e2a828e6b43b0f82214fce4bdfadaf468897",
+  "git_baseline": "f7cf3f8c25d14d14e90a9de37bcf95fc7097e3ad",
   "freshness": "manually-reviewed",
-  "review_scope": "Manual synchronization after Milestones 2.5.1-2.5.4 and comparative evaluation; source files and recorded digests remain authoritative. No automatic map freshness verification.",
+  "review_scope": "Manual synchronization after Milestones 2.6.1-2.6.5, perf benchmarks and comparative retrieval evaluation; source files remain authoritative.",
   "implemented": [
     "Preserved workflow v1.2 and both global/repository copies",
     "44 taxonomy nodes and 23 groups; unchanged schema",
-    "89 verified entries, zero drafts: 56 preserved plus 33 Specialized AI additions (10 CV, 8 NLP, 8 RL, 7 TS)",
-    "Deterministic catalog and unchanged Phase 2.3 lexical matcher",
-    "83 authored CPU numerical examples; 21 PyTorch examples also executed on RTX 3050 CUDA",
-    "47 knowledge + 12 integration + 83 numerical CPU tests = 142 passing CPU tests, 0 failures, 0 skips",
-    "56-versus-89 catalog comparison with MRR, dev/held-out split, exact/alias checks and unsupported queries",
-    "Synchronized CPU vs CUDA CV/NLP/TS inference microbenchmarks with numerical agreement and peak VRAM",
-    "Manual FlowMap updates, source ledger (72 records, 46 unique URLs) and Phase 2.5 report"
+    "119 verified entries, zero drafts: 89 preserved plus 30 Data Infrastructure additions (8 DE, 6 DB, 4 Big Data, 5 Distributed Systems, 7 Cloud)",
+    "Deterministic catalog and unchanged lexical matcher",
+    "179 passing CPU tests (52 knowledge + 12 integration + 115 numerical/SQL/pipeline/simulation/failure-injection)",
+    "21 passing CUDA PyTorch executions preserved on RTX 3050",
+    "50,000-row SQL (502x covering index), processing, CSV/JSONL/Parquet (PyArrow 26.0.1) and pipeline throughput benchmarks",
+    "89-vs-119 catalog retrieval comparison with MRR and dev/held-out split",
+    "Manual FlowMap updates, source ledger (54 records, 31 unique URLs) and Phase 2.6 report"
   ],
   "planned": [
-    "Phase 2.6: Data Engineering, Databases, Big Data, Distributed Systems and Cloud Computing",
-    "Phase 2.7: LLM Infrastructure, RAG and AI Agents",
+    "Phase 2.7: Generative AI, Large Language Models, RAG, AI Agents, MCP and Context Engineering",
     "Independent human source/relevance review and controlled agent tasks",
     "Original six seed example execution",
     "Automatic FlowMap synchronization (Phase 3) and live Antigravity integration"
@@ -35,44 +34,32 @@
       "AGENTIX_DEVICE=cpu scripts/ml_python.sh -m unittest discover -s tests/numerical",
       "AGENTIX_DEVICE=cuda CUBLAS_WORKSPACE_CONFIG=:4096:8 scripts/ml_python.sh -m unittest discover -s tests/numerical -p test_specialized_ai.py -k test_cuda_",
       "AGENTIX_DEVICE=cuda CUBLAS_WORKSPACE_CONFIG=:4096:8 scripts/ml_python.sh -m unittest discover -s tests/numerical -p test_ml_dl.py -k test_dl_",
-      "python3 scripts/compare_specialized_ai.py --repeats 10",
-      "scripts/ml_python.sh scripts/benchmark_specialized_gpu.py"
+      "python3 scripts/benchmark_data_infra.py",
+      "python3 scripts/compare_data_infra.py --repeats 5"
     ],
-    "evidence": "docs/phase-2.5-report.md",
+    "evidence": "docs/phase-2.6-report.md",
     "limitations": [
-      "Representative examples do not prove all claims, pretrained weights or full RL learning curves",
-      "OpenCV, TorchVision and Gymnasium not installed; CV/RL examples use NumPy/SciPy/PyTorch contracts",
+      "SQL examples run on SQLite 3.50.4; PostgreSQL/MySQL/DuckDB behavior documented distinctly",
+      "Spark/Kafka/Flink/Hadoop/Raft examples are local deterministic simulations, not live clusters",
+      "Docker/Kubernetes/Terraform/IAM examples are static validators; no live cloud resources provisioned",
       "Original six seed examples remain unexecuted",
-      "Retrieval labels are implementation-authored; no human-held-out evaluation or agent token-savings claim",
-      "Manual FlowMap; full Mermaid rendering and live integration untested",
-      "No staging, commit or push; human acceptance pending"
+      "Retrieval labels implementation-authored; no human-held-out evaluation or agent token-savings claim"
     ]
   },
-  "foundation": {
-    "completed_through": "G",
-    "verified": 20,
-    "draft": 0,
-    "total_library_verified": 26
-  },
-  "ml_dl": {
-    "completed_through": "G",
+  "data_infra": {
+    "completed_milestones": [
+      "2.6.1-de",
+      "2.6.2-db-sql",
+      "2.6.3-big-data",
+      "2.6.4-distributed-systems",
+      "2.6.5-cloud-computing"
+    ],
     "verified": 30,
     "draft": 0,
-    "total_verified": 56
-  },
-  "specialized_ai": {
-    "completed_milestones": [
-      "2.5.1-cv",
-      "2.5.2-nlp",
-      "2.5.3-rl",
-      "2.5.4-ts"
-    ],
-    "verified": 33,
-    "draft": 0,
-    "total_verified": 89,
+    "total_verified": 119,
     "source_access_gaps": [
-      "docs.opencv.org returned HTTP 403 to automated client; replaced with verified SciPy ndimage, TorchVision 0.29 and peer-reviewed arXiv sources"
+      "parquet.apache.org/docs/file-format/overview/ returned 404; verified official parquet.apache.org/docs/overview/ instead"
     ],
-    "next_action": "Phase 2.6 — Data Engineering, Databases, Big Data, Distributed Systems and Cloud Computing"
+    "next_action": "Phase 2.7 \u2014 Generative AI, Large Language Models, RAG, AI Agents, MCP and Context Engineering"
   }
 }

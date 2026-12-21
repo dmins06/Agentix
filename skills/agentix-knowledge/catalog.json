@@ -707,6 +707,283 @@
   "entries": [
     {
       "aliases": [
+        "Kafka consumer lag",
+        "Kafka delivery semantics",
+        "at-least-once vs exactly-once",
+        "log compaction dead-letter topic"
+      ],
+      "content_sha256": "ed0e7572e13a10d0836d5fab0c8e9d837243ee3fafe91fc692192d088d8c6ce4",
+      "difficulty": "intermediate",
+      "domain": "big-data",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; local deterministic partitioned-log consumer offset & crash-recovery simulation (not a real Kafka cluster)."
+      ],
+      "id": "bd-apache-kafka",
+      "last_verified": "2026-12-21",
+      "path": "references/big-data/bd-apache-kafka.md",
+      "prerequisites": [
+        "de-ingestion-reliability"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "de-ingestion-reliability",
+        "bd-stream-processing-flink",
+        "ds-event-driven-architecture"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-architecture",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Topic partitions, consumer groups, committed offsets, replication, log compaction, idempotent producers and transactional Kafka-to-Kafka EOS boundaries."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local consumer-offset simulation; no documentation mirrored.",
+          "title": "Apache Kafka Documentation",
+          "url": "https://kafka.apache.org/documentation/",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Apache Kafka",
+      "summary": "Use Apache Kafka as a durable, replicated, partitioned commit log with strict **per-partition** ordering, consumer-group horizontal scaling, monitored consumer lag, Schema Registry evolution, dead-letter topics, and realistic delivery semantics—recognizing that Kafka's native exactly-once semantics (EOS) apply strictly within Kafka-to-Kafka transactions, not automatically to arbitrary external sinks.",
+      "tags": [
+        "apache-kafka",
+        "consumer-lag",
+        "delivery-semantics",
+        "partitions",
+        "offsets",
+        "schema-registry"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Apache Kafka: partitions, consumer groups, offsets, lag and delivery semantics",
+      "verification_notes": "Source verified 2026-12-21. Representative local partitioned-log ordering, consumer lag, crash-recovery offset replay, and idempotent sink deduplication simulation executed on CPU.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "Spark partitioning",
+        "Spark shuffle optimization",
+        "repartition vs coalesce",
+        "Adaptive Query Execution"
+      ],
+      "content_sha256": "21c2073415a6952e4d7f8f49532dc52526cc3b0818fd94123a850390be097967",
+      "difficulty": "intermediate",
+      "domain": "big-data",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; local hash-partitioned join & key-salting skew mitigation simulation (PySpark/Java not installed)."
+      ],
+      "id": "bd-apache-spark",
+      "last_verified": "2026-12-21",
+      "path": "references/big-data/bd-apache-spark.md",
+      "prerequisites": [
+        "bd-foundations-hadoop",
+        "de-lakehouse-formats"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "bd-foundations-hadoop",
+        "de-lakehouse-formats",
+        "bd-stream-processing-flink"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-architecture",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Catalyst optimization, Adaptive Query Execution (AQE) coalescing post-shuffle partitions, broadcast hash joins, skew join handling and caching."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local simulation; no documentation mirrored.",
+          "title": "Performance Tuning — Spark 4.3.0 Documentation",
+          "url": "https://spark.apache.org/docs/latest/sql-performance-tuning.html",
+          "version": "4.3.0 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Event-time watermarks, stateful streaming checkpoints and micro-batch execution semantics."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Structured Streaming Programming Guide — Spark 4.3.0 Documentation",
+          "url": "https://spark.apache.org/docs/latest/structured-streaming-programming-guide.html",
+          "version": "4.3.0 documentation"
+        }
+      ],
+      "subdomain": "Apache Spark",
+      "summary": "Optimize Apache Spark jobs by minimizing wide-dependency network shuffles, using DataFrames/Spark SQL (Catalyst + AQE) over raw RDDs, applying broadcast joins for small dimensions, choosing `coalesce` vs `repartition` deliberately, pushing filters to Parquet, and managing checkpoints/watermarks in Structured Streaming.",
+      "tags": [
+        "apache-spark",
+        "spark-sql",
+        "shuffle",
+        "broadcast-join",
+        "partitioning",
+        "structured-streaming"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Apache Spark: execution model, Catalyst, AQE, shuffles, partitioning and Structured Streaming",
+      "verification_notes": "Sources verified 2026-12-21. Representative local hash-partitioning and salted-key skew mitigation simulation executed on CPU; PySpark runtime not installed locally (clearly labeled simulation).",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "HDFS NameNode DataNode",
+        "MapReduce shuffle sort",
+        "horizontal vs vertical scaling",
+        "Hive YARN"
+      ],
+      "content_sha256": "fd830adb7a440209c6ca33663c44adc5fbc8a9ab6949185ccd0f074d08b1f1a7",
+      "difficulty": "beginner",
+      "domain": "big-data",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; local deterministic MapReduce and skew-detection simulation (not a real Hadoop cluster)."
+      ],
+      "id": "bd-foundations-hadoop",
+      "last_verified": "2026-12-21",
+      "path": "references/big-data/bd-foundations-hadoop.md",
+      "prerequisites": [
+        "de-lakehouse-formats"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "bd-apache-spark",
+        "de-lakehouse-formats",
+        "ds-foundations-consistency"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-architecture",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "HDFS NameNode metadata management, DataNode block storage, rack-aware replication and data locality principles."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local MapReduce simulation; no documentation mirrored.",
+          "title": "Apache Hadoop 3.3.5 — HDFS Architecture",
+          "url": "https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html",
+          "version": "3.3.5 documentation"
+        }
+      ],
+      "subdomain": "Big data and Hadoop",
+      "summary": "Understand distributed storage and processing fundamentals—horizontal vs vertical scaling, partitioning, replication, data locality, serialization, compression, and data skew—and distinguish classical Hadoop (HDFS, MapReduce, YARN, Hive) from modern cloud-native object-storage lakehouses.",
+      "tags": [
+        "big-data",
+        "hadoop",
+        "hdfs",
+        "mapreduce",
+        "data-skew",
+        "yarn"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Big data foundations, data skew and Hadoop ecosystem architecture",
+      "verification_notes": "Source verified 2026-12-21. Representative local MapReduce word-count and partition skew-ratio detection simulation executed on CPU; clearly labeled as simulation, not cluster execution.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "event-time processing",
+        "tumbling sliding session windows",
+        "checkpoints vs savepoints",
+        "late events streaming"
+      ],
+      "content_sha256": "99ed6b057d05c33b2f9dee7a1dee6bc2f2c7e8f9b45ba3296d05c2e5f4451d85",
+      "difficulty": "advanced",
+      "domain": "big-data",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; local deterministic event-time tumbling/session window and checkpoint simulation (not a Flink cluster)."
+      ],
+      "id": "bd-stream-processing-flink",
+      "last_verified": "2026-12-21",
+      "path": "references/big-data/bd-stream-processing-flink.md",
+      "prerequisites": [
+        "bd-apache-kafka"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "bd-apache-kafka",
+        "bd-apache-spark",
+        "de-case-studies-pipelines",
+        "ts-advanced-probabilistic"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-architecture",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Event time vs processing time, monotonic watermarks for out-of-order streams, tumbling/sliding/session windows and late-event side outputs."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local event-time window simulation; no documentation mirrored.",
+          "title": "Timely Stream Processing — Apache Flink",
+          "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/",
+          "version": "stable accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Stream processing",
+      "summary": "Process unbounded, out-of-order streams deterministically using **event time** and **watermarks**, select tumbling, sliding, or session windows by business semantics, route late events to side outputs, manage backpressure, and recover stateful operators via distributed checkpoints and savepoints.",
+      "tags": [
+        "apache-flink",
+        "stream-processing",
+        "event-time",
+        "watermarks",
+        "windowing",
+        "backpressure"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Stateful stream processing and Apache Flink: event time, watermarks, windows and checkpoints",
+      "verification_notes": "Source verified 2026-12-21. Representative local event-time tumbling window, watermark emission, late-event side output, session-window gap merging, and checkpoint recovery simulation executed on CPU.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
         "cloud-based data architecture",
         "Well-Architected Framework"
       ],
@@ -763,6 +1040,568 @@
       },
       "title": "Cloud data architecture review dimensions",
       "verification_notes": "Substantive guidance checked against the cited accessible sources on 2026-12-20. Examples and suggested evaluation procedures have not been executed; no performance or task-correctness claim.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "AWS data pipeline architecture",
+        "S3 Glue Athena Redshift",
+        "EMR Kinesis MSK MWAA",
+        "AWS Lake Formation Step Functions"
+      ],
+      "content_sha256": "2f43a14dc50d97640ab9064de3a5b6498cd20b152a14923fe4b9f4e7001e1dc5",
+      "difficulty": "intermediate",
+      "domain": "cloud-computing",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; local S3 key-prefix & lifecycle-tier simulator (no AWS account or billable resources)."
+      ],
+      "id": "cloud-aws-data-engineering",
+      "last_verified": "2026-12-21",
+      "path": "references/cloud-computing/cloud-aws-data-engineering.md",
+      "prerequisites": [
+        "cloud-fundamentals-networking",
+        "de-lakehouse-formats"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "cloud-gcp-azure-data",
+        "cloud-cross-cloud-patterns",
+        "de-lakehouse-formats"
+      ],
+      "sections": [
+        "summary",
+        "service-architecture-and-selection",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Object storage durability, strong read-after-write consistency, lifecycle tiers and encryption."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "What is Amazon S3? — Amazon Simple Storage Service",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Six-pillar architectural review, least-privilege IAM, observability (CloudWatch) and cost optimization."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local S3-partition simulator; no documentation mirrored.",
+          "title": "AWS Well-Architected Framework",
+          "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "AWS data engineering",
+      "summary": "Assemble modular AWS data platforms around **Amazon S3** as the durable lakehouse backbone, pairing serverless SQL (**Athena**), managed Spark/ETL (**Glue** / **EMR**), warehousing (**Redshift**), streaming (**Kinesis** / **MSK**), queuing (**SQS** / **SNS**), orchestration (**Step Functions** / **MWAA**), and governance (**IAM**, **Lake Formation**, **CloudWatch**).",
+      "tags": [
+        "aws",
+        "amazon-s3",
+        "aws-glue",
+        "amazon-athena",
+        "amazon-redshift",
+        "aws-iam"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "AWS data engineering services: S3, Glue, Athena, Redshift, EMR, Kinesis and IAM",
+      "verification_notes": "Sources verified 2026-12-21. Representative local object-storage prefix/lifecycle tier simulation executed on CPU; no live AWS API calls made.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "Dockerfile Docker Compose",
+        "Kubernetes Pods Deployments StatefulSets",
+        "Horizontal Pod Autoscaling",
+        "resource requests limits probes"
+      ],
+      "content_sha256": "29cf3594d04ec0550a248c1c62a7a6a82aa0671104d87cac59d0f27b33a19313",
+      "difficulty": "intermediate",
+      "domain": "cloud-computing",
+      "environment": [
+        "CPU; Python 3.13.15, PyYAML 6.0.3; static Dockerfile, Docker Compose and Kubernetes Deployment manifest validator (Docker/kubectl not installed)."
+      ],
+      "id": "cloud-containers-kubernetes",
+      "last_verified": "2026-12-21",
+      "path": "references/cloud-computing/cloud-containers-kubernetes.md",
+      "prerequisites": [
+        "cloud-fundamentals-networking"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "cloud-fundamentals-networking",
+        "cloud-iac-terraform",
+        "cloud-security-finops"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-architecture",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Multi-stage builds, pinned base images, layer cache ordering, non-root users and minimal attack surface."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local static Dockerfile/YAML validator; no documentation mirrored.",
+          "title": "Building best practices — Docker Docs",
+          "url": "https://docs.docker.com/build/building/best-practices/",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Declarative Pod replicas, rolling updates, resource requests/limits, readiness/liveness probes and workload controllers."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local static manifest validator; no documentation mirrored.",
+          "title": "Deployments — Kubernetes Documentation",
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Compute and containerization",
+      "summary": "Package reproducible data pipelines in minimal non-root multi-stage Docker images, orchestrate containerized workloads on Kubernetes with explicit resource requests/limits, health probes, and HPA—or choose serverless compute (Lambda/Cloud Run/Azure Functions) for bursty event-driven jobs with zero cluster management.",
+      "tags": [
+        "docker",
+        "kubernetes",
+        "containers",
+        "serverless",
+        "hpa",
+        "health-probes"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ],
+        "pyyaml": [
+          "6.0.3"
+        ]
+      },
+      "title": "Containers, Docker best practices, Kubernetes workloads and serverless compute",
+      "verification_notes": "Sources verified 2026-12-21. Representative static Dockerfile linter (pinned base, non-root USER) and PyYAML Kubernetes Deployment validator (requests/limits, readiness/liveness probes, non-root securityContext) executed on CPU.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "AWS vs GCP vs Azure mapping",
+        "Case Study D Cloud Data Platform",
+        "multi-region disaster recovery",
+        "serverless ETL architecture"
+      ],
+      "content_sha256": "8ec1b5939e0a0a3cb0af04270212f285ed14d4da3e8f9be6c96962e42f7ab232",
+      "difficulty": "advanced",
+      "domain": "cloud-computing",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; structured cross-cloud capability mapping and portability checklist validator."
+      ],
+      "id": "cloud-cross-cloud-patterns",
+      "last_verified": "2026-12-21",
+      "path": "references/cloud-computing/cloud-cross-cloud-patterns.md",
+      "prerequisites": [
+        "cloud-aws-data-engineering",
+        "cloud-gcp-azure-data",
+        "cloud-architecture-review"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "cloud-architecture-review",
+        "cloud-aws-data-engineering",
+        "cloud-gcp-azure-data",
+        "de-lakehouse-formats"
+      ],
+      "sections": [
+        "summary",
+        "cross-cloud-service-mapping-14-capabilities",
+        "case-study-d-cloud-data-platform-comparison-portability",
+        "implementation",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "AWS reference service roles across storage, compute, warehousing, streaming and governance."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "AWS Well-Architected Framework",
+          "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "GCP serverless warehousing and analytics architecture trade-offs."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "BigQuery overview — Google Cloud Documentation",
+          "url": "https://cloud.google.com/bigquery/docs/introduction",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Azure/Fabric unified SaaS analytics versus modular PaaS service trade-offs."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "What is Microsoft Fabric — Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/fabric/get-started/microsoft-fabric-overview",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Multi-provider architecture patterns",
+      "summary": "Compare AWS, Google Cloud, and Microsoft Azure data capabilities honestly—highlighting behavioral, consistency, and billing-model differences rather than treating services as drop-in equivalents—and improve portability via open table formats (Parquet/Iceberg/Delta), containers, dbt, and Terraform.",
+      "tags": [
+        "multi-provider",
+        "aws-gcp-azure",
+        "data-platform",
+        "lakehouse",
+        "portability",
+        "vendor-lock-in"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Cross-cloud service mapping and multi-provider data platform architecture (Case Study D)",
+      "verification_notes": "Sources verified 2026-12-21. Cross-cloud mapping explicitly notes non-interchangeable guarantees and billing differences; no live deployment performed.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "IaaS PaaS SaaS shared responsibility",
+        "VPC public private subnets",
+        "security groups load balancers",
+        "regions and availability zones"
+      ],
+      "content_sha256": "cc61dc6acf97e372a5ce7d00c0b1fd6c0ae9ab17de8a028d03e0ed9338441e8a",
+      "difficulty": "beginner",
+      "domain": "cloud-computing",
+      "environment": [
+        "CPU; Python 3.13.15 standard library (ipaddress); static VPC CIDR non-overlap and subnet isolation validator (no infrastructure deployed)."
+      ],
+      "id": "cloud-fundamentals-networking",
+      "last_verified": "2026-12-21",
+      "path": "references/cloud-computing/cloud-fundamentals-networking.md",
+      "prerequisites": [
+        "cloud-architecture-review"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "cloud-architecture-review",
+        "cloud-security-finops",
+        "cloud-containers-kubernetes"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-architecture",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Shared responsibility model, multi-AZ fault isolation, VPC network segmentation, private endpoints and TLS in transit."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local CIDR subnet validator; no documentation mirrored.",
+          "title": "AWS Well-Architected Framework",
+          "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Cloud fundamentals and networking",
+      "summary": "Design resilient network topologies using regions and multi-AZ isolation, match IaaS/PaaS/SaaS responsibility boundaries to team capacity, and isolate data stores inside private VPC subnets behind load balancers, NAT gateways, security groups, TLS, and private service endpoints.",
+      "tags": [
+        "iaas-paas-saas",
+        "vpc",
+        "subnets",
+        "nat-gateway",
+        "private-endpoints",
+        "tls"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Service models, regions, availability zones and VPC networking",
+      "verification_notes": "Source verified 2026-12-21. Representative Python ipaddress VPC CIDR subnetting and route-table isolation check executed on CPU; static validation only.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "BigQuery analytics",
+        "Azure Data Factory",
+        "Pub/Sub Dataflow Dataproc Composer",
+        "Microsoft Fabric vs Synapse"
+      ],
+      "content_sha256": "92b0bab8e8a89fb5a73524e72d13148300bbac9a4c0e0d6f1537da11b0bacf8d",
+      "difficulty": "intermediate",
+      "domain": "cloud-computing",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; static BigQuery partition-filter guardrail validator (no cloud API calls)."
+      ],
+      "id": "cloud-gcp-azure-data",
+      "last_verified": "2026-12-21",
+      "path": "references/cloud-computing/cloud-gcp-azure-data.md",
+      "prerequisites": [
+        "cloud-fundamentals-networking",
+        "de-lakehouse-formats"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "cloud-aws-data-engineering",
+        "cloud-cross-cloud-patterns",
+        "cloud-architecture-review"
+      ],
+      "sections": [
+        "summary",
+        "google-cloud-data-engineering",
+        "microsoft-azure-data-engineering",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Serverless columnar data warehouse separating storage and compute, partitioned/clustered tables and on-demand vs capacity billing."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "BigQuery overview — Google Cloud Documentation",
+          "url": "https://cloud.google.com/bigquery/docs/introduction",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Managed serverless data integration and pipeline orchestration across hybrid and Azure data stores."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Introduction to Azure Data Factory — Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/data-factory/introduction",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Unified SaaS analytics platform (OneLake + Delta Parquet) unifying data engineering, warehousing, real-time intelligence and BI alongside existing Azure Synapse offerings."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "What is Microsoft Fabric — Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/fabric/get-started/microsoft-fabric-overview",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Five-pillar Azure architecture review (Reliability, Security, Cost Optimization, Operational Excellence, Performance Efficiency)."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Azure Well-Architected Framework — Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/framework/",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "GCP and Azure data engineering",
+      "summary": "Design Google Cloud data platforms around **Cloud Storage**, **BigQuery**, **Pub/Sub**, **Dataflow**, **Dataproc**, **Cloud Composer**, and **Dataplex**, and Microsoft Azure platforms around **ADLS Gen2**, **Azure Data Factory**, **Event Hubs**, **Azure Databricks**, **Entra ID**, and **Microsoft Fabric** (understanding its relationship with Azure Synapse Analytics).",
+      "tags": [
+        "google-cloud",
+        "bigquery",
+        "azure",
+        "azure-data-factory",
+        "microsoft-fabric",
+        "dataflow"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Google Cloud and Microsoft Azure data engineering ecosystems",
+      "verification_notes": "Sources verified 2026-12-21 (current product names verified: Cloud Run functions, Dataplex, Microsoft Fabric & Azure Synapse relationship). Static BigQuery query-cost guardrail executed on CPU.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "Terraform state management",
+        "declarative infrastructure",
+        "plan vs apply",
+        "Terraform modules"
+      ],
+      "content_sha256": "6a1fc501f8fcba200f1489e0d7c795847451a72f8a5cf577ed36683e707748a7",
+      "difficulty": "intermediate",
+      "domain": "cloud-computing",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; static Terraform HCL configuration & drift-diff validator (Terraform binary not installed; never executes apply)."
+      ],
+      "id": "cloud-iac-terraform",
+      "last_verified": "2026-12-21",
+      "path": "references/cloud-computing/cloud-iac-terraform.md",
+      "prerequisites": [
+        "cloud-fundamentals-networking"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "cloud-fundamentals-networking",
+        "cloud-containers-kubernetes",
+        "cloud-security-finops"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-mechanism",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Terraform state mapping real-world resources, remote encrypted backends, state locking preventing concurrent corruption, and sensitive-data protection."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and static HCL configuration validator; no documentation mirrored.",
+          "title": "State — Terraform | HashiCorp Developer",
+          "url": "https://developer.hashicorp.com/terraform/language/state",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Infrastructure as Code",
+      "summary": "Manage reproducible cloud infrastructure declaratively using Terraform (multi-cloud) or CloudFormation/Bicep (provider-native), storing state in encrypted remote backends with state locking, pinning provider versions, isolating environments, and reviewing `plan` diffs before any approved `apply`.",
+      "tags": [
+        "terraform",
+        "iac",
+        "remote-state",
+        "state-locking",
+        "infrastructure-drift",
+        "cloudformation"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Infrastructure as Code: Terraform state, locking, modules, drift and CloudFormation",
+      "verification_notes": "Source verified 2026-12-21. Representative static Terraform HCL validator (remote backend, version pinning, no hardcoded secrets) and declarative plan-diff check executed on CPU.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "cloud cost optimization",
+        "data platform security",
+        "IAM least privilege policy",
+        "egress query billing FinOps"
+      ],
+      "content_sha256": "d8dcafeec39a421e0a285c6fa98583405a0238255fd45ac8e55e6216f5081455",
+      "difficulty": "intermediate",
+      "domain": "cloud-computing",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; static IAM least-privilege linter and clearly labeled hypothetical FinOps cost model."
+      ],
+      "id": "cloud-security-finops",
+      "last_verified": "2026-12-21",
+      "path": "references/cloud-computing/cloud-security-finops.md",
+      "prerequisites": [
+        "cloud-fundamentals-networking",
+        "cloud-architecture-review"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "cloud-architecture-review",
+        "cloud-fundamentals-networking",
+        "de-quality-governance",
+        "db-operations-security"
+      ],
+      "sections": [
+        "summary",
+        "security-and-governance-mechanisms",
+        "finops-cost-optimization-drivers",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Least-privilege IAM, short-lived workload identity, KMS encryption at rest, TLS in transit, audit logging, tagging, lifecycle policies and FinOps cost visibility."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local IAM/FinOps checker; no documentation mirrored.",
+          "title": "AWS Well-Architected Framework — Security and Cost Optimization Pillars",
+          "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Zero-trust identity, managed identities, secrets vaults, budget alerts and right-sizing trade-offs."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Azure Well-Architected Framework — Security and Cost Optimization",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/framework/",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Security and cost optimization",
+      "summary": "Secure data platforms with least-privilege IAM, short-lived workload identities (no long-lived static keys), KMS encryption at rest, TLS in transit, and immutable audit logs; control spend with FinOps tagging, budget alerts, Parquet/partitioning query hygiene, storage lifecycle tiers, and right-sized compute.",
+      "tags": [
+        "iam",
+        "least-privilege",
+        "encryption",
+        "finops",
+        "cost-optimization",
+        "audit-logging"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Data platform security, IAM least privilege, encryption and FinOps cost optimization",
+      "verification_notes": "Sources verified 2026-12-21. Representative static IAM wildcard policy linter and hypothetical cost-comparison calculator (explicitly hypothetical rates, not live pricing) executed on CPU.",
       "verification_status": "verified"
     },
     {
@@ -1742,6 +2581,728 @@
     },
     {
       "aliases": [
+        "SQL window functions",
+        "ROW_NUMBER RANK LAG LEAD",
+        "gap and island SQL",
+        "sessionization SQL"
+      ],
+      "content_sha256": "2dc5697cfc4df1e2dde16301745ee7e619e217f64f60c4c0ac285c3f291a5da7",
+      "difficulty": "intermediate",
+      "domain": "database",
+      "environment": [
+        "CPU; Python 3.13.15, SQLite 3.50.4; executable queries for joins, recursive CTE, window functions, Top-N, cohorts, sessionization, gap-and-island and JSON."
+      ],
+      "id": "db-advanced-sql",
+      "last_verified": "2026-12-21",
+      "path": "references/database/db-advanced-sql.md",
+      "prerequisites": [
+        "db-relational-foundations"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "db-relational-foundations",
+        "db-query-optimization",
+        "de-transformation-scd"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-mechanism",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Window partitioning, ordering, frame clauses (ROWS vs RANGE), ROW_NUMBER, RANK, DENSE_RANK, LAG, LEAD, FIRST_VALUE and LAST_VALUE."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "PostgreSQL 19 Documentation — 3.5. Window Functions",
+          "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+          "version": "19 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "SQLite support for SQL standard window functions and frame specifications."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local SQLite 3.50.4 queries; no documentation mirrored.",
+          "title": "Window Functions — SQLite Documentation",
+          "url": "https://www.sqlite.org/windowfunctions.html",
+          "version": "executed on SQLite 3.50.4"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "PostgreSQL-inspired ON CONFLICT DO UPDATE syntax in SQLite."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local SQLite example; no documentation mirrored.",
+          "title": "UPSERT — SQLite Documentation",
+          "url": "https://www.sqlite.org/lang_upsert.html",
+          "version": "executed on SQLite 3.50.4"
+        }
+      ],
+      "subdomain": "Advanced SQL",
+      "summary": "Master set-based analytical SQL—explicit JOIN semantics (including semi/anti joins), Recursive CTEs, window functions with explicit `ROWS`/`RANGE` frames, conditional aggregation, JSON querying, and UPSERT—while accounting for three-valued `NULL` logic and SQL dialect differences.",
+      "tags": [
+        "sql",
+        "window-functions",
+        "recursive-cte",
+        "joins",
+        "upsert",
+        "cohort-analysis"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ],
+        "sqlite": [
+          "3.50.4"
+        ]
+      },
+      "title": "Advanced SQL: joins, CTEs, window functions, cohorts, sessionization and UPSERT",
+      "verification_notes": "Sources verified 2026-12-21. All representative advanced SQL patterns executed and asserted on SQLite 3.50.4; PostgreSQL/MySQL dialect differences explicitly noted.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "SQLite DuckDB PostgreSQL MySQL",
+        "Cassandra Elasticsearch Neo4j",
+        "column-oriented databases",
+        "NoSQL vs SQL selection"
+      ],
+      "content_sha256": "c950dbd273a03a80c7b3cd65422daa4115eb7dfe28cc2d1959d43628e867abf7",
+      "difficulty": "intermediate",
+      "domain": "database",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; deterministic database-engine selection matrix check."
+      ],
+      "id": "db-engine-selection",
+      "last_verified": "2026-12-21",
+      "path": "references/database/db-engine-selection.md",
+      "prerequisites": [
+        "de-foundations-architecture",
+        "db-relational-foundations"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "db-relational-foundations",
+        "de-lakehouse-formats",
+        "ds-foundations-consistency"
+      ],
+      "sections": [
+        "summary",
+        "architecture-and-selection-matrix",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "General-purpose ACID relational engine with B-tree, GIN/JSONB, GiST and extensible indexing."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "PostgreSQL 19 Documentation — Index Types and Relational Capabilities",
+          "url": "https://www.postgresql.org/docs/current/indexes-types.html",
+          "version": "19 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "In-process columnar vectorized OLAP engine querying Parquet files directly."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Parquet Overview — DuckDB Documentation",
+          "url": "https://duckdb.org/docs/stable/data/parquet/overview",
+          "version": "stable accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Database technologies",
+      "summary": "Select database engines by access pattern, consistency model, latency, and operational complexity—defaulting to PostgreSQL for general OLTP, SQLite for embedded local state, DuckDB/ClickHouse for columnar OLAP, and specialized NoSQL/search/graph/vector stores only when clear workload requirements justify extra operational overhead.",
+      "tags": [
+        "postgresql",
+        "duckdb",
+        "mongodb",
+        "redis",
+        "clickhouse",
+        "database-selection"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Database engine selection: SQL, columnar OLAP, NoSQL, search, graph and vector",
+      "verification_notes": "Sources verified 2026-12-21. Engine comparison reflects documented architectural trade-offs; SQLite 3.50.4 is executed locally, while PostgreSQL/DuckDB/ClickHouse/Cassandra/Redis/Neo4j are documented conceptually.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "parameterized queries SQL injection",
+        "point-in-time recovery",
+        "read replicas and sharding",
+        "expand-contract migration"
+      ],
+      "content_sha256": "9153e0895b47b186f853b00ef6f7492ccfd8bf48b02b48e301b4941cd4281633",
+      "difficulty": "intermediate",
+      "domain": "database",
+      "environment": [
+        "CPU; Python 3.13.15, SQLite 3.50.4; executable parameterized-query SQL injection defense and versioned migration check."
+      ],
+      "id": "db-operations-security",
+      "last_verified": "2026-12-21",
+      "path": "references/database/db-operations-security.md",
+      "prerequisites": [
+        "db-relational-foundations",
+        "db-transactions-concurrency"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "db-transactions-concurrency",
+        "db-query-optimization",
+        "cloud-security-finops"
+      ],
+      "sections": [
+        "summary",
+        "architecture-and-operational-mechanisms",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "WAL durability and checkpointing fundamentals for backup consistency."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local parameterized-query check; no documentation mirrored.",
+          "title": "Write-Ahead Logging — SQLite Documentation",
+          "url": "https://www.sqlite.org/wal.html",
+          "version": "executed on SQLite 3.50.4"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Operational indexing and maintenance considerations on live tables."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "PostgreSQL 19 Documentation — 11.2. Index Types",
+          "url": "https://www.postgresql.org/docs/current/indexes-types.html",
+          "version": "19 documentation"
+        }
+      ],
+      "subdomain": "Database operations",
+      "summary": "Operate databases safely with expand-contract schema migrations, bounded connection pooling, tested Point-in-Time Recovery (PITR), read replicas before sharding, least-privilege roles, and strict parameterized queries to prevent SQL injection.",
+      "tags": [
+        "database-migrations",
+        "connection-pooling",
+        "backup-pitr",
+        "sharding",
+        "sql-injection",
+        "least-privilege"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ],
+        "sqlite": [
+          "3.50.4"
+        ]
+      },
+      "title": "Database operations and security: migrations, pooling, PITR, sharding and SQLi defense",
+      "verification_notes": "Sources verified 2026-12-21. Representative SQLite 3.50.4 parameterized query blocking SQL injection payload and idempotent versioned schema migration runner executed on CPU.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "SQL query optimization",
+        "PostgreSQL indexing",
+        "EXPLAIN ANALYZE",
+        "composite and partial indexes"
+      ],
+      "content_sha256": "f0e81f33ba267eea784bea5b91f1d308b208cf8abcc39e52b0bfc2829b880880",
+      "difficulty": "intermediate",
+      "domain": "database",
+      "environment": [
+        "CPU; Python 3.13.15, SQLite 3.50.4; EXPLAIN QUERY PLAN comparison before/after covering composite index."
+      ],
+      "id": "db-query-optimization",
+      "last_verified": "2026-12-21",
+      "path": "references/database/db-query-optimization.md",
+      "prerequisites": [
+        "db-relational-foundations",
+        "db-advanced-sql"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "db-advanced-sql",
+        "db-engine-selection",
+        "db-operations-security"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-mechanism",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Query planner cost estimation, EXPLAIN vs EXPLAIN ANALYZE execution semantics (ANALYZE executes the query), scan and join strategies."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "PostgreSQL 19 Documentation — 14.1. Using EXPLAIN",
+          "url": "https://www.postgresql.org/docs/current/using-explain.html",
+          "version": "19 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "B-tree, Hash, GiST, GIN and BRIN index structures, leftmost composite prefix and partial/covering indexes."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "PostgreSQL 19 Documentation — 11.2. Index Types",
+          "url": "https://www.postgresql.org/docs/current/indexes-types.html",
+          "version": "19 documentation"
+        }
+      ],
+      "subdomain": "Query optimization",
+      "summary": "Diagnose slow queries using execution plans (`EXPLAIN` / `EXPLAIN ANALYZE` safely), match B-tree, composite, partial, and covering indexes to predicate selectivity, understand nested-loop vs hash vs merge joins, keep planner statistics fresh, and eliminate application-level N+1 queries.",
+      "tags": [
+        "query-optimization",
+        "explain-plan",
+        "b-tree-index",
+        "covering-index",
+        "cardinality",
+        "n-plus-one"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ],
+        "sqlite": [
+          "3.50.4"
+        ]
+      },
+      "title": "SQL query optimization: EXPLAIN plans, join algorithms, indexes and N+1",
+      "verification_notes": "Sources verified 2026-12-21. Representative SQLite 3.50.4 EXPLAIN QUERY PLAN transition from full SCAN to SEARCH USING COVERING INDEX and result equivalence verified on CPU.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "ACID properties",
+        "primary foreign candidate keys",
+        "materialized views",
+        "referential integrity"
+      ],
+      "content_sha256": "163ac878912519e4b3459de1209b5c19cdba12e086cf41fe5191cd0846e3dca0",
+      "difficulty": "beginner",
+      "domain": "database",
+      "environment": [
+        "CPU; Python 3.13.15, SQLite 3.50.4; in-memory relational constraint, view, trigger and rollback test."
+      ],
+      "id": "db-relational-foundations",
+      "last_verified": "2026-12-21",
+      "path": "references/database/db-relational-foundations.md",
+      "prerequisites": [
+        "de-foundations-architecture"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "db-advanced-sql",
+        "db-transactions-concurrency",
+        "de-dimensional-modeling"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-mechanism",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Relational ACID transaction guarantees and integrity semantics."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and independent SQLite 3.50.4 fixture; no documentation mirrored.",
+          "title": "PostgreSQL 19 Documentation — Transaction Isolation and Relational Constraints",
+          "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+          "version": "19 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Atomic, durable transactional commits in SQLite; note foreign keys require PRAGMA foreign_keys = ON per connection."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local SQLite example; no documentation mirrored.",
+          "title": "Write-Ahead Logging — SQLite Documentation",
+          "url": "https://www.sqlite.org/wal.html",
+          "version": "executed on SQLite 3.50.4"
+        }
+      ],
+      "subdomain": "Relational foundations",
+      "summary": "Enforce data integrity inside the relational schema using primary, candidate, and foreign keys, `CHECK`/`UNIQUE`/`NOT NULL` constraints, appropriate normalization (1NF–BCNF), views/materialized views, and ACID transactions.",
+      "tags": [
+        "relational-database",
+        "acid",
+        "normal-forms",
+        "foreign-keys",
+        "views",
+        "triggers"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ],
+        "sqlite": [
+          "3.50.4"
+        ]
+      },
+      "title": "Relational database foundations: keys, constraints, normal forms, views and ACID",
+      "verification_notes": "Sources verified 2026-12-21. Representative PK/FK/CHECK/UNIQUE constraints, view, audit trigger and ACID rollback executed on SQLite 3.50.4 (distinct from PostgreSQL/MySQL).",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "write skew lost updates",
+        "optimistic vs pessimistic locking",
+        "Write-Ahead Logging",
+        "Serializable Snapshot Isolation"
+      ],
+      "content_sha256": "a365fc49a0563ad6d6532540533954eaf412d0d1e86d86cdf5a87ab6f8d93113",
+      "difficulty": "advanced",
+      "domain": "database",
+      "environment": [
+        "CPU; Python 3.13.15, SQLite 3.50.4; local file-backed WAL mode and optimistic version-column concurrency check."
+      ],
+      "id": "db-transactions-concurrency",
+      "last_verified": "2026-12-21",
+      "path": "references/database/db-transactions-concurrency.md",
+      "prerequisites": [
+        "db-relational-foundations"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "db-relational-foundations",
+        "ds-foundations-consistency",
+        "ds-distributed-transactions"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-mechanism",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "MVCC snapshot isolation, Read Committed, Repeatable Read, Serializable (SSI), read anomalies and serialization-failure retry requirements."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "PostgreSQL 19 Documentation — 13.2. Transaction Isolation",
+          "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+          "version": "19 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "SQLite WAL concurrent reader/single-writer model and crash recovery."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local SQLite 3.50.4 example; no documentation mirrored.",
+          "title": "Write-Ahead Logging — SQLite Documentation",
+          "url": "https://www.sqlite.org/wal.html",
+          "version": "executed on SQLite 3.50.4"
+        }
+      ],
+      "subdomain": "Transactions and concurrency",
+      "summary": "Choose database isolation levels and concurrency control (MVCC, optimistic version checks, or pessimistic `SELECT FOR UPDATE`) by the exact anomalies your business invariants must prevent—dirty reads, non-repeatable reads, phantoms, lost updates, and write skew—and implement bounded serialization-failure retries.",
+      "tags": [
+        "transactions",
+        "isolation-levels",
+        "mvcc",
+        "deadlocks",
+        "wal",
+        "concurrency"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ],
+        "sqlite": [
+          "3.50.4"
+        ]
+      },
+      "title": "Transaction isolation levels, MVCC, locking, deadlocks and WAL recovery",
+      "verification_notes": "Sources verified 2026-12-21. Representative SQLite 3.50.4 WAL concurrent read-snapshot isolation and optimistic concurrency version-check preventing lost updates executed on CPU.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "Case Study A Fuel Price Pipeline",
+        "Case Study B Drone Analytics Pipeline",
+        "Case Study C E-commerce Warehouse"
+      ],
+      "content_sha256": "226da5f24bd782c2b8a4bb529b02937b482948f75123a9d3cf2a7785dfa0b9d1",
+      "difficulty": "advanced",
+      "domain": "data-engineering",
+      "environment": [
+        "CPU; Python 3.13.15, SQLite 3.50.4; synthetic project-independent fuel price, drone telemetry and e-commerce fixtures."
+      ],
+      "id": "de-case-studies-pipelines",
+      "last_verified": "2026-12-21",
+      "path": "references/data-engineering/de-case-studies-pipelines.md",
+      "prerequisites": [
+        "de-ingestion-reliability",
+        "de-transformation-scd",
+        "de-dimensional-modeling",
+        "de-quality-governance"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "de-ingestion-reliability",
+        "de-transformation-scd",
+        "de-dimensional-modeling",
+        "bd-stream-processing-flink"
+      ],
+      "sections": [
+        "summary",
+        "architecture-blueprints",
+        "implementation",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Retry-safe partition-scoped batch pipelines with atomic publication."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original reusable case-study architecture and synthetic validation; no external project accessed.",
+          "title": "Apache Airflow Best Practices",
+          "url": "https://airflow.apache.org/docs/apache-airflow/2.10.5/best-practices.html",
+          "version": "2.10.5 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Event-time window aggregation, watermarks and late-event handling for telemetry streams."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original reusable case-study architecture and synthetic validation; no external project accessed.",
+          "title": "Timely Stream Processing — Apache Flink",
+          "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/",
+          "version": "stable accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Practical data engineering case studies",
+      "summary": "Apply idempotent ingestion, schema validation, deduplication, late-event handling, dimensional modeling, and quality reporting across three reusable production-style blueprints: a batch fuel price pipeline, an event-time drone telemetry pipeline, and an e-commerce analytics warehouse.",
+      "tags": [
+        "case-studies",
+        "fuel-price-pipeline",
+        "drone-telemetry",
+        "ecommerce-warehouse",
+        "end-to-end-pipeline"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ],
+        "sqlite": [
+          "3.50.4"
+        ]
+      },
+      "title": "End-to-end data pipeline case studies: fuel prices, drone telemetry and e-commerce warehouse",
+      "verification_notes": "Sources verified. Executable synthetic end-to-end tests for Case Study A (fuel price corrections/DLQ/idempotent UPSERT) and Case Study B (drone telemetry dedup, out-of-order event-time windowing, sensor validation, checkpoint recovery) executed on CPU.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "fact and dimension tables",
+        "fact table grain",
+        "snapshot tables",
+        "conceptual logical physical model"
+      ],
+      "content_sha256": "9bdb8a887474625b8bf897c56182889c353a34bd3988e4f222845bd2f32ba8ae",
+      "difficulty": "intermediate",
+      "domain": "data-engineering",
+      "environment": [
+        "CPU; Python 3.13.15, SQLite 3.50.4; synthetic star-schema fact/dimension model with FK enforcement."
+      ],
+      "id": "de-dimensional-modeling",
+      "last_verified": "2026-12-21",
+      "path": "references/data-engineering/de-dimensional-modeling.md",
+      "prerequisites": [
+        "db-relational-foundations",
+        "de-transformation-scd"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "db-relational-foundations",
+        "de-transformation-scd",
+        "de-case-studies-pipelines"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-architecture",
+        "guarantees-assumptions-and-trade-offs",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Referential integrity (relationships), uniqueness and not-null assertions on analytical fact and dimension models."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local star-schema fixture; no documentation mirrored.",
+          "title": "Add data tests to your DAG — dbt Developer Hub",
+          "url": "https://docs.getdbt.com/docs/build/data-tests",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Data modeling",
+      "summary": "Model analytical warehouses around explicit fact table grain, denormalized star-schema dimensions, immutable integer/hash surrogate keys decoupled from source systems, periodic snapshots for state-over-time, and Data Vault hubs/links/satellites when multi-source auditability is paramount.",
+      "tags": [
+        "dimensional-modeling",
+        "star-schema",
+        "snowflake-schema",
+        "fact-table",
+        "surrogate-keys",
+        "data-vault"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ],
+        "sqlite": [
+          "3.50.4"
+        ]
+      },
+      "title": "Dimensional modeling: star schema, fact grain, surrogate keys and Data Vault",
+      "verification_notes": "Source verified 2026-12-21. Representative star schema with enforced foreign keys, point-in-time SCD2 surrogate-key join, and non-fanout revenue verification executed on CPU.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "ETL vs ELT",
+        "OLTP vs OLAP",
+        "data engineering lifecycle",
+        "data ownership and contracts"
+      ],
+      "content_sha256": "8a986b9fdf80b89bbc55e7c86e9c3d596bb2f02e79328e94a45c34c551c3cae0",
+      "difficulty": "beginner",
+      "domain": "data-engineering",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; synthetic local data-contract validator."
+      ],
+      "id": "de-foundations-architecture",
+      "last_verified": "2026-12-21",
+      "path": "references/data-engineering/de-foundations-architecture.md",
+      "prerequisites": [
+        "de-idempotent-etl"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "de-idempotent-etl",
+        "de-ingestion-reliability",
+        "de-lakehouse-formats",
+        "de-quality-governance"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-architecture",
+        "guarantees-assumptions-and-trade-offs",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Directed workflow stages separating ingestion, transformation and serving dependencies."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and examples; no documentation mirrored.",
+          "title": "Dags — Airflow 3.4.1 Documentation",
+          "url": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html",
+          "version": "3.4.1 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "ELT transformation-layer testing and schema contract enforcement inside analytical warehouses."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Add data tests to your DAG — dbt Developer Hub",
+          "url": "https://docs.getdbt.com/docs/build/data-tests",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Data engineering foundations",
+      "summary": "Structure data platforms across generation, ingestion, storage, transformation, and serving while separating transactional OLTP workloads from analytical OLAP systems, choosing ETL vs ELT by compute/privacy constraints, and enforcing explicit producer-consumer data contracts.",
+      "tags": [
+        "oltp-olap",
+        "elt",
+        "batch-vs-stream",
+        "data-contracts",
+        "data-governance",
+        "pipeline-architecture"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Data engineering lifecycle, OLTP vs OLAP, ETL vs ELT and data contracts",
+      "verification_notes": "Sources verified 2026-12-21. Representative schema/SLA data-contract enforcement check executed on CPU.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
         "ETL pipeline",
         "retry-safe pipeline"
       ],
@@ -1798,6 +3359,412 @@
       },
       "title": "Retry-safe ETL tasks with Airflow",
       "verification_notes": "Substantive guidance checked against the cited accessible sources on 2026-12-20. Examples and suggested evaluation procedures have not been executed; no performance or task-correctness claim.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "retry-safe ingestion",
+        "Change Data Capture",
+        "checkpointing and watermarks",
+        "API ingestion rate limiting"
+      ],
+      "content_sha256": "3b9e97bb23a329ba8d1fdfe591c087f0cd266a3f63a3ddccac25f577681ff259",
+      "difficulty": "intermediate",
+      "domain": "data-engineering",
+      "environment": [
+        "CPU; Python 3.13.15, SQLite 3.50.4; mocked paginated API with transient HTTP 429/500 and malformed records."
+      ],
+      "id": "de-ingestion-reliability",
+      "last_verified": "2026-12-21",
+      "path": "references/data-engineering/de-ingestion-reliability.md",
+      "prerequisites": [
+        "de-foundations-architecture",
+        "de-idempotent-etl"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "de-idempotent-etl",
+        "de-transformation-scd",
+        "ds-resilience-patterns",
+        "bd-apache-kafka"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-mechanism",
+        "guarantees-assumptions-and-limitations",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Idempotent, partition-scoped extraction and retry-safe task boundaries."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Apache Airflow Best Practices",
+          "url": "https://airflow.apache.org/docs/apache-airflow/2.10.5/best-practices.html",
+          "version": "2.10.5 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Keyed ON CONFLICT DO UPDATE semantics for duplicate-safe incremental database ingestion."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local SQLite example; no documentation mirrored.",
+          "title": "UPSERT — SQLite Documentation",
+          "url": "https://www.sqlite.org/lang_upsert.html",
+          "version": "executed on SQLite 3.50.4"
+        }
+      ],
+      "subdomain": "Data ingestion",
+      "summary": "Extract data safely from REST APIs, files, databases, and webhooks using cursor pagination, bounded timeouts, exponential backoff with jitter on transient failures (HTTP 429/5xx), persisted high-watermarks or log-based CDC, duplicate-safe UPSERTs, and dead-letter queues for malformed records.",
+      "tags": [
+        "data-ingestion",
+        "cdc",
+        "incremental-load",
+        "pagination",
+        "exponential-backoff",
+        "dead-letter-queue"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ],
+        "sqlite": [
+          "3.50.4"
+        ]
+      },
+      "title": "Reliable data ingestion: incremental loads, CDC, pagination, retries and DLQs",
+      "verification_notes": "Sources verified. Representative paginated API ingestion with transient 429/500 backoff retries, checkpoint watermark persistence, malformed-record quarantine (DLQ), and idempotent SQLite UPSERT executed on CPU.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "data warehouse vs data lake",
+        "Bronze Silver Gold",
+        "Parquet Avro ORC",
+        "small-file compaction"
+      ],
+      "content_sha256": "c2126409df87aefd86759fee2269332dae0d51615406bba53a43b9d705fd78fc",
+      "difficulty": "intermediate",
+      "domain": "data-engineering",
+      "environment": [
+        "CPU; Python 3.13.15, PyArrow 26.0.1; local temporary partitioned Parquet Bronze->Silver->Gold workflow."
+      ],
+      "id": "de-lakehouse-formats",
+      "last_verified": "2026-12-21",
+      "path": "references/data-engineering/de-lakehouse-formats.md",
+      "prerequisites": [
+        "de-foundations-architecture"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "de-foundations-architecture",
+        "bd-apache-spark",
+        "cloud-aws-data-engineering"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-architecture",
+        "operational-considerations-and-failure-modes",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Columnar storage layout, row-group statistics for predicate pushdown, column projection and compression efficiency."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local PyArrow example; no documentation mirrored.",
+          "title": "Overview — Apache Parquet",
+          "url": "https://parquet.apache.org/docs/overview/",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Open table format snapshot isolation, hidden partitioning, schema evolution and time-travel metadata."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Spec — Apache Iceberg",
+          "url": "https://iceberg.apache.org/spec/",
+          "version": "latest accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "ACID transaction log over Parquet files enabling lakehouse reliability, compaction and time travel."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Welcome to the Delta Lake documentation",
+          "url": "https://docs.delta.io/latest/delta-intro.html",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Modern data platforms",
+      "summary": "Choose between data warehouses (managed SQL analytics), data lakes (raw object storage), and lakehouses (open table formats like Iceberg/Delta/Hudi over Parquet) by workload; structure pipelines in Medallion Bronze/Silver/Gold layers and prevent small-file degradation via partitioning, clustering, and compaction.",
+      "tags": [
+        "lakehouse",
+        "medallion-architecture",
+        "parquet",
+        "apache-iceberg",
+        "delta-lake",
+        "partitioning"
+      ],
+      "technology_versions": {
+        "pyarrow": [
+          "26.0.1"
+        ],
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Data warehouse, data lake, lakehouse, Medallion architecture and Parquet",
+      "verification_notes": "Sources verified 2026-12-21. Representative PyArrow 26.0.1 partitioned Parquet write/read, column projection, predicate pushdown, and Bronze->Silver->Gold transformation executed on CPU.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "data intervals and backfill",
+        "Airflow Prefect Dagster",
+        "data-aware orchestration",
+        "DAG scheduling catchup"
+      ],
+      "content_sha256": "3f12275a02911b88a5d5796d6d7deffbad3b3e05255e394068a93393634cda5b",
+      "difficulty": "intermediate",
+      "domain": "data-engineering",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; local topological DAG scheduler with retry and cycle detection."
+      ],
+      "id": "de-orchestration-dags",
+      "last_verified": "2026-12-21",
+      "path": "references/data-engineering/de-orchestration-dags.md",
+      "prerequisites": [
+        "math-graphs",
+        "de-idempotent-etl"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "math-graphs",
+        "de-idempotent-etl",
+        "de-transformation-scd",
+        "de-quality-governance"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-architecture",
+        "operational-considerations-and-failure-modes",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Directed Acyclic Graph task dependencies, scheduling, data intervals, catchup/backfill and retry policies."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local DAG executor; no documentation mirrored.",
+          "title": "Dags — Airflow 3.4.1 Documentation",
+          "url": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html",
+          "version": "3.4.1 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "SQL transformation DAG lineage and automated data tests integrated into orchestration."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Add data tests to your DAG — dbt Developer Hub",
+          "url": "https://docs.getdbt.com/docs/build/data-tests",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Data orchestration",
+      "summary": "Coordinate pipeline tasks as Directed Acyclic Graphs (DAGs) parameterized by explicit data intervals rather than wall-clock time, with bounded retries, isolated task environments, and asset/data-aware orchestration across Airflow, Prefect, Dagster, and dbt.",
+      "tags": [
+        "orchestration",
+        "dag",
+        "airflow",
+        "prefect",
+        "dagster",
+        "dbt"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Data orchestration: DAGs, data intervals, backfills, Airflow, Prefect, Dagster and dbt",
+      "verification_notes": "Sources verified 2026-12-21. Representative Kahn topological DAG execution, cycle rejection, retry recovery, and interval-parameterized backfill executed on CPU.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "completeness accuracy freshness",
+        "data quality checks",
+        "metadata catalogs and lineage",
+        "PII retention governance"
+      ],
+      "content_sha256": "77ee8359c491c17ec1d1f13f4d507cfddc9b7e92e7de34c2c0bbd4b4bc97f2e1",
+      "difficulty": "intermediate",
+      "domain": "data-engineering",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; local data quality assertion report and PII masking."
+      ],
+      "id": "de-quality-governance",
+      "last_verified": "2026-12-21",
+      "path": "references/data-engineering/de-quality-governance.md",
+      "prerequisites": [
+        "de-foundations-architecture",
+        "stats-descriptive"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "de-foundations-architecture",
+        "de-orchestration-dags",
+        "stats-descriptive",
+        "cloud-security-finops"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-mechanism",
+        "guarantees-assumptions-and-trade-offs",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Generic data quality assertions (unique, not_null, accepted_values, relationships) and custom singular tests integrated into transformation pipelines."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local quality-gate fixture; no documentation mirrored.",
+          "title": "Add data tests to your DAG — dbt Developer Hub",
+          "url": "https://docs.getdbt.com/docs/build/data-tests",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Data quality and governance",
+      "summary": "Embed automated data quality gates across six core dimensions—completeness, accuracy, consistency, validity, uniqueness, and timeliness/freshness—backed by profiling, column-level lineage, observability alerts, and privacy-by-design retention and PII controls.",
+      "tags": [
+        "data-quality",
+        "data-lineage",
+        "data-observability",
+        "dbt-tests",
+        "great-expectations",
+        "privacy"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Data quality assertions, profiling, lineage, observability and privacy",
+      "verification_notes": "Source verified 2026-12-21. Representative 6-dimension data quality gate (completeness, uniqueness, validity, consistency, referential integrity, freshness) and salted PII hashing executed on CPU.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "Slowly Changing Dimensions",
+        "idempotent transformations",
+        "replayable backfill",
+        "SCD Type 1 and Type 2"
+      ],
+      "content_sha256": "303052e40fc4c898f0106fc49c0525d291e954f847c1228e6f60ad47f7604166",
+      "difficulty": "intermediate",
+      "domain": "data-engineering",
+      "environment": [
+        "CPU; Python 3.13.15, SQLite 3.50.4; synthetic dimension updates, late events and backfill fixtures."
+      ],
+      "id": "de-transformation-scd",
+      "last_verified": "2026-12-21",
+      "path": "references/data-engineering/de-transformation-scd.md",
+      "prerequisites": [
+        "de-ingestion-reliability",
+        "de-idempotent-etl"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "de-idempotent-etl",
+        "de-dimensional-modeling",
+        "db-advanced-sql"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-mechanism",
+        "guarantees-assumptions-and-limitations",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-20",
+          "claims": [
+            "Deterministic partition-scoped transformations and replayable backfills."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Apache Airflow Best Practices",
+          "url": "https://airflow.apache.org/docs/apache-airflow/2.10.5/best-practices.html",
+          "version": "2.10.5 documentation"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "ID-based schema evolution rules (adding/renaming/widening columns safely without breaking historical reads)."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Spec — Apache Iceberg",
+          "url": "https://iceberg.apache.org/spec/",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Data transformation",
+      "summary": "Design transformations to be deterministic and replayable over bounded partitions—handling deduplication, backward-compatible schema evolution, late-arriving records, and Slowly Changing Dimensions (SCD Type 1 & Type 2)—so retries and historical backfills always converge to identical state.",
+      "tags": [
+        "data-transformation",
+        "scd-type-2",
+        "schema-evolution",
+        "deduplication",
+        "late-arriving-data",
+        "backfilling"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ],
+        "sqlite": [
+          "3.50.4"
+        ]
+      },
+      "title": "Idempotent transformations, schema evolution, late data and SCD Type 2",
+      "verification_notes": "Sources verified. Representative SCD Type 2 effective-date versioning, deterministic deduplication, late-arriving event re-aggregation, and idempotent rerun check executed on CPU.",
       "verification_status": "verified"
     },
     {
@@ -2821,6 +4788,352 @@
       },
       "title": "Transformer architecture and sequence masks",
       "verification_notes": "Listed source sections manually reviewed; authored example assertions passed separately on CPU and CUDA. Representative behavior only; no cross-device bitwise, universal correctness or human acceptance claim.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "Raft and Paxos",
+        "fencing tokens lease locks",
+        "Lamport timestamps",
+        "ZooKeeper coordination"
+      ],
+      "content_sha256": "7479d73d15548a9c1fe361ca37a7d40d8d8e34795cc4398c4d4b7fb6e1a26ab5",
+      "difficulty": "advanced",
+      "domain": "big-data",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; deterministic Lamport clock and lease fencing-token split-brain prevention simulation."
+      ],
+      "id": "ds-coordination-consensus",
+      "last_verified": "2026-12-21",
+      "path": "references/big-data/ds-coordination-consensus.md",
+      "prerequisites": [
+        "ds-foundations-consistency"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "ds-foundations-consistency",
+        "ds-distributed-transactions",
+        "bd-apache-kafka"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-mechanism",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Leader election with monotonic terms, majority quorum voting, log replication and split-brain prevention."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local fencing-token/Lamport-clock simulation; no paper redistributed.",
+          "title": "In Search of an Understandable Consensus Algorithm (Raft)",
+          "url": "https://raft.github.io/raft.pdf",
+          "version": "USENIX ATC 2014"
+        }
+      ],
+      "subdomain": "Distributed systems",
+      "summary": "Solve leader election and split-brain hazards using majority-quorum consensus (Raft/Paxos/ZooKeeper/etcd), protect shared resources under distributed leases with monotonic **fencing tokens**, and track causal ordering with Lamport logical clocks instead of relying on skewed physical wall clocks.",
+      "tags": [
+        "consensus",
+        "raft",
+        "leader-election",
+        "distributed-locks",
+        "logical-clocks",
+        "split-brain"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Distributed coordination, Raft consensus, leases, fencing tokens and logical clocks",
+      "verification_notes": "Source verified 2026-12-21. Representative Lamport logical clock causality and monotonic fencing-token rejection of a stale GC-paused lock holder executed on CPU (simplified simulation).",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "Saga pattern",
+        "Transactional Outbox",
+        "Two-Phase Commit limitations",
+        "compensation workflows"
+      ],
+      "content_sha256": "255606174fecc74f6ba11411ef190e25f5bbca5899ff4a3a5ea18bc3b59dab55",
+      "difficulty": "advanced",
+      "domain": "big-data",
+      "environment": [
+        "CPU; Python 3.13.15, SQLite 3.50.4; local Transactional Outbox and Saga compensation simulation."
+      ],
+      "id": "ds-distributed-transactions",
+      "last_verified": "2026-12-21",
+      "path": "references/big-data/ds-distributed-transactions.md",
+      "prerequisites": [
+        "db-transactions-concurrency",
+        "ds-foundations-consistency"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "db-transactions-concurrency",
+        "ds-event-driven-architecture",
+        "de-ingestion-reliability"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-mechanism",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Sequence of local ACID transactions with explicit compensating transactions replacing distributed 2PC locks."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local Saga/Outbox simulation; no documentation mirrored.",
+          "title": "Pattern: Saga — microservices.io",
+          "url": "https://microservices.io/patterns/data/saga.html",
+          "version": "accessed 2026-12-21"
+        },
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Atomic write of domain state and outbox event in one local DB transaction, published asynchronously via relay/CDC."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local SQLite outbox example; no documentation mirrored.",
+          "title": "Pattern: Transactional outbox — microservices.io",
+          "url": "https://microservices.io/patterns/data/transactional-outbox.html",
+          "version": "accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Distributed systems",
+      "summary": "Avoid blocking Two-Phase Commit (2PC) across microservices and heterogeneous stores; instead, publish reliable cross-service events atomically via the **Transactional Outbox + CDC** pattern and coordinate multi-service workflows with **Saga** compensating transactions and idempotent consumers.",
+      "tags": [
+        "distributed-transactions",
+        "saga-pattern",
+        "transactional-outbox",
+        "two-phase-commit",
+        "cdc",
+        "idempotent-consumers"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ],
+        "sqlite": [
+          "3.50.4"
+        ]
+      },
+      "title": "Distributed transactions: 2PC limitations, Saga compensation and Transactional Outbox",
+      "verification_notes": "Sources verified 2026-12-21. Representative SQLite 3.50.4 atomic domain+outbox commit and reverse-order Saga compensation on step failure executed on CPU (simplified simulation).",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "Event Sourcing and CQRS",
+        "poison messages DLQ",
+        "backward forward schema compatibility",
+        "idempotent event consumers"
+      ],
+      "content_sha256": "42322e121826c8216869289f0ed6d90a44732e29b3240c467d5d04ba748b311f",
+      "difficulty": "intermediate",
+      "domain": "big-data",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; deterministic Event Sourcing replay, duplicate-delivery idempotency and poison-message DLQ simulation."
+      ],
+      "id": "ds-event-driven-architecture",
+      "last_verified": "2026-12-21",
+      "path": "references/big-data/ds-event-driven-architecture.md",
+      "prerequisites": [
+        "bd-apache-kafka",
+        "ds-distributed-transactions"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "bd-apache-kafka",
+        "ds-distributed-transactions",
+        "ds-resilience-patterns"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-mechanism",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Publish-subscribe log retention, consumer groups, ordering keys and decoupled event streaming."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local Event Sourcing/DLQ simulation; no documentation mirrored.",
+          "title": "Apache Kafka Documentation",
+          "url": "https://kafka.apache.org/documentation/",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Distributed systems",
+      "summary": "Decouple producers and consumers via point-to-point queues or publish-subscribe logs, evolve event schemas safely under backward/forward compatibility rules, isolate poison messages with dead-letter queues, and apply Event Sourcing and CQRS selectively where auditability or read/write scaling justifies eventual consistency.",
+      "tags": [
+        "event-driven",
+        "message-queues",
+        "pub-sub",
+        "event-sourcing",
+        "cqrs",
+        "schema-compatibility"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Event-driven architecture: queues, pub-sub, Event Sourcing, CQRS and schema compatibility",
+      "verification_notes": "Source verified 2026-12-21. Representative Event Sourcing + CQRS read-model projection, duplicate event deduplication, and poison-message DLQ isolation executed on CPU (simplified simulation).",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "CAP theorem",
+        "linearizability vs serializability",
+        "quorum reads and writes",
+        "version vectors replication lag"
+      ],
+      "content_sha256": "76fe52e47eb37d0cdd4ede2bfa3584918431469995ae88d96362e51f74dc1bb3",
+      "difficulty": "advanced",
+      "domain": "big-data",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; simplified deterministic quorum read/write and version-vector conflict simulation."
+      ],
+      "id": "ds-foundations-consistency",
+      "last_verified": "2026-12-21",
+      "path": "references/big-data/ds-foundations-consistency.md",
+      "prerequisites": [
+        "db-transactions-concurrency"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "db-transactions-concurrency",
+        "ds-coordination-consensus",
+        "db-engine-selection"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-mechanism",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Majority quorum intersection, partial failure tolerance and linearizable replicated state-machine consistency."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local quorum simulation; no paper redistributed.",
+          "title": "In Search of an Understandable Consensus Algorithm (Raft)",
+          "url": "https://raft.github.io/raft.pdf",
+          "version": "USENIX ATC 2014"
+        }
+      ],
+      "subdomain": "Distributed systems",
+      "summary": "Design distributed data systems for partial failures and network partitions by distinguishing consistency models (linearizability, causal, read-your-writes, eventual), applying CAP and PACELC accurately, and understanding replication lag, quorums (\\(W + R > N\\)), and version-vector conflict resolution.",
+      "tags": [
+        "distributed-systems",
+        "cap-theorem",
+        "pacelc",
+        "consistency",
+        "replication",
+        "quorums"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Distributed systems consistency, replication, quorums, CAP and PACELC",
+      "verification_notes": "Source verified 2026-12-21. Representative strict quorum (W + R > N) overlap and version-vector concurrent conflict detection simulation executed on CPU; does not prove linearizability under full network partitions.",
+      "verification_status": "verified"
+    },
+    {
+      "aliases": [
+        "circuit breaker transitions",
+        "exponential backoff jitter",
+        "RTO and RPO",
+        "graceful degradation failover"
+      ],
+      "content_sha256": "010c31add7ab0ab1ca0fa5d994f9bbf5b0e9f09a8d0c7f95c136304374d16b95",
+      "difficulty": "intermediate",
+      "domain": "big-data",
+      "environment": [
+        "CPU; Python 3.13.15 standard library; deterministic circuit-breaker (CLOSED->OPEN->HALF_OPEN->CLOSED) and capped jittered backoff simulation."
+      ],
+      "id": "ds-resilience-patterns",
+      "last_verified": "2026-12-21",
+      "path": "references/big-data/ds-resilience-patterns.md",
+      "prerequisites": [
+        "ds-foundations-consistency"
+      ],
+      "promotion_approval": "User Phase 2.6 brief authorizes source-verified data infrastructure entries; human acceptance pending.",
+      "related_entries": [
+        "de-ingestion-reliability",
+        "ds-event-driven-architecture",
+        "cloud-architecture-review"
+      ],
+      "sections": [
+        "summary",
+        "definition-and-mechanism",
+        "implementation",
+        "best-practices-common-mistakes-and-troubleshooting",
+        "validation",
+        "references",
+        "related-knowledge-entries"
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Fault isolation (bulkheads), bounded retries with exponential backoff and jitter, graceful degradation and RTO/RPO disaster recovery targets."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local circuit-breaker simulation; no documentation mirrored.",
+          "title": "AWS Well-Architected Framework — Reliability Pillar",
+          "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+          "version": "latest accessed 2026-12-21"
+        }
+      ],
+      "subdomain": "Distributed systems",
+      "summary": "Prevent cascading failures across distributed services by combining explicit timeouts, bounded exponential backoff with jitter, circuit breakers, bulkhead resource isolation, rate limiting, health checks, and quantified Recovery Time Objective (RTO) and Recovery Point Objective (RPO) disaster recovery plans.",
+      "tags": [
+        "resilience",
+        "circuit-breaker",
+        "exponential-backoff",
+        "bulkhead",
+        "rate-limiting",
+        "disaster-recovery"
+      ],
+      "technology_versions": {
+        "python": [
+          "3.13.15"
+        ]
+      },
+      "title": "Distributed resilience: timeouts, backoff with jitter, circuit breakers, bulkheads and DR",
+      "verification_notes": "Source verified 2026-12-21. Representative circuit-breaker state machine and deterministic capped backoff-with-jitter calculation executed on CPU (simplified simulation).",
       "verification_status": "verified"
     },
     {

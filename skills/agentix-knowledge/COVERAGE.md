@@ -2,7 +2,7 @@
 
 Generated from taxonomy and entry metadata. Counts are direct entries per domain, not topic completion or quality scores. Parent totals are not rolled up. A zero-entry domain is planned coverage.
 
-Total entries: **89**. Verified entries: **89**.
+Total entries: **119**. Verified entries: **119**.
 
 | Domain | Parent | Planned | Draft | Verified | Outdated | Deprecated | Intended topics |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10,15 +10,15 @@ Total entries: **89**. Verified entries: **89**.
 | anomaly-detection | specialized | 0 | 0 | 0 | 0 | 0 | Anomaly Detection |
 | architecture | software-engineering | 0 | 0 | 0 | 0 | 0 | Software architecture; Design patterns; SOLID |
 | backend | software-engineering | 0 | 0 | 0 | 0 | 0 | Backend development; REST API; Authentication |
-| big-data | — | 0 | 0 | 0 | 0 | 0 | Distributed computing; Hadoop; MapReduce; HDFS; Spark architecture; Distributed storage; Distributed processing; Partitioning; Replication; Fault tolerance; CAP theorem; Message queues; Event-driven systems |
+| big-data | — | 0 | 0 | 9 | 0 | 0 | Distributed computing; Hadoop; MapReduce; HDFS; Spark architecture; Distributed storage; Distributed processing; Partitioning; Replication; Fault tolerance; CAP theorem; Message queues; Event-driven systems |
 | bioinformatics | specialized | 0 | 0 | 0 | 0 | 0 | Bioinformatics |
 | causal-inference | specialized | 0 | 0 | 0 | 0 | 0 | Causal Inference |
-| cloud-computing | — | 0 | 0 | 1 | 0 | 0 | Cloud fundamentals; IaaS; PaaS; SaaS; Virtual machines; Containers; Docker; Kubernetes; Serverless computing; Cloud networking; Cloud storage; Identity and Access Management; AWS; Microsoft Azure; Google Cloud; Infrastructure as Code; Terraform; Cloud security; Cloud cost optimization; Cloud-native architecture |
+| cloud-computing | — | 0 | 0 | 8 | 0 | 0 | Cloud fundamentals; IaaS; PaaS; SaaS; Virtual machines; Containers; Docker; Kubernetes; Serverless computing; Cloud networking; Cloud storage; Identity and Access Management; AWS; Microsoft Azure; Google Cloud; Infrastructure as Code; Terraform; Cloud security; Cloud cost optimization; Cloud-native architecture |
 | computer-vision | — | 0 | 0 | 11 | 0 | 0 | Digital image processing; Image preprocessing; Image augmentation; Feature extraction; Image classification; Object detection; Image segmentation; Object tracking; Pose estimation; OCR; Optical flow; ResNet; EfficientNet; YOLO; Faster R-CNN; U-Net; Vision Transformer; OpenCV; Vision-language models; Video analytics |
-| data-engineering | — | 0 | 0 | 1 | 0 | 0 | Data pipelines; ETL and ELT; Batch processing; Stream processing; Change Data Capture; Data modeling; Data warehouse; Data lake; Lakehouse; Medallion architecture; Apache Spark; Apache Kafka; Apache Airflow; dbt; Apache Flink; Data ingestion; Data orchestration; Data quality; Data lineage; Data governance; Data contracts; Pipeline monitoring |
+| data-engineering | — | 0 | 0 | 9 | 0 | 0 | Data pipelines; ETL and ELT; Batch processing; Stream processing; Change Data Capture; Data modeling; Data warehouse; Data lake; Lakehouse; Medallion architecture; Apache Spark; Apache Kafka; Apache Airflow; dbt; Apache Flink; Data ingestion; Data orchestration; Data quality; Data lineage; Data governance; Data contracts; Pipeline monitoring |
 | data-science | — | 0 | 0 | 3 | 0 | 0 | Data collection; Data cleaning; Exploratory Data Analysis; Missing values; Outlier detection; Feature engineering; Feature selection; Data preprocessing; Data quality; Imbalanced datasets; Data leakage; Statistical analysis; Business analytics |
 | data-visualization | — | 0 | 0 | 0 | 0 | 0 | Visualization principles; Matplotlib; Seaborn; Plotly; Statistical visualization; Interactive dashboards; Time series visualization; Geospatial visualization; Business Intelligence; Visual storytelling |
-| database | — | 0 | 0 | 0 | 0 | 0 | Relational databases; SQL; Database normalization; Transactions; ACID; Indexing; Query optimization; PostgreSQL; MySQL; SQLite; MongoDB; Redis; NoSQL; Graph databases; Vector databases; Distributed databases; Database security; Backup and recovery |
+| database | — | 0 | 0 | 6 | 0 | 0 | Relational databases; SQL; Database normalization; Transactions; ACID; Indexing; Query optimization; PostgreSQL; MySQL; SQLite; MongoDB; Redis; NoSQL; Graph databases; Vector databases; Distributed databases; Database security; Backup and recovery |
 | deep-learning | — | 0 | 0 | 12 | 0 | 0 | Artificial neurons; Perceptron; MLP; Forward propagation; Backpropagation; Activation functions; Loss functions; CNN; RNN; LSTM; GRU; Attention; Transformer; Autoencoders; Weight initialization; Optimizers; Regularization; Batch normalization; Learning rate scheduling; Transfer learning; PyTorch; TensorFlow; Keras; GPU training; Distributed training |
 | devops | software-engineering | 0 | 0 | 0 | 0 | 0 | Git; DevOps; CI/CD |
 | edge-computing | specialized | 0 | 0 | 0 | 0 | 0 | Edge Computing |

@@ -1,0 +1,101 @@
+{
+  "executed_at": "2026-12-21T04:34:56.264746+00:00",
+  "dataset_rows": 50000,
+  "runtime": {
+    "python": "3.13.15",
+    "sqlite": "3.50.4",
+    "pyarrow": "26.0.1",
+    "pandas": "3.0.3",
+    "numpy": "2.5.1"
+  },
+  "sql_benchmark": {
+    "query": "SELECT SUM(amount), COUNT(*) FROM orders WHERE cust_id = 42 AND status = 'open'",
+    "non_indexed": {
+      "median_ms": 2.51,
+      "min_ms": 2.424,
+      "max_ms": 2.619,
+      "plan": "SCAN orders"
+    },
+    "covering_index": {
+      "median_ms": 0.005,
+      "min_ms": 0.005,
+      "max_ms": 0.007,
+      "plan": "SEARCH orders USING COVERING INDEX idx_orders_cov (cust_id=? AND status=?)"
+    },
+    "speedup": 502.0
+  },
+  "processing_benchmark": {
+    "python_row_by_row": {
+      "median_ms": 8.08,
+      "min_ms": 7.99,
+      "max_ms": 8.166
+    },
+    "pandas_vectorized": {
+      "median_ms": 1.608,
+      "min_ms": 1.543,
+      "max_ms": 1.739
+    },
+    "sqlite_group_by": {
+      "median_ms": 6.018,
+      "min_ms": 5.706,
+      "max_ms": 6.064
+    }
+  },
+  "storage_format_benchmark": {
+    "csv": {
+      "size_bytes": 1152586,
+      "write": {
+        "median_ms": 139.942,
+        "min_ms": 138.225,
+        "max_ms": 140.026
+      },
+      "read_full": {
+        "median_ms": 32.181,
+        "min_ms": 31.792,
+        "max_ms": 33.222
+      }
+    },
+    "jsonl": {
+      "size_bytes": 3002561,
+      "write": {
+        "median_ms": 99.349,
+        "min_ms": 98.823,
+        "max_ms": 99.931
+      },
+      "read_full": {
+        "median_ms": 171.867,
+        "min_ms": 170.638,
+        "max_ms": 175.126
+      }
+    },
+    "parquet_snappy": {
+      "size_bytes": 604830,
+      "write": {
+        "median_ms": 14.102,
+        "min_ms": 13.481,
+        "max_ms": 14.609
+      },
+      "read_full": {
+        "median_ms": 5.084,
+        "min_ms": 3.869,
+        "max_ms": 5.562
+      },
+      "read_single_col": {
+        "median_ms": 2.619,
+        "min_ms": 2.261,
+        "max_ms": 2.902
+      }
+    }
+  },
+  "pipeline_benchmark": {
+    "input_records": 50000,
+    "unique_committed": 25000,
+    "elapsed_ms": 263.401,
+    "records_per_sec": 189824.7,
+    "peak_tracemalloc_bytes": 3876288
+  },
+  "limits": [
+    "Local single-node synthetic benchmark; does not represent distributed production-scale throughput.",
+    "SQLite in-memory timings exclude disk fsync latency; Parquet/CSV/JSON timings use local NVMe temp storage."
+  ]
+}

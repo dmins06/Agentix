@@ -49,8 +49,9 @@ class SpecializedAIRetrievalContracts(unittest.TestCase):
         self.assertIn('ARIMA', payload['results'][0]['content'])
 
     def test_unsupported_queries_return_no_results(self):
-        for query in ['Kubernetes pod autoscaling ingress controller', 'Solidity smart contract gas optimization',
-                      'Pinecone vector database RAG chunking pipeline']:
+        # Note: Kubernetes and vector-database overview graduated in Phase 2.6.
+        for query in ['GraphQL schema federation resolver caching', 'Solidity smart contract gas optimization',
+                      'SwiftUI Combine CoreData iOS app']:
             payload, _ = search(LIB, query, top_k=3, output_format='json')
             self.assertEqual(payload['status'], 'no-results', f'Unexpected match for {query!r}')
             self.assertEqual(payload['results'], [])

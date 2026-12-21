@@ -1,12 +1,12 @@
 flowchart TD
     W[Preserved workflow v1.2]
-    K[Knowledge schema taxonomy and 89 entries]
+    K[Knowledge schema taxonomy and 119 entries]
     E[Standard-library validation indexing and lexical search]
     C[Generated catalog index and coverage]
     M[Manual maps state and handoff]
-    T[Regression and 83 CPU numerical tests]
-    G[Optional CUDA checks: 21 PyTorch examples and inference timing]
-    B[Preserved 56-vs-89 catalog comparison and MRR evaluation]
+    T[Regression, SQLite, PyArrow, simulation and static IaC suites: 179 CPU tests]
+    G[Optional CUDA checks: 21 PyTorch examples]
+    B[89-vs-119 retrieval comparison and SQL/Parquet/pipeline perf benchmarks]
     D[Source runtime and evaluation evidence]
     W --> E
     W --> M

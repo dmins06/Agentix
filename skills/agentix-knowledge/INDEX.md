@@ -6,7 +6,18 @@ Read the [coverage tracker](COVERAGE.md) for intended domains and gaps, the [ent
 
 | Domain | Entry | Status | Versions |
 | --- | --- | --- | --- |
+| big-data | [Apache Kafka: partitions, consumer groups, offsets, lag and delivery semantics](references/big-data/bd-apache-kafka.md) | verified | python=3.13.15 |
+| big-data | [Apache Spark: execution model, Catalyst, AQE, shuffles, partitioning and Structured Streaming](references/big-data/bd-apache-spark.md) | verified | python=3.13.15 |
+| big-data | [Big data foundations, data skew and Hadoop ecosystem architecture](references/big-data/bd-foundations-hadoop.md) | verified | python=3.13.15 |
+| big-data | [Stateful stream processing and Apache Flink: event time, watermarks, windows and checkpoints](references/big-data/bd-stream-processing-flink.md) | verified | python=3.13.15 |
 | cloud-computing | [Cloud data architecture review dimensions](references/cloud-computing/cloud-architecture-review.md) | verified | google-cloud-framework=accessed-2026-12-20 |
+| cloud-computing | [AWS data engineering services: S3, Glue, Athena, Redshift, EMR, Kinesis and IAM](references/cloud-computing/cloud-aws-data-engineering.md) | verified | python=3.13.15 |
+| cloud-computing | [Containers, Docker best practices, Kubernetes workloads and serverless compute](references/cloud-computing/cloud-containers-kubernetes.md) | verified | python=3.13.15; pyyaml=6.0.3 |
+| cloud-computing | [Cross-cloud service mapping and multi-provider data platform architecture (Case Study D)](references/cloud-computing/cloud-cross-cloud-patterns.md) | verified | python=3.13.15 |
+| cloud-computing | [Service models, regions, availability zones and VPC networking](references/cloud-computing/cloud-fundamentals-networking.md) | verified | python=3.13.15 |
+| cloud-computing | [Google Cloud and Microsoft Azure data engineering ecosystems](references/cloud-computing/cloud-gcp-azure-data.md) | verified | python=3.13.15 |
+| cloud-computing | [Infrastructure as Code: Terraform state, locking, modules, drift and CloudFormation](references/cloud-computing/cloud-iac-terraform.md) | verified | python=3.13.15 |
+| cloud-computing | [Data platform security, IAM least privilege, encryption and FinOps cost optimization](references/cloud-computing/cloud-security-finops.md) | verified | python=3.13.15 |
 | computer-vision | [Image augmentation, geometric transforms and camera geometry](references/computer-vision/cv-augmentation-geometry.md) | verified | numpy=2.5.1; python=3.13.15; scipy=1.18.0 |
 | computer-vision | [Image classification architectures: CNN families and Vision Transformers](references/computer-vision/cv-classification-architectures.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
 | computer-vision | [COCO object detection evaluation metrics](references/computer-vision/cv-coco-metrics.md) | verified | cocoapi=master-accessed-2026-12-20 |
@@ -18,7 +29,21 @@ Read the [coverage tracker](COVERAGE.md) for intended domains and gaps, the [ent
 | computer-vision | [Segmentation evaluation metrics and Dice loss](references/computer-vision/cv-segmentation-metrics.md) | verified | numpy=2.5.1; python=3.13.15; scipy=1.18.0 |
 | computer-vision | [Object tracking, optical flow, multimodal vision and edge CV](references/computer-vision/cv-tracking-video-multimodal.md) | verified | numpy=2.5.1; python=3.13.15; scipy=1.18.0 |
 | computer-vision | [Transfer learning, fine-tuning and class imbalance in computer vision](references/computer-vision/cv-transfer-learning.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| database | [Advanced SQL: joins, CTEs, window functions, cohorts, sessionization and UPSERT](references/database/db-advanced-sql.md) | verified | python=3.13.15; sqlite=3.50.4 |
+| database | [Database engine selection: SQL, columnar OLAP, NoSQL, search, graph and vector](references/database/db-engine-selection.md) | verified | python=3.13.15 |
+| database | [Database operations and security: migrations, pooling, PITR, sharding and SQLi defense](references/database/db-operations-security.md) | verified | python=3.13.15; sqlite=3.50.4 |
+| database | [SQL query optimization: EXPLAIN plans, join algorithms, indexes and N+1](references/database/db-query-optimization.md) | verified | python=3.13.15; sqlite=3.50.4 |
+| database | [Relational database foundations: keys, constraints, normal forms, views and ACID](references/database/db-relational-foundations.md) | verified | python=3.13.15; sqlite=3.50.4 |
+| database | [Transaction isolation levels, MVCC, locking, deadlocks and WAL recovery](references/database/db-transactions-concurrency.md) | verified | python=3.13.15; sqlite=3.50.4 |
+| data-engineering | [End-to-end data pipeline case studies: fuel prices, drone telemetry and e-commerce warehouse](references/data-engineering/de-case-studies-pipelines.md) | verified | python=3.13.15; sqlite=3.50.4 |
+| data-engineering | [Dimensional modeling: star schema, fact grain, surrogate keys and Data Vault](references/data-engineering/de-dimensional-modeling.md) | verified | python=3.13.15; sqlite=3.50.4 |
+| data-engineering | [Data engineering lifecycle, OLTP vs OLAP, ETL vs ELT and data contracts](references/data-engineering/de-foundations-architecture.md) | verified | python=3.13.15 |
 | data-engineering | [Retry-safe ETL tasks with Airflow](references/data-engineering/de-idempotent-etl.md) | verified | apache-airflow=2.10.5 |
+| data-engineering | [Reliable data ingestion: incremental loads, CDC, pagination, retries and DLQs](references/data-engineering/de-ingestion-reliability.md) | verified | python=3.13.15; sqlite=3.50.4 |
+| data-engineering | [Data warehouse, data lake, lakehouse, Medallion architecture and Parquet](references/data-engineering/de-lakehouse-formats.md) | verified | pyarrow=26.0.1; python=3.13.15 |
+| data-engineering | [Data orchestration: DAGs, data intervals, backfills, Airflow, Prefect, Dagster and dbt](references/data-engineering/de-orchestration-dags.md) | verified | python=3.13.15 |
+| data-engineering | [Data quality assertions, profiling, lineage, observability and privacy](references/data-engineering/de-quality-governance.md) | verified | python=3.13.15 |
+| data-engineering | [Idempotent transformations, schema evolution, late data and SCD Type 2](references/data-engineering/de-transformation-scd.md) | verified | python=3.13.15; sqlite=3.50.4 |
 | deep-learning | [Attention and self-attention mechanisms](references/deep-learning/dl-attention.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
 | deep-learning | [Autoencoders and Variational Autoencoders](references/deep-learning/dl-autoencoders.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
 | deep-learning | [Reproducibility, checkpoints and inference correctness](references/deep-learning/dl-checkpoints-inference.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
@@ -31,6 +56,11 @@ Read the [coverage tracker](COVERAGE.md) for intended domains and gaps, the [ent
 | deep-learning | [Training diagnostics and numerical debugging](references/deep-learning/dl-training-diagnostics.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
 | deep-learning | [Dataset, DataLoader and training loops](references/deep-learning/dl-training-loops.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
 | deep-learning | [Transformer architecture and sequence masks](references/deep-learning/dl-transformer.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
+| big-data | [Distributed coordination, Raft consensus, leases, fencing tokens and logical clocks](references/big-data/ds-coordination-consensus.md) | verified | python=3.13.15 |
+| big-data | [Distributed transactions: 2PC limitations, Saga compensation and Transactional Outbox](references/big-data/ds-distributed-transactions.md) | verified | python=3.13.15; sqlite=3.50.4 |
+| big-data | [Event-driven architecture: queues, pub-sub, Event Sourcing, CQRS and schema compatibility](references/big-data/ds-event-driven-architecture.md) | verified | python=3.13.15 |
+| big-data | [Distributed systems consistency, replication, quorums, CAP and PACELC](references/big-data/ds-foundations-consistency.md) | verified | python=3.13.15 |
+| big-data | [Distributed resilience: timeouts, backoff with jitter, circuit breakers, bulkheads and DR](references/big-data/ds-resilience-patterns.md) | verified | python=3.13.15 |
 | mathematics | [Calculus, chain rule and backpropagation](references/mathematics/math-calculus-backprop.md) | verified | numpy=2.5.1 |
 | mathematics | [Convex objectives, Newton steps and constrained optimization](references/mathematics/math-constrained-optimization.md) | verified | numpy=2.5.1 |
 | mathematics | [QR, Cholesky and numerical conditioning](references/mathematics/math-factorization-conditioning.md) | verified | numpy=2.5.1 |

@@ -8,7 +8,7 @@ Agentix combines development instructions, reusable technical knowledge and a pr
 
 ## Current status
 
-**Phase 2.5 — Specialized AI (CV, NLP, RL, Time Series) is implemented.** The library contains 89 verified entries: 33 new Specialized AI entries, 30 ML/DL entries, 20 mathematical/statistical foundations and six original seeds. The taxonomy remains 44 nodes and 23 groups. See the [Phase 2.5 report](docs/phase-2.5-report.md) and [Specialized AI coverage](docs/guides/specialized-ai.md).
+**Phase 2.6 — Data Engineering, Databases, Big Data, Distributed Systems & Cloud Computing is implemented.** The library contains 119 verified entries: 30 new Data Infrastructure entries, 33 Specialized AI entries, 30 ML/DL entries, 20 mathematical/statistical foundations and six original seeds. The taxonomy remains 44 nodes and 23 groups. See the [Phase 2.6 report](docs/phase-2.6-report.md) and [Data Infrastructure coverage](docs/guides/data-infrastructure.md).
 
 The imported **Diminn Development Workflow v1.2** remains unchanged. See the [import record](docs/architecture/workflow-import.md). FlowMap synchronization is still manual, and live Antigravity invocation is unverified.
 
@@ -34,7 +34,7 @@ flowchart TD
 | Skill | Responsibility | Implemented capability |
 | --- | --- | --- |
 | [diminn-workflow](skills/diminn-workflow/SKILL.md) | Lifecycle, tests, review, Git and documentation | Preserved upstream workflow |
-| [agentix-knowledge](skills/agentix-knowledge/SKILL.md) | Selective technical retrieval | Taxonomy/schema, deterministic indexing, validation, ranked CLI search and 89 verified entries |
+| [agentix-knowledge](skills/agentix-knowledge/SKILL.md) | Selective technical retrieval | Taxonomy/schema, deterministic indexing, validation, ranked CLI search and 119 verified entries |
 | [agentix-flowmap](skills/agentix-flowmap/SKILL.md) | Project context and session continuity | Manual checkpoints, templates and self-applied maps |
 
 The workflow coordinates explicit checkpoints; no independent background execution is assumed. Source files remain authoritative. See [architecture](docs/architecture/overview.md), [knowledge design](docs/architecture/knowledge-library.md) and [lifecycle](docs/architecture/lifecycle.md).

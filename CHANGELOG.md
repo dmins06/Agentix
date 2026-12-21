@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### Phase 2.6
+
+- Added 30 source-verified Data Infrastructure entries across Data Engineering (+8, incl. Fuel Price/Drone/E-commerce case studies), Databases & Advanced SQL (+6), Big Data (+4), Distributed Systems (+5) and Cloud Computing & Cross-Cloud (+7); total 119 verified entries, 0 drafts.
+- Added 30 executable local SQLite 3.50.4, PyArrow 26.0.1 Parquet, pipeline, distributed simulation, and static Dockerfile/Kubernetes/Terraform/IAM examples plus 2 controlled failure-injection tests (179 passing CPU tests, 21 CUDA executions preserved).
+- Added 50,000-row SQL (502× covering index), processing, CSV/JSONL/Parquet storage, and pipeline throughput benchmarks plus 89-vs-119 retrieval comparison with MRR.
+- Preserved all 89 prior entries, lexical matcher, schema, taxonomy, and workflow v1.2 unchanged; synchronized manual FlowMap and Phase 2.6 report.
+
 ### Phase 2.5
 
 - Added 33 source-verified Specialized AI entries across Computer Vision (+10), Natural Language Processing (+8, including Vietnamese NLP), Reinforcement Learning (+8) and Time Series (+7); total 89 verified entries, 0 drafts.

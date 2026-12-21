@@ -1,0 +1,19 @@
+flowchart TD
+    Q[Data Infrastructure query or task]
+    S[Lexical search with domain/tag/version filters]
+    DE[Data Engineering: 9 verified entries incl. 3 case studies]
+    DB[Databases & SQL: 6 verified entries, SQLite 3.50.4]
+    BD[Big Data & Distributed Systems: 9 verified entries, local simulations]
+    CL[Cloud & Cross-Cloud: 8 verified entries, static IaC/K8s/IAM checks]
+    P[Local validation: SQLite, PyArrow Parquet, failure injection, static YAML/HCL]
+    B[Performance benchmarks: SQL 502x index, CSV/JSON/Parquet, pipeline]
+    Q --> S
+    S --> DE
+    S --> DB
+    S --> BD
+    S --> CL
+    DE --> P
+    DB --> P
+    BD --> P
+    CL --> P
+    P --> B
