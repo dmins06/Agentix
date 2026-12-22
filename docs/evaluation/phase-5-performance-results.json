@@ -1,0 +1,13 @@
+{
+  "checkpoints_written": 25,
+  "executed_at": "2026-12-23",
+  "load_latest_ms": 3.97,
+  "noop_ms": 8.98,
+  "noop_status": "no-op",
+  "peak_memory_kb": 1150.9,
+  "prune_candidates_keep5": 20,
+  "save_median_ms": 9.62,
+  "save_p95_ms": 11.81,
+  "synthetic": true,
+  "total_storage_bytes": 24875
+}

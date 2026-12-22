@@ -1,0 +1,13 @@
+{
+  "comparison_bytes": {
+    "broad_scan_bytes": 13948231,
+    "full_session_payload_bytes": 4417,
+    "manual_handoff_bytes": 1179,
+    "phase_5_compact_recovery_bytes": 941
+  },
+  "executed_at": "2026-12-23",
+  "reduction_vs_broad_pct": 99.993,
+  "reduction_vs_full_session_pct": 78.7,
+  "required_retained": true,
+  "token_estimator": "ceil(UTF-8 bytes / 4); approximate"
+}

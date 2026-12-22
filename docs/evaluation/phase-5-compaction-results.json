@@ -1,0 +1,26 @@
+{
+  "compression_ratio": 0.2118,
+  "duplicates_removed": 1,
+  "executed_at": "2026-12-23",
+  "input_bytes": 4442,
+  "latency_ms": 4.32,
+  "missing_required_fields": [],
+  "output_bytes": 941,
+  "references_compacted": 5,
+  "required_fields_present": [
+    "active_task",
+    "approval_boundaries",
+    "blockers",
+    "constraints",
+    "decisions",
+    "failed_tests",
+    "incomplete_work",
+    "next_action",
+    "objective",
+    "provenance",
+    "security",
+    "snapshot_id"
+  ],
+  "required_retained": true,
+  "status": "ok"
+}

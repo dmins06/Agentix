@@ -22,3 +22,8 @@ htmlcov/
 *~
 
 # Project maps are shared project documentation; keep .agentix/ tracked.
+# Private local session memory and temporary recovery markers stay untracked.
+.agentix/memory/sessions/
+.agentix/memory/archive/
+.agentix/memory/checkpoints/.write-in-progress.json
+.agentix/memory/checkpoints/.lock

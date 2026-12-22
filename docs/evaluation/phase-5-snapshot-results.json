@@ -1,0 +1,16 @@
+{
+  "counts_by_state": {
+    "current": 1,
+    "partially-stale": 0,
+    "stale": 1,
+    "superseded": 0,
+    "unverifiable": 0
+  },
+  "executed_at": "2026-12-23",
+  "selective_invalidation_ok": true,
+  "test_freshness_states": {
+    "contradictory_pass": "unknown",
+    "current_pass": "passed-current",
+    "previous_pass": "passed-previous"
+  }
+}

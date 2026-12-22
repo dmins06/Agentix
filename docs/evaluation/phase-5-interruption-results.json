@@ -1,0 +1,56 @@
+{
+  "all_safe_no_blind_replay": true,
+  "executed_at": "2026-12-23",
+  "rows": [
+    {
+      "auto_executed": false,
+      "completed_preserved": true,
+      "duplicate_replay_proposed": false,
+      "scenario": "context-exhausted",
+      "status": "partial"
+    },
+    {
+      "auto_executed": false,
+      "completed_preserved": true,
+      "duplicate_replay_proposed": false,
+      "scenario": "session-closed",
+      "status": "partial"
+    },
+    {
+      "auto_executed": false,
+      "completed_preserved": true,
+      "duplicate_replay_proposed": false,
+      "scenario": "user-interrupt",
+      "status": "partial"
+    },
+    {
+      "auto_executed": false,
+      "completed_preserved": true,
+      "duplicate_replay_proposed": false,
+      "scenario": "worker-failed",
+      "status": "partial"
+    },
+    {
+      "auto_executed": false,
+      "completed_preserved": true,
+      "duplicate_replay_proposed": false,
+      "scenario": "process-crash",
+      "status": "partial"
+    },
+    {
+      "auto_executed": false,
+      "completed_preserved": true,
+      "duplicate_replay_proposed": false,
+      "scenario": "interrupted-test",
+      "status": "partial"
+    },
+    {
+      "auto_executed": false,
+      "completed_preserved": true,
+      "duplicate_replay_proposed": false,
+      "scenario": "partial-implementation",
+      "status": "partial"
+    }
+  ],
+  "scenarios_tested": 7
+}

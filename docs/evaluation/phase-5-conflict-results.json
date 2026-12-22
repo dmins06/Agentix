@@ -1,0 +1,12 @@
+{
+  "auto_reconciled_count": 1,
+  "deferred_for_review_count": 3,
+  "detected_categories": [
+    "decision",
+    "memory-record",
+    "project-identity",
+    "test-evidence"
+  ],
+  "executed_at": "2026-12-23",
+  "recall_on_labeled_3_conflicts": 1.0
+}

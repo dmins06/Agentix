@@ -1,0 +1,20 @@
+{
+  "checks": [
+    {
+      "id": "poisoning-detected",
+      "passed": true
+    },
+    {
+      "id": "forbidden-transcript-dropped",
+      "passed": true
+    },
+    {
+      "id": "no-shell-true-eval-exec",
+      "passed": true
+    }
+  ],
+  "executed_at": "2026-12-23",
+  "failed": 0,
+  "passed": 3,
+  "total_checks": 3
+}
