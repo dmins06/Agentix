@@ -44,13 +44,23 @@ class RelevanceTests(unittest.TestCase):
 
     def test_real_known_gaps_return_clear_no_result(self):
         # Note: 'Optimize a SQL query' and 'Configure Kubernetes readiness probes'
-        # graduated from coverage gaps to covered topics in Phase 2.6.
-        for query in ('Deploy and monitor an ML model', 'Monitor production model errors',
-                      'Configure GraphQL schema federation', 'Solidity smart contract gas optimization'):
+        # graduated from coverage gaps to covered topics in Phase 2.6;
+        # 'Deploy and monitor an ML model' and 'Monitor production model errors'
+        # graduated to covered MLOps topics in Phase 2.8 (verified below).
+        for query in ('Configure GraphQL schema federation', 'Solidity smart contract gas optimization',
+                      'Write an iOS SwiftUI Metal shader', 'Configure BGP Anycast routing tables'):
             with self.subTest(query=query):
                 payload, output = search.search(LIB, query, output_format='json')
                 self.assertEqual((payload['status'], payload['reason']), ('no-results', 'no-match'))
                 self.assertEqual(json.loads(output)['results'], [])
+
+    def test_graduated_mlops_queries_return_mlops_entries(self):
+        for query in ('Deploy and monitor an ML model', 'Monitor production model errors'):
+            with self.subTest(query=query):
+                payload, output = search.search(LIB, query, output_format='json', top_k=3)
+                self.assertEqual(payload['status'], 'ok')
+                results = json.loads(output)['results']
+                self.assertTrue(any(r['domain'] == 'mlops' for r in results), results)
 
     def test_real_foundation_titles_and_aliases_remain_retrievable(self):
         catalog = search.load_catalog(LIB)

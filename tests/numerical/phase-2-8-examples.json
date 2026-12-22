@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "description": "Phase 2.8 executable examples across MLOps, Model Optimization, and High Performance Computing.",
+  "entries": [
+    {"id": "mlops-lifecycle-governance", "path": "mlops/mlops-lifecycle-governance.md", "cuda": false},
+    {"id": "mlops-experiment-versioning", "path": "mlops/mlops-experiment-versioning.md", "cuda": false},
+    {"id": "mlops-feature-stores", "path": "mlops/mlops-feature-stores.md", "cuda": false},
+    {"id": "mlops-model-serving", "path": "mlops/mlops-model-serving.md", "cuda": false},
+    {"id": "mlops-deployment-strategies", "path": "mlops/mlops-deployment-strategies.md", "cuda": false},
+    {"id": "mlops-drift-monitoring", "path": "mlops/mlops-drift-monitoring.md", "cuda": false},
+    {"id": "llmops-observability-routing", "path": "mlops/llmops-observability-routing.md", "cuda": false},
+    {"id": "mlops-production-reliability", "path": "mlops/mlops-production-reliability.md", "cuda": false},
+    {"id": "opt-compression-pruning", "path": "model-optimization/opt-compression-pruning.md", "cuda": true},
+    {"id": "opt-quantization-calibration", "path": "model-optimization/opt-quantization-calibration.md", "cuda": true},
+    {"id": "opt-knowledge-distillation", "path": "model-optimization/opt-knowledge-distillation.md", "cuda": true},
+    {"id": "opt-inference-compilation", "path": "model-optimization/opt-inference-compilation.md", "cuda": true},
+    {"id": "opt-edge-ai-deployment", "path": "model-optimization/opt-edge-ai-deployment.md", "cuda": false},
+    {"id": "hpc-cpu-gpu-architecture", "path": "high-performance-computing/hpc-cpu-gpu-architecture.md", "cuda": false},
+    {"id": "hpc-cuda-execution-memory", "path": "high-performance-computing/hpc-cuda-execution-memory.md", "cuda": true},
+    {"id": "hpc-gpu-memory-profiling", "path": "high-performance-computing/hpc-gpu-memory-profiling.md", "cuda": true},
+    {"id": "hpc-python-parallelism", "path": "high-performance-computing/hpc-python-parallelism.md", "cuda": false},
+    {"id": "hpc-distributed-training", "path": "high-performance-computing/hpc-distributed-training.md", "cuda": false}
+  ]
+}

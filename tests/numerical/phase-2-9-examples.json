@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "description": "Phase 2.9 executable CPU examples across Research, Scientific Computing, Data Visualization, Specialized AI/DS, and Software Engineering sub-domains.",
+  "entries": [
+    {"id": "research-methodology-reproducibility", "path": "research/research-methodology-reproducibility.md"},
+    {"id": "research-experimental-design", "path": "research/research-experimental-design.md"},
+    {"id": "research-statistical-evaluation", "path": "research/research-statistical-evaluation.md"},
+    {"id": "research-scientific-computing-arrays", "path": "research/research-scientific-computing-arrays.md"},
+    {"id": "research-numerical-integration-odes", "path": "research/research-numerical-integration-odes.md"},
+    {"id": "viz-principles-chart-selection", "path": "data-visualization/viz-principles-chart-selection.md"},
+    {"id": "viz-python-matplotlib-dashboards", "path": "data-visualization/viz-python-matplotlib-dashboards.md"},
+    {"id": "graph-ml-foundations", "path": "graph-machine-learning/graph-ml-foundations.md"},
+    {"id": "gnn-message-passing", "path": "graph-neural-networks/gnn-message-passing.md"},
+    {"id": "recsys-collaborative-ranking", "path": "recommender-systems/recsys-collaborative-ranking.md"},
+    {"id": "causal-inference-methods", "path": "causal-inference/causal-inference-methods.md"},
+    {"id": "survival-kaplan-meier-cox", "path": "survival-analysis/survival-kaplan-meier-cox.md"},
+    {"id": "geospatial-crs-spatial-analysis", "path": "geospatial-data-science/geospatial-crs-spatial-analysis.md"},
+    {"id": "or-linear-integer-routing", "path": "operations-research/or-linear-integer-routing.md"},
+    {"id": "anomaly-detection-advanced", "path": "anomaly-detection/anomaly-detection-advanced.md"},
+    {"id": "robotics-state-estimation-control", "path": "robotics/robotics-state-estimation-control.md"},
+    {"id": "multimodal-alignment-fusion", "path": "multimodal-ai/multimodal-alignment-fusion.md"},
+    {"id": "edge-computing-federated-iot", "path": "edge-computing/edge-computing-federated-iot.md"},
+    {"id": "bioinformatics-omics-ml", "path": "bioinformatics/bioinformatics-omics-ml.md"},
+    {"id": "ds-business-analytics-uplift", "path": "data-science/ds-business-analytics-uplift.md"},
+    {"id": "se-python-ds-packaging", "path": "programming/se-python-ds-packaging.md"},
+    {"id": "se-testing-data-ml-systems", "path": "testing/se-testing-data-ml-systems.md"},
+    {"id": "se-git-cicd-reproducible-builds", "path": "devops/se-git-cicd-reproducible-builds.md"},
+    {"id": "se-debugging-ml-data-pipelines", "path": "troubleshooting/se-debugging-ml-data-pipelines.md"}
+  ]
+}

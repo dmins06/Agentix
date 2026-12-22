@@ -1,0 +1,41 @@
+{
+  "scope": "Explicit allowlist of locally authored Phase 2.7 GenAI, LLM, RAG, Agent, MCP, Context and Safety examples.",
+  "cuda_capable_ids": [
+    "genai-foundations-vae",
+    "genai-gans",
+    "genai-diffusion",
+    "llm-architecture-scaling",
+    "llm-training-alignment",
+    "llm-inference-selection",
+    "llm-peft-lora",
+    "llm-quantization-memory"
+  ],
+  "entries": [
+    {"id": "genai-foundations-vae", "path": "skills/agentix-knowledge/references/generative-ai/genai-foundations-vae.md"},
+    {"id": "genai-gans", "path": "skills/agentix-knowledge/references/generative-ai/genai-gans.md"},
+    {"id": "genai-diffusion", "path": "skills/agentix-knowledge/references/generative-ai/genai-diffusion.md"},
+    {"id": "genai-multimodal", "path": "skills/agentix-knowledge/references/generative-ai/genai-multimodal.md"},
+    {"id": "llm-architecture-scaling", "path": "skills/agentix-knowledge/references/llm-agents/llm-architecture-scaling.md"},
+    {"id": "llm-tokenization", "path": "skills/agentix-knowledge/references/llm-agents/llm-tokenization.md"},
+    {"id": "llm-training-alignment", "path": "skills/agentix-knowledge/references/llm-agents/llm-training-alignment.md"},
+    {"id": "llm-inference-selection", "path": "skills/agentix-knowledge/references/llm-agents/llm-inference-selection.md"},
+    {"id": "llm-embeddings-ann", "path": "skills/agentix-knowledge/references/llm-agents/llm-embeddings-ann.md"},
+    {"id": "llm-lexical-hybrid-retrieval", "path": "skills/agentix-knowledge/references/llm-agents/llm-lexical-hybrid-retrieval.md"},
+    {"id": "rag-architecture-chunking", "path": "skills/agentix-knowledge/references/llm-agents/rag-architecture-chunking.md"},
+    {"id": "rag-advanced-vectordb", "path": "skills/agentix-knowledge/references/llm-agents/rag-advanced-vectordb.md"},
+    {"id": "rag-evaluation-grounding", "path": "skills/agentix-knowledge/references/llm-agents/rag-evaluation-grounding.md"},
+    {"id": "llm-peft-lora", "path": "skills/agentix-knowledge/references/llm-agents/llm-peft-lora.md"},
+    {"id": "llm-quantization-memory", "path": "skills/agentix-knowledge/references/llm-agents/llm-quantization-memory.md"},
+    {"id": "agent-foundations-patterns", "path": "skills/agentix-knowledge/references/llm-agents/agent-foundations-patterns.md"},
+    {"id": "agent-multi-agent-frameworks", "path": "skills/agentix-knowledge/references/llm-agents/agent-multi-agent-frameworks.md"},
+    {"id": "agent-reliability-controls", "path": "skills/agentix-knowledge/references/llm-agents/agent-reliability-controls.md"},
+    {"id": "mcp-tool-calling-protocol", "path": "skills/agentix-knowledge/references/llm-agents/mcp-tool-calling-protocol.md"},
+    {"id": "mcp-integration-security", "path": "skills/agentix-knowledge/references/llm-agents/mcp-integration-security.md"},
+    {"id": "context-engineering-assembly", "path": "skills/agentix-knowledge/references/llm-agents/context-engineering-assembly.md"},
+    {"id": "context-compression-recovery", "path": "skills/agentix-knowledge/references/llm-agents/context-compression-recovery.md"},
+    {"id": "agent-memory-architectures", "path": "skills/agentix-knowledge/references/llm-agents/agent-memory-architectures.md"},
+    {"id": "safety-agent-evaluation", "path": "skills/agentix-knowledge/references/responsible-ai/safety-agent-evaluation.md"},
+    {"id": "safety-hallucination-injection", "path": "skills/agentix-knowledge/references/responsible-ai/safety-hallucination-injection.md"},
+    {"id": "safety-security-responsible-ai", "path": "skills/agentix-knowledge/references/responsible-ai/safety-security-responsible-ai.md"}
+  ]
+}
