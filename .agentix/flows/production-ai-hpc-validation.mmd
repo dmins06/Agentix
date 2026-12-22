@@ -1,0 +1,15 @@
+flowchart TD
+    A[Wave 0: Baseline 145 entries and verified URLs]
+    B[Agent 01: MLOps and LLMOps 8 entries]
+    C[Agent 02: Model Opt and HPC 10 entries]
+    D[Independent QA and Schema Review]
+    E[Phase 2.8 CPU and Serialized CUDA Tests]
+    F[RTX 3050 Pruning Quant AMP Benchmarks]
+    G[Phase 2.8 Source Ledger and Report]
+    A --> B
+    A --> C
+    B --> D
+    C --> D
+    D --> E
+    E --> F
+    F --> G

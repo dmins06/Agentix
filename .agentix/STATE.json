@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "project": "Agentix",
-  "phase": "Phase 2.6 complete \u2014 Data Engineering, Databases, Big Data, Distributed Systems & Cloud Computing",
-  "updated_at": "2026-12-21",
-  "git_baseline": "f7cf3f8c25d14d14e90a9de37bcf95fc7097e3ad",
+  "phase": "Phase 2 complete (2.1-2.10) \u2014 187 verified entries across 37/44 taxonomy nodes",
+  "updated_at": "2026-12-22",
+  "git_baseline": "2863ca3844a3a0d1a94a06cecf4c79a35e53b1bf",
   "freshness": "manually-reviewed",
-  "review_scope": "Manual synchronization after Milestones 2.6.1-2.6.5, perf benchmarks and comparative retrieval evaluation; source files remain authoritative.",
+  "review_scope": "Manual synchronization after Phases 2.8, 2.9 and 2.10 completion, independent QA audit and final verification gate; source files remain authoritative.",
   "implemented": [
-    "Preserved workflow v1.2 and both global/repository copies",
-    "44 taxonomy nodes and 23 groups; unchanged schema",
-    "119 verified entries, zero drafts: 89 preserved plus 30 Data Infrastructure additions (8 DE, 6 DB, 4 Big Data, 5 Distributed Systems, 7 Cloud)",
-    "Deterministic catalog and unchanged lexical matcher",
-    "179 passing CPU tests (52 knowledge + 12 integration + 115 numerical/SQL/pipeline/simulation/failure-injection)",
-    "21 passing CUDA PyTorch executions preserved on RTX 3050",
-    "50,000-row SQL (502x covering index), processing, CSV/JSONL/Parquet (PyArrow 26.0.1) and pipeline throughput benchmarks",
-    "89-vs-119 catalog retrieval comparison with MRR and dev/held-out split",
-    "Manual FlowMap updates, source ledger (54 records, 31 unique URLs) and Phase 2.6 report"
+    "Preserved workflow v1.2 in both repository and global copies (SHA-256 f7331279...)",
+    "44 taxonomy nodes and 23 groups (37 populated); unchanged schema and lexical search.py",
+    "187 verified entries, zero drafts across Phases 2.1-2.9 (incl. +18 Phase 2.8 and +24 Phase 2.9)",
+    "Deterministic catalog (SHA-256 378143592dca734e7dd7cda9df45cd3579dc00a53d98ef66fb61af3ff633e012, 680,480 bytes)",
+    "Phase 2.8 RTX 3050 benchmarks (pruning/sparsity, INT8 per-channel vs per-tensor, distillation, FP32 vs FP16 AMP 2.10x, NumPy 48.6x)",
+    "Phase 2.9 Research, Scientific Computing, Matplotlib Agg Visualization, 12 specialized domains, Business Analytics/Uplift, and 4 SE priority domains",
+    "Independent read-only QA audit (PASS WITH NOTES; 6 surgical defects resolved)",
+    "Phase 2.10 unified 145-vs-187 retrieval eval (56/56 Top-1, MRR 1.000, nDCG@3 0.9716, 6/6 gaps rejected), context efficiency, performance scaling and 9/9 safety checks",
+    "Manual FlowMap updates, task manifest (.agentix/tasks/phase-2-completion.json), guides and completion reports"
   ],
   "planned": [
-    "Phase 2.7: Generative AI, Large Language Models, RAG, AI Agents, MCP and Context Engineering",
-    "Independent human source/relevance review and controlled agent tasks",
-    "Original six seed example execution",
-    "Automatic FlowMap synchronization (Phase 3) and live Antigravity integration"
+    "Phase 3: Read-only Git freshness detection and semi-automated FlowMap sync",
+    "Phase 4: Dynamic context budget allocator and controlled agent evaluation harness",
+    "Independent human source/relevance review and original six seed example execution",
+    "Live Antigravity skill discovery and invocation verification"
   ],
   "validation": {
     "status": "passed",
@@ -32,34 +32,26 @@
       "python3 -m unittest discover -s tests/knowledge",
       "python3 -m unittest discover -s tests/integration",
       "AGENTIX_DEVICE=cpu scripts/ml_python.sh -m unittest discover -s tests/numerical",
-      "AGENTIX_DEVICE=cuda CUBLAS_WORKSPACE_CONFIG=:4096:8 scripts/ml_python.sh -m unittest discover -s tests/numerical -p test_specialized_ai.py -k test_cuda_",
-      "AGENTIX_DEVICE=cuda CUBLAS_WORKSPACE_CONFIG=:4096:8 scripts/ml_python.sh -m unittest discover -s tests/numerical -p test_ml_dl.py -k test_dl_",
-      "python3 scripts/benchmark_data_infra.py",
-      "python3 scripts/compare_data_infra.py --repeats 5"
+      "AGENTIX_DEVICE=cuda CUBLAS_WORKSPACE_CONFIG=:4096:8 scripts/ml_python.sh -m unittest tests.numerical.test_phase_2_8 -k test_cuda_",
+      "AGENTIX_DEVICE=cuda CUBLAS_WORKSPACE_CONFIG=:4096:8 scripts/ml_python.sh scripts/benchmark_phase_2_8.py",
+      "python3 scripts/evaluate_phase_2_10.py"
     ],
-    "evidence": "docs/phase-2.6-report.md",
+    "evidence": "docs/phase-2-completion-report.md",
     "limitations": [
-      "SQL examples run on SQLite 3.50.4; PostgreSQL/MySQL/DuckDB behavior documented distinctly",
-      "Spark/Kafka/Flink/Hadoop/Raft examples are local deterministic simulations, not live clusters",
-      "Docker/Kubernetes/Terraform/IAM examples are static validators; no live cloud resources provisioned",
-      "Original six seed examples remain unexecuted",
-      "Retrieval labels implementation-authored; no human-held-out evaluation or agent token-savings claim"
+      "Retrieval labels are repository-authored, not independent human judgments",
+      "Token counts are approximate ceil(UTF-8 bytes / 4); no end-to-end agent token-savings claim",
+      "Uninstalled platforms (MLflow, DVC, Feast, Triton, ONNX Runtime, TensorRT, OpenVINO, Spark/Kafka/Flink clusters, live Docker/K8s/Terraform/MCP) are conceptual or local simulations",
+      "Original six seed code snippets remain unexecuted standalone scripts",
+      "FlowMap synchronization remains manual; no Git staging/commit/push performed"
     ]
   },
-  "data_infra": {
-    "completed_milestones": [
-      "2.6.1-de",
-      "2.6.2-db-sql",
-      "2.6.3-big-data",
-      "2.6.4-distributed-systems",
-      "2.6.5-cloud-computing"
-    ],
-    "verified": 30,
-    "draft": 0,
-    "total_verified": 119,
-    "source_access_gaps": [
-      "parquet.apache.org/docs/file-format/overview/ returned 404; verified official parquet.apache.org/docs/overview/ instead"
-    ],
-    "next_action": "Phase 2.7 \u2014 Generative AI, Large Language Models, RAG, AI Agents, MCP and Context Engineering"
+  "phase_2_completion": {
+    "completed_phases": ["2.1-2.2", "2.3", "2.4", "2.5", "2.6", "2.7", "2.8", "2.9", "2.10"],
+    "verified_entries": 187,
+    "draft_entries": 0,
+    "populated_domains": 37,
+    "total_taxonomy_domains": 44,
+    "catalog_sha256": "378143592dca734e7dd7cda9df45cd3579dc00a53d98ef66fb61af3ff633e012",
+    "next_action": "Phase 3 \u2014 FlowMap Automation (Git freshness checker and incremental sync)"
   }
 }

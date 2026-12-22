@@ -1,0 +1,610 @@
+{
+  "phase": "2.7-baseline",
+  "baseline_entries": [
+    {
+      "id": "bd-apache-kafka",
+      "path": "references/big-data/bd-apache-kafka.md",
+      "sha256": "ed0e7572e13a10d0836d5fab0c8e9d837243ee3fafe91fc692192d088d8c6ce4"
+    },
+    {
+      "id": "bd-apache-spark",
+      "path": "references/big-data/bd-apache-spark.md",
+      "sha256": "21c2073415a6952e4d7f8f49532dc52526cc3b0818fd94123a850390be097967"
+    },
+    {
+      "id": "bd-foundations-hadoop",
+      "path": "references/big-data/bd-foundations-hadoop.md",
+      "sha256": "fd830adb7a440209c6ca33663c44adc5fbc8a9ab6949185ccd0f074d08b1f1a7"
+    },
+    {
+      "id": "bd-stream-processing-flink",
+      "path": "references/big-data/bd-stream-processing-flink.md",
+      "sha256": "99ed6b057d05c33b2f9dee7a1dee6bc2f2c7e8f9b45ba3296d05c2e5f4451d85"
+    },
+    {
+      "id": "cloud-architecture-review",
+      "path": "references/cloud-computing/cloud-architecture-review.md",
+      "sha256": "6b4d3f927fc6536989461e72a31f6cae6a19f2268fceea946d237b653a69aaf2"
+    },
+    {
+      "id": "cloud-aws-data-engineering",
+      "path": "references/cloud-computing/cloud-aws-data-engineering.md",
+      "sha256": "2f43a14dc50d97640ab9064de3a5b6498cd20b152a14923fe4b9f4e7001e1dc5"
+    },
+    {
+      "id": "cloud-containers-kubernetes",
+      "path": "references/cloud-computing/cloud-containers-kubernetes.md",
+      "sha256": "29cf3594d04ec0550a248c1c62a7a6a82aa0671104d87cac59d0f27b33a19313"
+    },
+    {
+      "id": "cloud-cross-cloud-patterns",
+      "path": "references/cloud-computing/cloud-cross-cloud-patterns.md",
+      "sha256": "8ec1b5939e0a0a3cb0af04270212f285ed14d4da3e8f9be6c96962e42f7ab232"
+    },
+    {
+      "id": "cloud-fundamentals-networking",
+      "path": "references/cloud-computing/cloud-fundamentals-networking.md",
+      "sha256": "cc61dc6acf97e372a5ce7d00c0b1fd6c0ae9ab17de8a028d03e0ed9338441e8a"
+    },
+    {
+      "id": "cloud-gcp-azure-data",
+      "path": "references/cloud-computing/cloud-gcp-azure-data.md",
+      "sha256": "92b0bab8e8a89fb5a73524e72d13148300bbac9a4c0e0d6f1537da11b0bacf8d"
+    },
+    {
+      "id": "cloud-iac-terraform",
+      "path": "references/cloud-computing/cloud-iac-terraform.md",
+      "sha256": "6a1fc501f8fcba200f1489e0d7c795847451a72f8a5cf577ed36683e707748a7"
+    },
+    {
+      "id": "cloud-security-finops",
+      "path": "references/cloud-computing/cloud-security-finops.md",
+      "sha256": "d8dcafeec39a421e0a285c6fa98583405a0238255fd45ac8e55e6216f5081455"
+    },
+    {
+      "id": "cv-augmentation-geometry",
+      "path": "references/computer-vision/cv-augmentation-geometry.md",
+      "sha256": "56bbd3a7b538d040fb51e917fc8e6e57e647adf4fd44f29622fb954799087c67"
+    },
+    {
+      "id": "cv-classification-architectures",
+      "path": "references/computer-vision/cv-classification-architectures.md",
+      "sha256": "7bc695245a8ffd9a78a92ec6d688e4e580fe4635455228f22ef6d22c501952cf"
+    },
+    {
+      "id": "cv-coco-metrics",
+      "path": "references/computer-vision/cv-coco-metrics.md",
+      "sha256": "c71a78284863c0e97002f0b692f07bdcd2dc49842013053eee9cc6e9865ef59b"
+    },
+    {
+      "id": "cv-detection-architectures",
+      "path": "references/computer-vision/cv-detection-architectures.md",
+      "sha256": "136941117b51b5e91983a5c6dd4ee7b49c2b9f11ff1f2ef7ab3077f313fee697"
+    },
+    {
+      "id": "cv-detection-foundations",
+      "path": "references/computer-vision/cv-detection-foundations.md",
+      "sha256": "c9e73ff9e3265f0f31ef0e03f2f04ec77db0aa44887b8e90d7397408b41d6c35"
+    },
+    {
+      "id": "cv-filtering-morphology",
+      "path": "references/computer-vision/cv-filtering-morphology.md",
+      "sha256": "850223a91c8970f2eb24b26077a45b95ad34b11315038b0872f9068ad6879fd4"
+    },
+    {
+      "id": "cv-image-foundations",
+      "path": "references/computer-vision/cv-image-foundations.md",
+      "sha256": "5950e8e84b3b9fa68e1ba1615927e80f189bbd4a4b93ca3d23b4ff0328813537"
+    },
+    {
+      "id": "cv-segmentation-architectures",
+      "path": "references/computer-vision/cv-segmentation-architectures.md",
+      "sha256": "85f6d714dbfc1963c4d3c79bccdbdf72fa7fcda142eae16f91ec47623053de07"
+    },
+    {
+      "id": "cv-segmentation-metrics",
+      "path": "references/computer-vision/cv-segmentation-metrics.md",
+      "sha256": "f27ecf575173205a75fe9750faa7dd16a8a2ebebec73c08889f23232be0e4a84"
+    },
+    {
+      "id": "cv-tracking-video-multimodal",
+      "path": "references/computer-vision/cv-tracking-video-multimodal.md",
+      "sha256": "539b8bfed5a5d172ce5dada90ef98db9ccf472982913b511fdf940e9c165c5aa"
+    },
+    {
+      "id": "cv-transfer-learning",
+      "path": "references/computer-vision/cv-transfer-learning.md",
+      "sha256": "f9fcb332d00f7467142a479bd3742c77c89bb2d72f6eee0a712dc6977a2ef6dc"
+    },
+    {
+      "id": "db-advanced-sql",
+      "path": "references/database/db-advanced-sql.md",
+      "sha256": "2dc5697cfc4df1e2dde16301745ee7e619e217f64f60c4c0ac285c3f291a5da7"
+    },
+    {
+      "id": "db-engine-selection",
+      "path": "references/database/db-engine-selection.md",
+      "sha256": "c950dbd273a03a80c7b3cd65422daa4115eb7dfe28cc2d1959d43628e867abf7"
+    },
+    {
+      "id": "db-operations-security",
+      "path": "references/database/db-operations-security.md",
+      "sha256": "9153e0895b47b186f853b00ef6f7492ccfd8bf48b02b48e301b4941cd4281633"
+    },
+    {
+      "id": "db-query-optimization",
+      "path": "references/database/db-query-optimization.md",
+      "sha256": "f0e81f33ba267eea784bea5b91f1d308b208cf8abcc39e52b0bfc2829b880880"
+    },
+    {
+      "id": "db-relational-foundations",
+      "path": "references/database/db-relational-foundations.md",
+      "sha256": "163ac878912519e4b3459de1209b5c19cdba12e086cf41fe5191cd0846e3dca0"
+    },
+    {
+      "id": "db-transactions-concurrency",
+      "path": "references/database/db-transactions-concurrency.md",
+      "sha256": "a365fc49a0563ad6d6532540533954eaf412d0d1e86d86cdf5a87ab6f8d93113"
+    },
+    {
+      "id": "de-case-studies-pipelines",
+      "path": "references/data-engineering/de-case-studies-pipelines.md",
+      "sha256": "226da5f24bd782c2b8a4bb529b02937b482948f75123a9d3cf2a7785dfa0b9d1"
+    },
+    {
+      "id": "de-dimensional-modeling",
+      "path": "references/data-engineering/de-dimensional-modeling.md",
+      "sha256": "9bdb8a887474625b8bf897c56182889c353a34bd3988e4f222845bd2f32ba8ae"
+    },
+    {
+      "id": "de-foundations-architecture",
+      "path": "references/data-engineering/de-foundations-architecture.md",
+      "sha256": "8a986b9fdf80b89bbc55e7c86e9c3d596bb2f02e79328e94a45c34c551c3cae0"
+    },
+    {
+      "id": "de-idempotent-etl",
+      "path": "references/data-engineering/de-idempotent-etl.md",
+      "sha256": "1e464f1f4ce8259b814266cbed267b300fc7b91dc70ecf10cd0a167edfcb5087"
+    },
+    {
+      "id": "de-ingestion-reliability",
+      "path": "references/data-engineering/de-ingestion-reliability.md",
+      "sha256": "3b9e97bb23a329ba8d1fdfe591c087f0cd266a3f63a3ddccac25f577681ff259"
+    },
+    {
+      "id": "de-lakehouse-formats",
+      "path": "references/data-engineering/de-lakehouse-formats.md",
+      "sha256": "c2126409df87aefd86759fee2269332dae0d51615406bba53a43b9d705fd78fc"
+    },
+    {
+      "id": "de-orchestration-dags",
+      "path": "references/data-engineering/de-orchestration-dags.md",
+      "sha256": "3f12275a02911b88a5d5796d6d7deffbad3b3e05255e394068a93393634cda5b"
+    },
+    {
+      "id": "de-quality-governance",
+      "path": "references/data-engineering/de-quality-governance.md",
+      "sha256": "77ee8359c491c17ec1d1f13f4d507cfddc9b7e92e7de34c2c0bbd4b4bc97f2e1"
+    },
+    {
+      "id": "de-transformation-scd",
+      "path": "references/data-engineering/de-transformation-scd.md",
+      "sha256": "303052e40fc4c898f0106fc49c0525d291e954f847c1228e6f60ad47f7604166"
+    },
+    {
+      "id": "dl-attention",
+      "path": "references/deep-learning/dl-attention.md",
+      "sha256": "023b14f68864c7a790ff1b13c810657a732e86cb92d90feaafd7cea7c0cf080b"
+    },
+    {
+      "id": "dl-autoencoders",
+      "path": "references/deep-learning/dl-autoencoders.md",
+      "sha256": "e515d3c176ae4dce899802a7bcc48747e2f1447cc5b2051ce8f51c4867b3bc07"
+    },
+    {
+      "id": "dl-checkpoints-inference",
+      "path": "references/deep-learning/dl-checkpoints-inference.md",
+      "sha256": "7a40fd0d6be2512611f893af1f06517d6b478626d1bd2e9a66c5b0863d99cb15"
+    },
+    {
+      "id": "dl-convolution",
+      "path": "references/deep-learning/dl-convolution.md",
+      "sha256": "dea628456e82d4c5962df2cec653e68792d7a159f6a929036fbe433d522f4655"
+    },
+    {
+      "id": "dl-initialization-regularization",
+      "path": "references/deep-learning/dl-initialization-regularization.md",
+      "sha256": "9465f4ea929d043c8fe694988951815f868008dfced51ee5b45b684512e4cdee"
+    },
+    {
+      "id": "dl-mlp-backprop",
+      "path": "references/deep-learning/dl-mlp-backprop.md",
+      "sha256": "d39669cce6f84540c8000e90699d91d7a58cd7f855c6ede4cb6192910da0cf73"
+    },
+    {
+      "id": "dl-pytorch-cnn",
+      "path": "references/deep-learning/dl-pytorch-cnn.md",
+      "sha256": "3305152732b6435386449b7a1ba21bd8edc5fd2cddb3673fcb40314a13d54d0d"
+    },
+    {
+      "id": "dl-recurrent-networks",
+      "path": "references/deep-learning/dl-recurrent-networks.md",
+      "sha256": "84a6796986ab70545d22a6ea1176bc1d8cca9fe7e610c905501156601f58c6ea"
+    },
+    {
+      "id": "dl-tensors-autograd",
+      "path": "references/deep-learning/dl-tensors-autograd.md",
+      "sha256": "297b8ae959ab065a5db884c4a9ee1e1c9d040a6d1eca6e81068cca660939642a"
+    },
+    {
+      "id": "dl-training-diagnostics",
+      "path": "references/deep-learning/dl-training-diagnostics.md",
+      "sha256": "f3f101763ee8c48e186f72d2aed3898045eb7dcfa90099951854ffb3a416b9dd"
+    },
+    {
+      "id": "dl-training-loops",
+      "path": "references/deep-learning/dl-training-loops.md",
+      "sha256": "df249fcea2fe1b458355aa014d30f97e80a2c646efa4f59464bb9e76f46c0c3e"
+    },
+    {
+      "id": "dl-transformer",
+      "path": "references/deep-learning/dl-transformer.md",
+      "sha256": "82dc5b6746d7eb56770676d81b6305619df0ae37a23e2d3251a7ffad42098d17"
+    },
+    {
+      "id": "ds-coordination-consensus",
+      "path": "references/big-data/ds-coordination-consensus.md",
+      "sha256": "7479d73d15548a9c1fe361ca37a7d40d8d8e34795cc4398c4d4b7fb6e1a26ab5"
+    },
+    {
+      "id": "ds-distributed-transactions",
+      "path": "references/big-data/ds-distributed-transactions.md",
+      "sha256": "255606174fecc74f6ba11411ef190e25f5bbca5899ff4a3a5ea18bc3b59dab55"
+    },
+    {
+      "id": "ds-event-driven-architecture",
+      "path": "references/big-data/ds-event-driven-architecture.md",
+      "sha256": "42322e121826c8216869289f0ed6d90a44732e29b3240c467d5d04ba748b311f"
+    },
+    {
+      "id": "ds-foundations-consistency",
+      "path": "references/big-data/ds-foundations-consistency.md",
+      "sha256": "76fe52e47eb37d0cdd4ede2bfa3584918431469995ae88d96362e51f74dc1bb3"
+    },
+    {
+      "id": "ds-resilience-patterns",
+      "path": "references/big-data/ds-resilience-patterns.md",
+      "sha256": "010c31add7ab0ab1ca0fa5d994f9bbf5b0e9f09a8d0c7f95c136304374d16b95"
+    },
+    {
+      "id": "math-calculus-backprop",
+      "path": "references/mathematics/math-calculus-backprop.md",
+      "sha256": "c2b9bf9ae5091b49df37c8b8017d824d7ab2e3a0823584e0cfc505f805d25854"
+    },
+    {
+      "id": "math-constrained-optimization",
+      "path": "references/mathematics/math-constrained-optimization.md",
+      "sha256": "d4fa47053ba25ea93d51a257a9d972c1021d909e26f0240c7e8e5888aed0e5f4"
+    },
+    {
+      "id": "math-factorization-conditioning",
+      "path": "references/mathematics/math-factorization-conditioning.md",
+      "sha256": "5b2948e0d19b324f914f17936f32589e996225dd9ef4592c26569cf2c813474d"
+    },
+    {
+      "id": "math-gradient-optimizers",
+      "path": "references/mathematics/math-gradient-optimizers.md",
+      "sha256": "e608d09897dc3d8c147b80faf9e73d39c5dbb7bca07927cb395aa1fbb1147a3e"
+    },
+    {
+      "id": "math-graphs",
+      "path": "references/mathematics/math-graphs.md",
+      "sha256": "c3f4e1b1cd3de4783bfb67792580af68ff3fdf880b2a115abf7d756b738ba571"
+    },
+    {
+      "id": "math-information-theory",
+      "path": "references/mathematics/math-information-theory.md",
+      "sha256": "1f859bf247acc5e4e5db2efdf9d02a942c3fd91601d33b375962a2b5a82cde53"
+    },
+    {
+      "id": "math-linear-maps",
+      "path": "references/mathematics/math-linear-maps.md",
+      "sha256": "148172065be1bdbf9c0e35baaecaa1edda3565cfeb51ed24c1f82dc830b65242"
+    },
+    {
+      "id": "math-projections",
+      "path": "references/mathematics/math-projections.md",
+      "sha256": "d4107798606b4af97fff7ba82de853eb75e2479a79ed17163bd7063a956dd8ed"
+    },
+    {
+      "id": "math-stable-numerics",
+      "path": "references/mathematics/math-stable-numerics.md",
+      "sha256": "cbac3c2b432dc183590ac48ec8ccca55c208868f012981db9ab0806071ee5a3a"
+    },
+    {
+      "id": "math-svd-pca",
+      "path": "references/mathematics/math-svd-pca.md",
+      "sha256": "a421ffec7f305935b4e4683e3f2eb305254f2954b5361f71cae42b266b450a67"
+    },
+    {
+      "id": "ml-anomaly-detection",
+      "path": "references/machine-learning/ml-anomaly-detection.md",
+      "sha256": "3dc783cae0ac20c33452422aea839ea73f6612b1d58d891aedb3aeab0f8687d2"
+    },
+    {
+      "id": "ml-bagging",
+      "path": "references/machine-learning/ml-bagging.md",
+      "sha256": "c21b474a8823db0bea4df124fc92f7fd0b8d13199566a51b0d931176edf0291e"
+    },
+    {
+      "id": "ml-classification-metrics",
+      "path": "references/machine-learning/ml-classification-metrics.md",
+      "sha256": "97ebdedec20c4c3ec514a5937b94862a028b3cbdac22f3a52e8091828f9eecc3"
+    },
+    {
+      "id": "ml-clustering",
+      "path": "references/machine-learning/ml-clustering.md",
+      "sha256": "9eaa234e4afd87ec48f8ae3efccc8f51c6faf0b135bfc7bac8aa60a24b49567a"
+    },
+    {
+      "id": "ml-cross-validation",
+      "path": "references/machine-learning/ml-cross-validation.md",
+      "sha256": "555dfc07b53c29db1c97e24067a24d9999191c7752d5710e5b6936eb909ed632"
+    },
+    {
+      "id": "ml-decision-trees",
+      "path": "references/machine-learning/ml-decision-trees.md",
+      "sha256": "026cf7f166984c9b9db32aa83b26672f77d5794c12b2a0c5c70c7110eab24c30"
+    },
+    {
+      "id": "ml-feature-engineering",
+      "path": "references/data-science/ml-feature-engineering.md",
+      "sha256": "2a25880d6fb017b4a5a3bac8330a89642325ca762d9ddc85efa0cd935015b017"
+    },
+    {
+      "id": "ml-gradient-boosting",
+      "path": "references/machine-learning/ml-gradient-boosting.md",
+      "sha256": "cdebfa138a2caed255d1e90cb54b25a47a7556965691dac188e769bea7eb7864"
+    },
+    {
+      "id": "ml-imbalance-calibration",
+      "path": "references/machine-learning/ml-imbalance-calibration.md",
+      "sha256": "669ff401fa2ad92b626c5658a9038518ac08763cafd8c56d9f9a0037d92b646d"
+    },
+    {
+      "id": "ml-leakage-pipelines",
+      "path": "references/data-science/ml-leakage-pipelines.md",
+      "sha256": "effd1ae6866692489ed5082961b2b244bab6c3fdbbac560ad130c77478eb2b42"
+    },
+    {
+      "id": "ml-learning-foundations",
+      "path": "references/machine-learning/ml-learning-foundations.md",
+      "sha256": "148b42d65d2af27abe1d19ee9ee2892b64b94a4f10cdb84773dd4f51a62d4a44"
+    },
+    {
+      "id": "ml-linear-logistic",
+      "path": "references/machine-learning/ml-linear-logistic.md",
+      "sha256": "50ea2769826f1a86f5cdaec7d93cabbceaf79e2623844e378a8b249dc68efe27"
+    },
+    {
+      "id": "ml-naive-bayes",
+      "path": "references/machine-learning/ml-naive-bayes.md",
+      "sha256": "40a98824131afd5bb0560844359c0aae0386482f527597fde6c2788c50dfa519"
+    },
+    {
+      "id": "ml-nearest-neighbors",
+      "path": "references/machine-learning/ml-nearest-neighbors.md",
+      "sha256": "66fb4698d6011bfa1f0bdd70e454f636ec21ab344a19e0bf30c5dfd57261c59d"
+    },
+    {
+      "id": "ml-pca-workflow",
+      "path": "references/machine-learning/ml-pca-workflow.md",
+      "sha256": "b9c4288e9275016b3d15038f08421cceee99b64532484d5534c2e9bdd5670832"
+    },
+    {
+      "id": "ml-preprocessing-missing",
+      "path": "references/data-science/ml-preprocessing-missing.md",
+      "sha256": "28f33d8a9dfc570b467b4fafc11e8e1ef892509bfc791ee3786ff0681e3244f4"
+    },
+    {
+      "id": "ml-random-forest",
+      "path": "references/machine-learning/ml-random-forest.md",
+      "sha256": "3b9395d6eda829566f8366ccb40db0d22f1c80a10ecd5e16b655a21cc066ff7d"
+    },
+    {
+      "id": "ml-regression-metrics",
+      "path": "references/machine-learning/ml-regression-metrics.md",
+      "sha256": "26acd388252b31c6098afd827129e0f82e60fe806b15a1b1d82ec5dc797daae7"
+    },
+    {
+      "id": "ml-svm-kernels",
+      "path": "references/machine-learning/ml-svm-kernels.md",
+      "sha256": "e6daec58d77f28c2c537d6225083b5f614126ecd650a0751fe7df51b0b569be5"
+    },
+    {
+      "id": "nlp-classification-ner",
+      "path": "references/nlp/nlp-classification-ner.md",
+      "sha256": "2f723b246483f256c7e9e53a69233e5c54692410c4b21f794aeaaf9c1ae9c299"
+    },
+    {
+      "id": "nlp-embeddings-similarity",
+      "path": "references/nlp/nlp-embeddings-similarity.md",
+      "sha256": "b8ae3452efd77773b29b8e246a7104886e2470193ce2777f0a741d1c3583df93"
+    },
+    {
+      "id": "nlp-evaluation-leakage",
+      "path": "references/nlp/nlp-evaluation-leakage.md",
+      "sha256": "71109cd2e05faf1840d75ef7f68bfe6d5437fda142cdffa0ca49544813c8489b"
+    },
+    {
+      "id": "nlp-generation-retrieval",
+      "path": "references/nlp/nlp-generation-retrieval.md",
+      "sha256": "e19ea4343a8d29675ee2f538749110e87f9c00ae9cac5dab2487d123273649f1"
+    },
+    {
+      "id": "nlp-pretrained-transformers",
+      "path": "references/nlp/nlp-pretrained-transformers.md",
+      "sha256": "b08d2937b5ab3bfa355b425c0b2dba1f5cbd1bd74405cc3d936aa96a17664d75"
+    },
+    {
+      "id": "nlp-sequence-modeling",
+      "path": "references/nlp/nlp-sequence-modeling.md",
+      "sha256": "a1e159b2efd994c134241b38d17711806d791144c06bac24a0fa4e73a4d2e0c5"
+    },
+    {
+      "id": "nlp-text-foundations",
+      "path": "references/nlp/nlp-text-foundations.md",
+      "sha256": "06fbad573c4ac4f66b7eb827db85899226c404616dc6e40aa9617f03a92de2ce"
+    },
+    {
+      "id": "nlp-vietnamese-processing",
+      "path": "references/nlp/nlp-vietnamese-processing.md",
+      "sha256": "ea63ed718969f0c129e3b6e4e93ac92c4a9ee63ec9f87e30a313e9c6304f93b1"
+    },
+    {
+      "id": "rl-continuous-control",
+      "path": "references/reinforcement-learning/rl-continuous-control.md",
+      "sha256": "9edd6836450185a181f0ee3bff1c63d3b3b438022c4b6061e023264396dd66b0"
+    },
+    {
+      "id": "rl-dqn-variants",
+      "path": "references/reinforcement-learning/rl-dqn-variants.md",
+      "sha256": "d8a8eb7e7d66caa9ed4f94755243e97659b38191924bfdec69158085cf401406"
+    },
+    {
+      "id": "rl-dynamic-programming-bandits",
+      "path": "references/reinforcement-learning/rl-dynamic-programming-bandits.md",
+      "sha256": "23b43a4976ba42419b720aa5cb8f279778110b72fee6fa620c636366455509f0"
+    },
+    {
+      "id": "rl-environments-reproducibility",
+      "path": "references/reinforcement-learning/rl-environments-reproducibility.md",
+      "sha256": "89c867a7ce81b51f9780d48fe3f98594d6cc5edfffcfeee3fc792d3dc026d724"
+    },
+    {
+      "id": "rl-mdp-bellman",
+      "path": "references/reinforcement-learning/rl-mdp-bellman.md",
+      "sha256": "60622ae42e7683d341a1f8097f8c68263987def2c357e45f663a3b44a7840f80"
+    },
+    {
+      "id": "rl-monte-carlo-td",
+      "path": "references/reinforcement-learning/rl-monte-carlo-td.md",
+      "sha256": "3b8b415f4262b35c432ed1189650ad030da9a6c7026c3b6e5f34960f4dd4f922"
+    },
+    {
+      "id": "rl-policy-gradients-ppo",
+      "path": "references/reinforcement-learning/rl-policy-gradients-ppo.md",
+      "sha256": "197a914834adab72d034ecf690a7b93805e285c1b68531cab8d9057f5b5610e5"
+    },
+    {
+      "id": "rl-ppo-dqn",
+      "path": "references/reinforcement-learning/rl-ppo-dqn.md",
+      "sha256": "eda71145aec59d08230c383ec4df1b519d5d3bef9d4e33df51dd13bbb444b5cc"
+    },
+    {
+      "id": "rl-reward-advanced",
+      "path": "references/reinforcement-learning/rl-reward-advanced.md",
+      "sha256": "c13dcf6a9187e86e1b697db3c5cbd9719fa5c7d2ba1ee52552704e899a8e976c"
+    },
+    {
+      "id": "stats-bayesian",
+      "path": "references/probability-statistics/stats-bayesian.md",
+      "sha256": "7cfcc6672d0130fa529abd4e649f3a82ccd5205c16a41fcbb7c31b42b5665944"
+    },
+    {
+      "id": "stats-continuous-distributions",
+      "path": "references/probability-statistics/stats-continuous-distributions.md",
+      "sha256": "43b9ec80789036a6517ffbbe6700f6d3fc9a0efe876bc67f56b04bada83fe80a"
+    },
+    {
+      "id": "stats-descriptive",
+      "path": "references/probability-statistics/stats-descriptive.md",
+      "sha256": "85cc64c799cb6ea60e364dde0a47f45b52406e598bb65becb4ff534785d6a903"
+    },
+    {
+      "id": "stats-discrete-distributions",
+      "path": "references/probability-statistics/stats-discrete-distributions.md",
+      "sha256": "a8604e473828f78cb955cd8c15cac72ce5b5549dd6fb2ad2db8fe540e03a9542"
+    },
+    {
+      "id": "stats-estimation",
+      "path": "references/probability-statistics/stats-estimation.md",
+      "sha256": "00f87cc6fa01ca8585303ec23da41e9eabdcb00fa3346ef3a1c43fb18b64b974"
+    },
+    {
+      "id": "stats-experiments",
+      "path": "references/probability-statistics/stats-experiments.md",
+      "sha256": "2c9c846b86766011ac180dfbdd3087da4d8c3d15ef0649b8018c846ce503a154"
+    },
+    {
+      "id": "stats-hypothesis-tests",
+      "path": "references/probability-statistics/stats-hypothesis-tests.md",
+      "sha256": "067d54bb740820d7d6115eb17cc2dcf8a07d5e96dc4c0480a1e110868df6a88d"
+    },
+    {
+      "id": "stats-monte-carlo",
+      "path": "references/probability-statistics/stats-monte-carlo.md",
+      "sha256": "69308fe7fd8d453ba8b7b40e464a868ddf2594a077ebfdde3835f430e0bf5949"
+    },
+    {
+      "id": "stats-probability",
+      "path": "references/probability-statistics/stats-probability.md",
+      "sha256": "fbaaffe2bc2f4a629ab35a9a1b1dd7250125150cdd87df3695f031d30589bc52"
+    },
+    {
+      "id": "stats-regression",
+      "path": "references/probability-statistics/stats-regression.md",
+      "sha256": "46841cc1c865fa16979a745180e410c091c16432786a2e31e95dd8f41a144589"
+    },
+    {
+      "id": "ts-advanced-probabilistic",
+      "path": "references/time-series/ts-advanced-probabilistic.md",
+      "sha256": "9cd1f490ceff0c0322e52c64225f833a2aecad6d9a01f3d3f939741aeb1db9fb"
+    },
+    {
+      "id": "ts-arima-state-space",
+      "path": "references/time-series/ts-arima-state-space.md",
+      "sha256": "50e5cac8c87f645b23bf8a1584c60311ede5ecfefb8c61cd53210bf755571ed8"
+    },
+    {
+      "id": "ts-dl-forecasting",
+      "path": "references/time-series/ts-dl-forecasting.md",
+      "sha256": "e57eee46782665047bbbe2c1bca09d8b2aa13004e34ef1d1dbe4ca55d5cfd37d"
+    },
+    {
+      "id": "ts-exponential-smoothing",
+      "path": "references/time-series/ts-exponential-smoothing.md",
+      "sha256": "f28fa5ea449852ffe4df7339f49595c62d9345731764d7835cafb3196d601f86"
+    },
+    {
+      "id": "ts-forecast-evaluation",
+      "path": "references/time-series/ts-forecast-evaluation.md",
+      "sha256": "a410ee6fdb717e073820e4b3fb873a4f4454dcceaa76428acb3071db26e373d7"
+    },
+    {
+      "id": "ts-foundations-stationarity",
+      "path": "references/time-series/ts-foundations-stationarity.md",
+      "sha256": "af4641d2b0593d2131288b24250e35009bcc9a03b14b7bf4c0c4db5767f248ab"
+    },
+    {
+      "id": "ts-ml-forecasting",
+      "path": "references/time-series/ts-ml-forecasting.md",
+      "sha256": "2b71cf497612906c2d962cb03801f20d97a7adc2ee279e5ae7647da7b710ef2f"
+    },
+    {
+      "id": "ts-temporal-validation",
+      "path": "references/time-series/ts-temporal-validation.md",
+      "sha256": "1b23e3a367d5e1eca769c0ad2d45615bc992c81b84c6d6ae80088c6ce8d17412"
+    }
+  ],
+  "baseline_digests": {
+    "skills/agentix-knowledge/catalog.json": "a2d92aba7785721662b1bc73093fa879830ab92bc6487868a02b4bba113410e2"
+  },
+  "workspace_file_sha256": {
+    "skills/agentix-knowledge/taxonomy.json": "fb8586b927d0f39f3092a098e471ddd2c386a72fc4456e3c7fe10d375ee089d9",
+    "skills/agentix-knowledge/schemas/knowledge.schema.json": "59c3993cea2638ebd0830e5f8ce14f87c7f0e5e2123f10de6a6ef9cc2ab17fe1",
+    "skills/agentix-knowledge/templates/knowledge-entry.md": "3b07e8f7c7b4e20b223e159f442d12db0ed2ae9cd44a4b8c03b2146ce78755f0",
+    "skills/agentix-knowledge/scripts/common.py": "095bc98209e7e065dae62045b13b175b2a003ab92a17fbbec603d7fd4540b650",
+    "skills/agentix-knowledge/scripts/search.py": "103c9660993275e6ed590843517cc026b135bddf0b48918324452a536575edf2"
+  }
+}

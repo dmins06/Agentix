@@ -6,10 +6,17 @@ Read the [coverage tracker](COVERAGE.md) for intended domains and gaps, the [ent
 
 | Domain | Entry | Status | Versions |
 | --- | --- | --- | --- |
+| llm-agents | [AI Agent foundations and architecture patterns: ReAct, plan-and-execute, router and state machines](references/llm-agents/agent-foundations-patterns.md) | verified | python=3.13.15 |
+| llm-agents | [Agent memory architectures: working, episodic, semantic, procedural, provenance and poisoning](references/llm-agents/agent-memory-architectures.md) | verified | python=3.13.15 |
+| llm-agents | [Multi-agent coordination, handoffs, overhead and agent framework survey](references/llm-agents/agent-multi-agent-frameworks.md) | verified | python=3.13.15 |
+| llm-agents | [Agent reliability: step/token/cost budgets, retries, checkpoint resume and approval gates](references/llm-agents/agent-reliability-controls.md) | verified | python=3.13.15 |
+| anomaly-detection | [Anomaly detection: Isolation Forest, LOF, Mahalanobis distance, and rare-event evaluation](references/anomaly-detection/anomaly-detection-advanced.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0 |
 | big-data | [Apache Kafka: partitions, consumer groups, offsets, lag and delivery semantics](references/big-data/bd-apache-kafka.md) | verified | python=3.13.15 |
 | big-data | [Apache Spark: execution model, Catalyst, AQE, shuffles, partitioning and Structured Streaming](references/big-data/bd-apache-spark.md) | verified | python=3.13.15 |
 | big-data | [Big data foundations, data skew and Hadoop ecosystem architecture](references/big-data/bd-foundations-hadoop.md) | verified | python=3.13.15 |
 | big-data | [Stateful stream processing and Apache Flink: event time, watermarks, windows and checkpoints](references/big-data/bd-stream-processing-flink.md) | verified | python=3.13.15 |
+| bioinformatics | [Bioinformatics and omics ML: sequences, k-mers, batch effects, and FDR control](references/bioinformatics/bioinformatics-omics-ml.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| causal-inference | [Causal inference: potential outcomes, DAGs, IPW, and difference-in-differences](references/causal-inference/causal-inference-methods.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0 |
 | cloud-computing | [Cloud data architecture review dimensions](references/cloud-computing/cloud-architecture-review.md) | verified | google-cloud-framework=accessed-2026-12-20 |
 | cloud-computing | [AWS data engineering services: S3, Glue, Athena, Redshift, EMR, Kinesis and IAM](references/cloud-computing/cloud-aws-data-engineering.md) | verified | python=3.13.15 |
 | cloud-computing | [Containers, Docker best practices, Kubernetes workloads and serverless compute](references/cloud-computing/cloud-containers-kubernetes.md) | verified | python=3.13.15; pyyaml=6.0.3 |
@@ -18,6 +25,8 @@ Read the [coverage tracker](COVERAGE.md) for intended domains and gaps, the [ent
 | cloud-computing | [Google Cloud and Microsoft Azure data engineering ecosystems](references/cloud-computing/cloud-gcp-azure-data.md) | verified | python=3.13.15 |
 | cloud-computing | [Infrastructure as Code: Terraform state, locking, modules, drift and CloudFormation](references/cloud-computing/cloud-iac-terraform.md) | verified | python=3.13.15 |
 | cloud-computing | [Data platform security, IAM least privilege, encryption and FinOps cost optimization](references/cloud-computing/cloud-security-finops.md) | verified | python=3.13.15 |
+| llm-agents | [Context compression, conversation compaction and FlowMap project context recovery](references/llm-agents/context-compression-recovery.md) | verified | python=3.13.15 |
+| llm-agents | [Context engineering, progressive disclosure, Lost-in-the-Middle and context budgeting](references/llm-agents/context-engineering-assembly.md) | verified | python=3.13.15 |
 | computer-vision | [Image augmentation, geometric transforms and camera geometry](references/computer-vision/cv-augmentation-geometry.md) | verified | numpy=2.5.1; python=3.13.15; scipy=1.18.0 |
 | computer-vision | [Image classification architectures: CNN families and Vision Transformers](references/computer-vision/cv-classification-architectures.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
 | computer-vision | [COCO object detection evaluation metrics](references/computer-vision/cv-coco-metrics.md) | verified | cocoapi=master-accessed-2026-12-20 |
@@ -56,11 +65,34 @@ Read the [coverage tracker](COVERAGE.md) for intended domains and gaps, the [ent
 | deep-learning | [Training diagnostics and numerical debugging](references/deep-learning/dl-training-diagnostics.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
 | deep-learning | [Dataset, DataLoader and training loops](references/deep-learning/dl-training-loops.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
 | deep-learning | [Transformer architecture and sequence masks](references/deep-learning/dl-transformer.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128; scipy=1.18.0 |
+| data-science | [Business analytics and uplift modeling: RFM, cohorts, CATE learners, and cost thresholds](references/data-science/ds-business-analytics-uplift.md) | verified | numpy=2.5.1; pandas=3.0.3; python=3.13.15; scikit-learn=1.9.0 |
 | big-data | [Distributed coordination, Raft consensus, leases, fencing tokens and logical clocks](references/big-data/ds-coordination-consensus.md) | verified | python=3.13.15 |
 | big-data | [Distributed transactions: 2PC limitations, Saga compensation and Transactional Outbox](references/big-data/ds-distributed-transactions.md) | verified | python=3.13.15; sqlite=3.50.4 |
 | big-data | [Event-driven architecture: queues, pub-sub, Event Sourcing, CQRS and schema compatibility](references/big-data/ds-event-driven-architecture.md) | verified | python=3.13.15 |
 | big-data | [Distributed systems consistency, replication, quorums, CAP and PACELC](references/big-data/ds-foundations-consistency.md) | verified | python=3.13.15 |
 | big-data | [Distributed resilience: timeouts, backoff with jitter, circuit breakers, bulkheads and DR](references/big-data/ds-resilience-patterns.md) | verified | python=3.13.15 |
+| edge-computing | [Edge computing and federated learning: IoT telemetry, FedAvg, and non-IID drift](references/edge-computing/edge-computing-federated-iot.md) | verified | numpy=2.5.1; python=3.13.15 |
+| generative-ai | [Diffusion models: noise schedules, DDPM, DDIM, Latent Diffusion and CFG](references/generative-ai/genai-diffusion.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| generative-ai | [Generative modeling foundations, Autoencoders and Variational Autoencoders](references/generative-ai/genai-foundations-vae.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| generative-ai | [Generative Adversarial Networks: minimax game, WGAN-GP, instability and mode collapse](references/generative-ai/genai-gans.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| generative-ai | [Multimodal generative AI: vision-language alignment, conditioning and evaluation](references/generative-ai/genai-multimodal.md) | verified | numpy=2.5.1; python=3.13.15 |
+| geospatial-data-science | [Geospatial data science: CRS, GeoJSON, Haversine distance, Moran's I, and spatial CV](references/geospatial-data-science/geospatial-crs-spatial-analysis.md) | verified | numpy=2.5.1; python=3.13.15; scipy=1.18.0 |
+| graph-neural-networks | [Graph neural networks: message passing, GCN, GAT, and GraphSAGE](references/graph-neural-networks/gnn-message-passing.md) | verified | numpy=2.5.1; python=3.13.15 |
+| graph-machine-learning | [Graph machine learning foundations: spectral operators, centrality, and link prediction](references/graph-machine-learning/graph-ml-foundations.md) | verified | numpy=2.5.1; python=3.13.15; scipy=1.18.0 |
+| high-performance-computing | [CPU vs. GPU architecture, Roofline model, and parallel scaling laws](references/high-performance-computing/hpc-cpu-gpu-architecture.md) | verified | numpy=2.5.1; python=3.13.15 |
+| high-performance-computing | [CUDA execution hierarchy, memory spaces, and asynchronous transfers](references/high-performance-computing/hpc-cuda-execution-memory.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128 |
+| high-performance-computing | [Distributed training, collective communication, and ZeRO/FSDP sharding](references/high-performance-computing/hpc-distributed-training.md) | verified | numpy=2.5.1; python=3.13.15 |
+| high-performance-computing | [GPU memory management, mixed precision, and PyTorch profiling](references/high-performance-computing/hpc-gpu-memory-profiling.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128 |
+| high-performance-computing | [Python parallelism, GIL trade-offs, vectorization, and memory layout](references/high-performance-computing/hpc-python-parallelism.md) | verified | numpy=2.5.1; python=3.13.15 |
+| llm-agents | [LLM architecture: causal GQA/MQA, RMSNorm, RoPE, ALiBi and Mixture of Experts](references/llm-agents/llm-architecture-scaling.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| llm-agents | [Dense embeddings, similarity metrics and Approximate Nearest Neighbor indexes (HNSW, IVF, PQ)](references/llm-agents/llm-embeddings-ann.md) | verified | numpy=2.5.1; python=3.13.15 |
+| llm-agents | [LLM inference: prefill, KV cache, sampling, structured output and model selection](references/llm-agents/llm-inference-selection.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| llm-agents | [Lexical search (BM25), hybrid retrieval, Reciprocal Rank Fusion and MMR](references/llm-agents/llm-lexical-hybrid-retrieval.md) | verified | numpy=2.5.1; python=3.13.15 |
+| llm-agents | [Fine-tuning and PEFT: SFT, LoRA, QLoRA, adapter merging and versioning](references/llm-agents/llm-peft-lora.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| llm-agents | [Quantization (FP16, BF16, INT8, INT4/NF4) and conservative GPU VRAM budgeting](references/llm-agents/llm-quantization-memory.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| llm-agents | [LLM tokenization: BPE, WordPiece, Unigram, chat templates and Vietnamese token inflation](references/llm-agents/llm-tokenization.md) | verified | python=3.13.15 |
+| llm-agents | [LLM training, SFT, preference learning, RLHF, RLAIF and DPO](references/llm-agents/llm-training-alignment.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
+| mlops | [LLMOps observability, prompt versioning, model routing, and semantic caching](references/mlops/llmops-observability-routing.md) | verified | numpy=2.5.1; python=3.13.15 |
 | mathematics | [Calculus, chain rule and backpropagation](references/mathematics/math-calculus-backprop.md) | verified | numpy=2.5.1 |
 | mathematics | [Convex objectives, Newton steps and constrained optimization](references/mathematics/math-constrained-optimization.md) | verified | numpy=2.5.1 |
 | mathematics | [QR, Cholesky and numerical conditioning](references/mathematics/math-factorization-conditioning.md) | verified | numpy=2.5.1 |
@@ -71,6 +103,8 @@ Read the [coverage tracker](COVERAGE.md) for intended domains and gaps, the [ent
 | mathematics | [Norms, orthogonal projections and least squares](references/mathematics/math-projections.md) | verified | numpy=2.5.1 |
 | mathematics | [Floating-point precision, stable softmax and numerical differentiation](references/mathematics/math-stable-numerics.md) | verified | numpy=2.5.1; scipy=1.18.0 |
 | mathematics | [Eigenvectors, SVD and principal component analysis](references/mathematics/math-svd-pca.md) | verified | numpy=2.5.1 |
+| llm-agents | [MCP integration patterns, permission boundaries and MCP security](references/llm-agents/mcp-integration-security.md) | verified | python=3.13.15 |
+| llm-agents | [Tool calling and Model Context Protocol (MCP): JSON-RPC, capabilities and transports](references/llm-agents/mcp-tool-calling-protocol.md) | verified | python=3.13.15 |
 | machine-learning | [Anomaly detection and novelty scoring](references/machine-learning/ml-anomaly-detection.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
 | machine-learning | [Bagging and ensemble variance reduction](references/machine-learning/ml-bagging.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
 | machine-learning | [Classification metrics and decision thresholds](references/machine-learning/ml-classification-metrics.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
@@ -90,6 +124,14 @@ Read the [coverage tracker](COVERAGE.md) for intended domains and gaps, the [ent
 | machine-learning | [Random Forest training and evaluation](references/machine-learning/ml-random-forest.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
 | machine-learning | [Regression metrics and residual diagnostics](references/machine-learning/ml-regression-metrics.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
 | machine-learning | [Support Vector Machines and kernel methods](references/machine-learning/ml-svm-kernels.md) | verified | numpy=2.5.1; python=3.13.15; scikit-learn=1.9.0; scipy=1.18.0 |
+| mlops | [ML deployment strategies, probes, autoscaling, and safe rollbacks](references/mlops/mlops-deployment-strategies.md) | verified | numpy=2.5.1; python=3.13.15 |
+| mlops | [Data, concept, and prediction drift monitoring metrics and retraining triggers](references/mlops/mlops-drift-monitoring.md) | verified | numpy=2.5.1; python=3.13.15; scipy=1.18.0 |
+| mlops | [Experiment tracking, dataset and model versioning, registries, and model cards](references/mlops/mlops-experiment-versioning.md) | verified | python=3.13.15 |
+| mlops | [Feature stores, offline-online consistency, and point-in-time joins](references/mlops/mlops-feature-stores.md) | verified | pandas=3.0.3; python=3.13.15 |
+| mlops | [MLOps lifecycle, CI/CD/CT, training-serving skew, and model governance](references/mlops/mlops-lifecycle-governance.md) | verified | numpy=2.5.1; python=3.13.15 |
+| mlops | [Model serving patterns, API validation, dynamic batching, and inference servers](references/mlops/mlops-model-serving.md) | verified | fastapi=0.165.0; numpy=2.5.1; pydantic=2.13.4; python=3.13.15 |
+| mlops | [ML production reliability: SLOs, error budgets, resilience patterns, and log redaction](references/mlops/mlops-production-reliability.md) | verified | numpy=2.5.1; python=3.13.15 |
+| multimodal-ai | [Multimodal AI: fusion strategies, contrastive InfoNCE alignment, and missing modalities](references/multimodal-ai/multimodal-alignment-fusion.md) | verified | numpy=2.5.1; python=3.13.15 |
 | nlp | [Text classification, sentiment analysis, NER and information extraction](references/nlp/nlp-classification-ner.md) | verified | python=3.13.15; scikit-learn=1.9.0 |
 | nlp | [Word embeddings, contextual representations and cosine similarity](references/nlp/nlp-embeddings-similarity.md) | verified | numpy=2.5.1; python=3.13.15 |
 | nlp | [NLP evaluation metrics: F1, perplexity, BLEU, ROUGE, BERTScore and leakage](references/nlp/nlp-evaluation-leakage.md) | verified | numpy=2.5.1; python=3.13.15 |
@@ -98,6 +140,21 @@ Read the [coverage tracker](COVERAGE.md) for intended domains and gaps, the [ent
 | nlp | [NLP sequence modeling: seq2seq, teacher forcing and attention masks](references/nlp/nlp-sequence-modeling.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
 | nlp | [NLP text preprocessing, tokenization, Bag of Words and TF-IDF](references/nlp/nlp-text-foundations.md) | verified | python=3.13.15; scikit-learn=1.9.0 |
 | nlp | [Vietnamese NLP: Unicode normalization, word segmentation and PhoBERT](references/nlp/nlp-vietnamese-processing.md) | verified | python=3.13.15; scikit-learn=1.9.0 |
+| model-optimization | [Model compression and neural network pruning](references/model-optimization/opt-compression-pruning.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128 |
+| model-optimization | [Edge AI deployment constraints and sizing](references/model-optimization/opt-edge-ai-deployment.md) | verified | numpy=2.5.1; python=3.13.15 |
+| model-optimization | [Inference graph optimization and compilation](references/model-optimization/opt-inference-compilation.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128 |
+| model-optimization | [Knowledge distillation and teacher-student training](references/model-optimization/opt-knowledge-distillation.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128 |
+| model-optimization | [Quantization, scaling schemes, and calibration](references/model-optimization/opt-quantization-calibration.md) | verified | numpy=2.5.1; python=3.13.15; pytorch=2.9.1+cu128 |
+| operations-research | [Operations research: linear programming, duality, assignment, and routing heuristics](references/operations-research/or-linear-integer-routing.md) | verified | numpy=2.5.1; python=3.13.15; scipy=1.18.0 |
+| llm-agents | [Advanced RAG patterns and vector database selection (FAISS, pgvector, Qdrant, Milvus)](references/llm-agents/rag-advanced-vectordb.md) | verified | python=3.13.15 |
+| llm-agents | [RAG architecture and chunking strategies: structure-aware, hierarchical and metadata](references/llm-agents/rag-architecture-chunking.md) | verified | python=3.13.15 |
+| llm-agents | [RAG evaluation, nDCG, faithfulness, citation grounding and judge limitations](references/llm-agents/rag-evaluation-grounding.md) | verified | python=3.13.15 |
+| recommender-systems | [Recommender systems: collaborative filtering, matrix factorization, and ranking metrics](references/recommender-systems/recsys-collaborative-ranking.md) | verified | numpy=2.5.1; python=3.13.15 |
+| research | [Experimental design, ablations, benchmarks and fair evaluation](references/research/research-experimental-design.md) | verified | numpy=2.5.1; scikit-learn=1.9.0 |
+| research | [Research methodology, validity threats and reproducibility](references/research/research-methodology-reproducibility.md) | verified | numpy=2.5.1; python=3.13.15 |
+| research | [Numerical quadrature, splines, optimization and ODE solvers](references/research/research-numerical-integration-odes.md) | verified | numpy=2.5.1; scipy=1.18.0 |
+| research | [Scientific computing arrays, sparse matrices and conditioning](references/research/research-scientific-computing-arrays.md) | verified | numpy=2.5.1; pandas=3.0.3; scipy=1.18.0 |
+| research | [Statistical evaluation, effect sizes and multiple testing](references/research/research-statistical-evaluation.md) | verified | numpy=2.5.1; scipy=1.18.0 |
 | reinforcement-learning | [Continuous control RL: DDPG, TD3, SAC and algorithm selection](references/reinforcement-learning/rl-continuous-control.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
 | reinforcement-learning | [Deep Q-Networks: replay buffers, target networks, Double and Dueling DQN](references/reinforcement-learning/rl-dqn-variants.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
 | reinforcement-learning | [Multi-armed bandits, exploration and dynamic programming](references/reinforcement-learning/rl-dynamic-programming-bandits.md) | verified | numpy=2.5.1; python=3.13.15 |
@@ -107,6 +164,14 @@ Read the [coverage tracker](COVERAGE.md) for intended domains and gaps, the [ent
 | reinforcement-learning | [Policy gradients, Actor-Critic, GAE and clipped surrogate objectives](references/reinforcement-learning/rl-policy-gradients-ppo.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
 | reinforcement-learning | [PPO and DQN algorithm selection](references/reinforcement-learning/rl-ppo-dqn.md) | verified | Conceptual; no software compatibility claim |
 | reinforcement-learning | [Reward design, unstable rewards, offline, model-based and safe RL](references/reinforcement-learning/rl-reward-advanced.md) | verified | numpy=2.5.1; python=3.13.15 |
+| robotics | [Robotics: state estimation, Kalman filtering, PID control, and safety limits](references/robotics/robotics-state-estimation-control.md) | verified | numpy=2.5.1; python=3.13.15 |
+| responsible-ai | [Agent evaluation methodology: task correctness, tool accuracy, trials and judge bias](references/responsible-ai/safety-agent-evaluation.md) | verified | numpy=2.5.1; python=3.13.15 |
+| responsible-ai | [Hallucination mitigation, abstention and prompt injection defense in depth](references/responsible-ai/safety-hallucination-injection.md) | verified | python=3.13.15 |
+| responsible-ai | [Agent security, secret redaction, sandboxing and Responsible AI governance](references/responsible-ai/safety-security-responsible-ai.md) | verified | python=3.13.15 |
+| troubleshooting | [Debugging ML and data pipelines: triage loop, silent bugs, bisect, and tracebacks](references/troubleshooting/se-debugging-ml-data-pipelines.md) | verified | numpy=2.5.1; python=3.13.15 |
+| devops | [Git, CI/CD, and reproducible builds: commits, PR gates, lockfiles, and rollback](references/devops/se-git-cicd-reproducible-builds.md) | verified | python=3.13.15 |
+| programming | [Python data science packaging: pyproject.toml, typing, dataclasses, and modular design](references/programming/se-python-ds-packaging.md) | verified | python=3.13.15 |
+| testing | [Testing data and ML systems: pyramid, invariants, data contracts, and golden fixtures](references/testing/se-testing-data-ml-systems.md) | verified | numpy=2.5.1; python=3.13.15 |
 | probability-statistics | [Bayesian inference, conjugate updates and posterior decisions](references/probability-statistics/stats-bayesian.md) | verified | numpy=2.5.1; scipy=1.18.0 |
 | probability-statistics | [Continuous distributions and parameter conventions](references/probability-statistics/stats-continuous-distributions.md) | verified | numpy=2.5.1; scipy=1.18.0 |
 | probability-statistics | [Descriptive statistics, robust summaries and outliers](references/probability-statistics/stats-descriptive.md) | verified | numpy=2.5.1; scipy=1.18.0 |
@@ -117,6 +182,7 @@ Read the [coverage tracker](COVERAGE.md) for intended domains and gaps, the [ent
 | probability-statistics | [Monte Carlo estimation, random seeds and reproducibility](references/probability-statistics/stats-monte-carlo.md) | verified | numpy=2.5.1; scipy=1.18.0 |
 | probability-statistics | [Probability, Bayes theorem, moments and limit laws](references/probability-statistics/stats-probability.md) | verified | numpy=2.5.1 |
 | probability-statistics | [Linear regression assumptions, residuals and logistic regression](references/probability-statistics/stats-regression.md) | verified | numpy=2.5.1; scipy=1.18.0 |
+| survival-analysis | [Survival analysis: Kaplan-Meier, log-rank test, Cox hazards, and concordance index](references/survival-analysis/survival-kaplan-meier-cox.md) | verified | numpy=2.5.1; python=3.13.15; scipy=1.18.0; statsmodels=0.15.0 |
 | time-series | [Probabilistic time series, quantile loss, anomaly detection and concept drift](references/time-series/ts-advanced-probabilistic.md) | verified | numpy=2.5.1; python=3.13.15 |
 | time-series | [ARIMA, SARIMAX, VAR, state-space Kalman filtering and Prophet](references/time-series/ts-arima-state-space.md) | verified | numpy=2.5.1; python=3.13.15; statsmodels=0.15.0 |
 | time-series | [Deep learning for time series: LSTM, TCN, N-BEATS, TFT and patch models](references/time-series/ts-dl-forecasting.md) | verified | python=3.13.15; pytorch=2.9.1+cu128 |
@@ -125,3 +191,5 @@ Read the [coverage tracker](COVERAGE.md) for intended domains and gaps, the [ent
 | time-series | [Time series foundations: decomposition, stationarity, differencing, ACF and PACF](references/time-series/ts-foundations-stationarity.md) | verified | numpy=2.5.1; pandas=3.0.3; python=3.13.15; statsmodels=0.15.0 |
 | time-series | [Machine learning for time series: lags, rolling features and multi-step strategies](references/time-series/ts-ml-forecasting.md) | verified | numpy=2.5.1; pandas=3.0.3; python=3.13.15; scikit-learn=1.9.0 |
 | time-series | [Temporal validation and data leakage prevention](references/time-series/ts-temporal-validation.md) | verified | scikit-learn=1.6.1 |
+| data-visualization | [Data visualization principles, chart selection and integrity](references/data-visualization/viz-principles-chart-selection.md) | verified | matplotlib=3.11.1; numpy=2.5.1 |
+| data-visualization | [Matplotlib OO API, small multiples and dashboard trade-offs](references/data-visualization/viz-python-matplotlib-dashboards.md) | verified | matplotlib=3.11.1; numpy=2.5.1 |

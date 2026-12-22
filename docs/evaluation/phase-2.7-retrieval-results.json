@@ -1,0 +1,3401 @@
+{
+  "scope": "Phase 2.7 catalog-growth comparison (119 -> 145 entries); matcher unchanged. No agent-level experiment.",
+  "baseline_entries": 119,
+  "expanded_entries": 145,
+  "genai_agents_split_summary": {
+    "dev": {
+      "scenarios": 16,
+      "covered_scenarios": 16,
+      "coverage_gaps": 0,
+      "mean_recall_covered": 1.0,
+      "hit_at_1_covered": 1,
+      "mean_precision_at_k_covered": 0.35416666666666663,
+      "mean_precision_returned_covered_nonempty": 0.6875,
+      "precision_returned_denominator_queries": 16,
+      "gap_no_result_count": 0,
+      "false_positive_rate_unsupported": null,
+      "covered_no_result_count": 0,
+      "status_counts": {
+        "ok": 16
+      },
+      "median_scenario_latency_ms": 106.34537900000001,
+      "mean_context_bytes": 5974.875,
+      "mean_estimated_tokens": 1494.125,
+      "mrr_covered": 1.0,
+      "ndcg_at_k_covered": 1.0
+    },
+    "held-out": {
+      "scenarios": 16,
+      "covered_scenarios": 11,
+      "coverage_gaps": 5,
+      "mean_recall_covered": 0.9242424242424242,
+      "hit_at_1_covered": 1,
+      "mean_precision_at_k_covered": 0.3939393939393939,
+      "mean_precision_returned_covered_nonempty": 0.7272727272727273,
+      "precision_returned_denominator_queries": 11,
+      "gap_no_result_count": 5,
+      "false_positive_rate_unsupported": 0,
+      "covered_no_result_count": 0,
+      "status_counts": {
+        "no-results": 5,
+        "ok": 11
+      },
+      "median_scenario_latency_ms": 107.15912,
+      "mean_context_bytes": 4162.125,
+      "mean_estimated_tokens": 1041.0625,
+      "mrr_covered": 1.0,
+      "ndcg_at_k_covered": 0.9435007117958255
+    }
+  },
+  "reports": {
+    "baseline119_data_infra": {
+      "executed_at": "2026-12-22T06:07:23.808563+00:00",
+      "scope": "retrieval-only declared-query benchmark; no independent judgment, agent or task execution",
+      "judgment_policy": "Implementation-authored Phase 2.6 Data Infrastructure scenarios with explicit dev vs held-out splits and ambiguous/negative controls; not independent human labels.",
+      "python": "3.13.15",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.42",
+      "catalog_sha256": "a2d92aba7785721662b1bc73093fa879830ab92bc6487868a02b4bba113410e2",
+      "scenarios_sha256": "50d05fd10d063655c7b3bad6b3c7918e5233b76ba05f26dc41f75a5e8379cbe6",
+      "engine_sha256": {
+        "common.py": "095bc98209e7e065dae62045b13b175b2a003ab92a17fbbec603d7fd4540b650",
+        "search.py": "103c9660993275e6ed590843517cc026b135bddf0b48918324452a536575edf2"
+      },
+      "parameters": {
+        "repeats": 3,
+        "top_k": 3,
+        "budget_bytes": 8192,
+        "mode": "summary",
+        "format": "json"
+      },
+      "measurement_notes": [
+        "Latency includes catalog/schema reading, validation, ranking and serialization; excludes Python process startup.",
+        "Token estimate is ceil(rendered UTF-8 bytes/4), not a tokenizer measurement.",
+        "Precision@K uses K as denominator, including unfilled slots; precision_returned uses actual returned count.",
+        "Recall and hit@1 are undefined for empty relevance sets; gap behavior is reported separately.",
+        "Unsupported-query false-positive rate counts queries returning any entry divided by unsupported queries; it is not a document-level FPR.",
+        "Empty precision_returned ratios are undefined; its macro denominator is reported separately.",
+        "Budget exhaustion is reported separately from no-match; neither proves a coverage gap.",
+        "Queries are declared by the implementation agent; no independently judged held-out evaluation."
+      ],
+      "summary": {
+        "scenarios": 32,
+        "covered_scenarios": 27,
+        "coverage_gaps": 5,
+        "mean_recall_covered": 0.9753086419753086,
+        "hit_at_1_covered": 1,
+        "mean_precision_at_k_covered": 0.38271604938271603,
+        "mean_precision_returned_covered_nonempty": 0.7962962962962963,
+        "precision_returned_denominator_queries": 27,
+        "gap_no_result_count": 4,
+        "false_positive_rate_unsupported": 0.2,
+        "covered_no_result_count": 0,
+        "status_counts": {
+          "no-results": 4,
+          "ok": 28
+        },
+        "median_scenario_latency_ms": 88.562246,
+        "mean_context_bytes": 4818.53125,
+        "mean_estimated_tokens": 1205.09375,
+        "verified_entry_fraction": 1.0,
+        "task_correctness": null,
+        "agent_without_retrieval": null,
+        "agent_with_retrieval": null,
+        "token_savings": null,
+        "mrr_covered": 1.0,
+        "ndcg_at_k_covered": 0.9826193064436016
+      },
+      "results": [
+        {
+          "id": "de-etl-elt",
+          "split": "dev",
+          "query": "ETL vs ELT OLTP vs OLAP data contracts",
+          "relevant_ids": [
+            "de-foundations-architecture"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "de-foundations-architecture",
+            "cloud-cross-cloud-patterns"
+          ],
+          "latency_ms_median": 111.844574,
+          "latency_ms_min": 110.289318,
+          "latency_ms_max": 112.081757,
+          "context_bytes": 7425,
+          "estimated_tokens": 1857,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "de-retry-ingest",
+          "split": "dev",
+          "query": "retry-safe ingestion Change Data Capture dead-letter queue",
+          "relevant_ids": [
+            "de-ingestion-reliability",
+            "de-idempotent-etl"
+          ],
+          "precision_at_k": 0.6666666666666666,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "de-ingestion-reliability",
+            "de-idempotent-etl"
+          ],
+          "latency_ms_median": 109.753271,
+          "latency_ms_min": 107.43282,
+          "latency_ms_max": 113.383841,
+          "context_bytes": 6080,
+          "estimated_tokens": 1520,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "de-scd2",
+          "split": "dev",
+          "query": "Slowly Changing Dimensions SCD Type 2 schema evolution",
+          "relevant_ids": [
+            "de-transformation-scd"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "de-transformation-scd"
+          ],
+          "latency_ms_median": 102.629554,
+          "latency_ms_min": 99.679447,
+          "latency_ms_max": 108.662908,
+          "context_bytes": 3587,
+          "estimated_tokens": 897,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "de-quality",
+          "split": "dev",
+          "query": "data quality checks completeness freshness dbt tests",
+          "relevant_ids": [
+            "de-quality-governance"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "de-quality-governance",
+            "de-orchestration-dags"
+          ],
+          "latency_ms_median": 92.369998,
+          "latency_ms_min": 91.626623,
+          "latency_ms_max": 95.379858,
+          "context_bytes": 6530,
+          "estimated_tokens": 1633,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "de-lakehouse",
+          "split": "dev",
+          "query": "data warehouse vs data lake lakehouse Medallion Parquet",
+          "relevant_ids": [
+            "de-lakehouse-formats"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "de-lakehouse-formats",
+            "de-foundations-architecture"
+          ],
+          "latency_ms_median": 100.333891,
+          "latency_ms_min": 92.955405,
+          "latency_ms_max": 123.171185,
+          "context_bytes": 7389,
+          "estimated_tokens": 1848,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "db-windows",
+          "split": "dev",
+          "query": "SQL window functions ROW_NUMBER RANK LAG LEAD",
+          "relevant_ids": [
+            "db-advanced-sql"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "db-advanced-sql"
+          ],
+          "latency_ms_median": 98.80461,
+          "latency_ms_min": 92.094647,
+          "latency_ms_max": 99.653394,
+          "context_bytes": 4040,
+          "estimated_tokens": 1010,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "db-opt",
+          "split": "dev",
+          "query": "SQL query optimization PostgreSQL indexing EXPLAIN ANALYZE",
+          "relevant_ids": [
+            "db-query-optimization"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "db-query-optimization",
+            "cloud-security-finops"
+          ],
+          "latency_ms_median": 91.257159,
+          "latency_ms_min": 91.050665,
+          "latency_ms_max": 93.589271,
+          "context_bytes": 7277,
+          "estimated_tokens": 1820,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "db-iso",
+          "split": "dev",
+          "query": "transaction isolation levels MVCC write skew WAL",
+          "relevant_ids": [
+            "db-transactions-concurrency"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "db-transactions-concurrency"
+          ],
+          "latency_ms_median": 82.224606,
+          "latency_ms_min": 81.297163,
+          "latency_ms_max": 83.048288,
+          "context_bytes": 3634,
+          "estimated_tokens": 909,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "bd-spark-part",
+          "split": "dev",
+          "query": "Spark partitioning shuffle optimization broadcast join",
+          "relevant_ids": [
+            "bd-apache-spark"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "bd-apache-spark",
+            "db-query-optimization"
+          ],
+          "latency_ms_median": 85.779939,
+          "latency_ms_min": 83.694876,
+          "latency_ms_max": 88.96025,
+          "context_bytes": 7087,
+          "estimated_tokens": 1772,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "bd-kafka-lag",
+          "split": "dev",
+          "query": "Kafka consumer lag delivery semantics offsets",
+          "relevant_ids": [
+            "bd-apache-kafka"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "bd-apache-kafka"
+          ],
+          "latency_ms_median": 80.139177,
+          "latency_ms_min": 80.001434,
+          "latency_ms_max": 84.232591,
+          "context_bytes": 3210,
+          "estimated_tokens": 803,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "bd-event-time",
+          "split": "dev",
+          "query": "event-time processing watermarks Flink tumbling windows",
+          "relevant_ids": [
+            "bd-stream-processing-flink"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "bd-stream-processing-flink"
+          ],
+          "latency_ms_median": 84.360388,
+          "latency_ms_min": 82.744495,
+          "latency_ms_max": 85.101125,
+          "context_bytes": 3189,
+          "estimated_tokens": 798,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "ds-cap",
+          "split": "dev",
+          "query": "CAP theorem PACELC linearizability quorums",
+          "relevant_ids": [
+            "ds-foundations-consistency"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "ds-foundations-consistency"
+          ],
+          "latency_ms_median": 90.271056,
+          "latency_ms_min": 86.249967,
+          "latency_ms_max": 100.880766,
+          "context_bytes": 3073,
+          "estimated_tokens": 769,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "ds-saga",
+          "split": "dev",
+          "query": "distributed transactions Saga pattern Transactional Outbox",
+          "relevant_ids": [
+            "ds-distributed-transactions"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "ds-distributed-transactions"
+          ],
+          "latency_ms_median": 88.035585,
+          "latency_ms_min": 86.882874,
+          "latency_ms_max": 97.493178,
+          "context_bytes": 3701,
+          "estimated_tokens": 926,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "cloud-aws",
+          "split": "dev",
+          "query": "AWS data pipeline architecture S3 Glue Athena Redshift",
+          "relevant_ids": [
+            "cloud-aws-data-engineering"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "cloud-aws-data-engineering",
+            "cloud-cross-cloud-patterns"
+          ],
+          "latency_ms_median": 90.472921,
+          "latency_ms_min": 89.450052,
+          "latency_ms_max": 91.627602,
+          "context_bytes": 7664,
+          "estimated_tokens": 1916,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "cloud-bq-adf",
+          "split": "dev",
+          "query": "BigQuery analytics Azure Data Factory Microsoft Fabric",
+          "relevant_ids": [
+            "cloud-gcp-azure-data"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "cloud-gcp-azure-data"
+          ],
+          "latency_ms_median": 120.10589,
+          "latency_ms_min": 103.212924,
+          "latency_ms_max": 123.882779,
+          "context_bytes": 4943,
+          "estimated_tokens": 1236,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "cloud-tf",
+          "split": "dev",
+          "query": "Terraform state management remote state locking drift",
+          "relevant_ids": [
+            "cloud-iac-terraform"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "cloud-iac-terraform"
+          ],
+          "latency_ms_median": 107.006541,
+          "latency_ms_min": 98.101346,
+          "latency_ms_max": 109.172138,
+          "context_bytes": 3152,
+          "estimated_tokens": 788,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "cloud-sec-finops",
+          "split": "dev",
+          "query": "cloud cost optimization data platform security IAM least privilege",
+          "relevant_ids": [
+            "cloud-security-finops"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "cloud-security-finops",
+            "cloud-cross-cloud-patterns"
+          ],
+          "latency_ms_median": 89.657658,
+          "latency_ms_min": 83.851583,
+          "latency_ms_max": 102.3358,
+          "context_bytes": 7887,
+          "estimated_tokens": 1972,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-star",
+          "split": "held-out",
+          "query": "star schema fact table grain surrogate keys Data Vault",
+          "relevant_ids": [
+            "de-dimensional-modeling"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "de-dimensional-modeling",
+            "de-transformation-scd"
+          ],
+          "latency_ms_median": 85.224109,
+          "latency_ms_min": 85.167333,
+          "latency_ms_max": 109.771729,
+          "context_bytes": 6573,
+          "estimated_tokens": 1644,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-dag",
+          "split": "held-out",
+          "query": "Airflow Prefect Dagster data intervals backfill DAG",
+          "relevant_ids": [
+            "de-orchestration-dags"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "de-orchestration-dags",
+            "de-transformation-scd"
+          ],
+          "latency_ms_median": 84.899733,
+          "latency_ms_min": 83.538716,
+          "latency_ms_max": 85.931408,
+          "context_bytes": 6927,
+          "estimated_tokens": 1732,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-sqli",
+          "split": "held-out",
+          "query": "parameterized queries SQL injection database migrations PITR",
+          "relevant_ids": [
+            "db-operations-security"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "db-operations-security",
+            "db-engine-selection"
+          ],
+          "latency_ms_median": 81.034414,
+          "latency_ms_min": 80.225176,
+          "latency_ms_max": 81.971503,
+          "context_bytes": 6965,
+          "estimated_tokens": 1742,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-raft",
+          "split": "held-out",
+          "query": "Raft consensus leader election fencing tokens Lamport timestamps",
+          "relevant_ids": [
+            "ds-coordination-consensus"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "ds-coordination-consensus"
+          ],
+          "latency_ms_median": 80.396204,
+          "latency_ms_min": 80.100045,
+          "latency_ms_max": 83.002281,
+          "context_bytes": 3049,
+          "estimated_tokens": 763,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-cb",
+          "split": "held-out",
+          "query": "circuit breaker transitions exponential backoff jitter RTO RPO",
+          "relevant_ids": [
+            "ds-resilience-patterns"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "ds-resilience-patterns",
+            "de-ingestion-reliability"
+          ],
+          "latency_ms_median": 85.842717,
+          "latency_ms_min": 81.95112,
+          "latency_ms_max": 187.993532,
+          "context_bytes": 6635,
+          "estimated_tokens": 1659,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-k8s",
+          "split": "held-out",
+          "query": "Kubernetes Pods Deployments StatefulSets Dockerfile non-root",
+          "relevant_ids": [
+            "cloud-containers-kubernetes"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "cloud-containers-kubernetes"
+          ],
+          "latency_ms_median": 89.088907,
+          "latency_ms_min": 81.354762,
+          "latency_ms_max": 94.555183,
+          "context_bytes": 3834,
+          "estimated_tokens": 959,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-xcloud",
+          "split": "held-out",
+          "query": "AWS vs GCP vs Azure mapping vendor lock-in portability",
+          "relevant_ids": [
+            "cloud-cross-cloud-patterns"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "cloud-cross-cloud-patterns"
+          ],
+          "latency_ms_median": 127.070248,
+          "latency_ms_min": 90.278624,
+          "latency_ms_max": 205.83745,
+          "context_bytes": 4191,
+          "estimated_tokens": 1048,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "ambig-partition",
+          "split": "held-out",
+          "query": "partitioning Spark Kafka Parquet",
+          "relevant_ids": [
+            "bd-apache-spark",
+            "bd-apache-kafka",
+            "de-lakehouse-formats"
+          ],
+          "precision_at_k": 0.6666666666666666,
+          "precision_returned": 1.0,
+          "recall": 0.6666666666666666,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "bd-apache-spark",
+            "de-lakehouse-formats"
+          ],
+          "latency_ms_median": 82.643232,
+          "latency_ms_min": 80.518378,
+          "latency_ms_max": 86.950744,
+          "context_bytes": 7589,
+          "estimated_tokens": 1898,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 0.7653606369886217
+        },
+        {
+          "id": "ambig-window",
+          "split": "held-out",
+          "query": "window functions tumbling windows",
+          "relevant_ids": [
+            "db-advanced-sql",
+            "bd-stream-processing-flink"
+          ],
+          "precision_at_k": 0.6666666666666666,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "db-advanced-sql",
+            "bd-stream-processing-flink"
+          ],
+          "latency_ms_median": 72.446399,
+          "latency_ms_min": 72.397304,
+          "latency_ms_max": 83.671856,
+          "context_bytes": 7002,
+          "estimated_tokens": 1751,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "ambig-checkpoint",
+          "split": "held-out",
+          "query": "checkpointing watermarks streaming",
+          "relevant_ids": [
+            "de-ingestion-reliability",
+            "bd-stream-processing-flink",
+            "bd-apache-spark"
+          ],
+          "precision_at_k": 0.6666666666666666,
+          "precision_returned": 1.0,
+          "recall": 0.6666666666666666,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "bd-stream-processing-flink",
+            "bd-apache-spark"
+          ],
+          "latency_ms_median": 76.296887,
+          "latency_ms_min": 74.048059,
+          "latency_ms_max": 86.930056,
+          "context_bytes": 6652,
+          "estimated_tokens": 1663,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 0.7653606369886217
+        },
+        {
+          "id": "gap-quantum",
+          "split": "held-out",
+          "query": "quantum error correction surface code qubits",
+          "relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 101.582111,
+          "latency_ms_min": 101.236,
+          "latency_ms_max": 102.501273,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "gap-ios-swift",
+          "split": "held-out",
+          "query": "SwiftUI Combine CoreData iOS lifecycle",
+          "relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 141.49056,
+          "latency_ms_min": 95.08726,
+          "latency_ms_max": 197.413139,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "gap-compiler",
+          "split": "held-out",
+          "query": "LLVM IR SSA register allocation pass",
+          "relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 83.920474,
+          "latency_ms_min": 74.336134,
+          "latency_ms_max": 93.38196,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "gap-rag-agent",
+          "split": "held-out",
+          "query": "LangGraph MCP tool calling prompt injection defense",
+          "relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": 0.0,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": false,
+          "false_positive_query": true,
+          "returned_ids": [
+            "db-operations-security"
+          ],
+          "latency_ms_median": 72.547176,
+          "latency_ms_min": 70.210247,
+          "latency_ms_max": 74.144731,
+          "context_bytes": 3656,
+          "estimated_tokens": 914,
+          "retrieval_status": "ok"
+        },
+        {
+          "id": "gap-unity-ecs",
+          "split": "held-out",
+          "query": "Unity DOTS shader graph physics raycasting",
+          "relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 67.054898,
+          "latency_ms_min": 66.869614,
+          "latency_ms_max": 69.410218,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        }
+      ],
+      "original_scenarios_sha256": "50d05fd10d063655c7b3bad6b3c7918e5233b76ba05f26dc41f75a5e8379cbe6"
+    },
+    "expanded145_data_infra": {
+      "executed_at": "2026-12-22T06:07:35.242374+00:00",
+      "scope": "retrieval-only declared-query benchmark; no independent judgment, agent or task execution",
+      "judgment_policy": "Implementation-authored Phase 2.6 Data Infrastructure scenarios with explicit dev vs held-out splits and ambiguous/negative controls; not independent human labels.",
+      "python": "3.13.15",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.42",
+      "catalog_sha256": "c244d29793e729d1299a63133ff4ec31720c3de4f960d341ac532c480ef22592",
+      "scenarios_sha256": "50d05fd10d063655c7b3bad6b3c7918e5233b76ba05f26dc41f75a5e8379cbe6",
+      "engine_sha256": {
+        "common.py": "095bc98209e7e065dae62045b13b175b2a003ab92a17fbbec603d7fd4540b650",
+        "search.py": "103c9660993275e6ed590843517cc026b135bddf0b48918324452a536575edf2"
+      },
+      "parameters": {
+        "repeats": 3,
+        "top_k": 3,
+        "budget_bytes": 8192,
+        "mode": "summary",
+        "format": "json"
+      },
+      "measurement_notes": [
+        "Latency includes catalog/schema reading, validation, ranking and serialization; excludes Python process startup.",
+        "Token estimate is ceil(rendered UTF-8 bytes/4), not a tokenizer measurement.",
+        "Precision@K uses K as denominator, including unfilled slots; precision_returned uses actual returned count.",
+        "Recall and hit@1 are undefined for empty relevance sets; gap behavior is reported separately.",
+        "Unsupported-query false-positive rate counts queries returning any entry divided by unsupported queries; it is not a document-level FPR.",
+        "Empty precision_returned ratios are undefined; its macro denominator is reported separately.",
+        "Budget exhaustion is reported separately from no-match; neither proves a coverage gap.",
+        "Queries are declared by the implementation agent; no independently judged held-out evaluation."
+      ],
+      "summary": {
+        "scenarios": 32,
+        "covered_scenarios": 27,
+        "coverage_gaps": 5,
+        "mean_recall_covered": 0.9753086419753086,
+        "hit_at_1_covered": 1,
+        "mean_precision_at_k_covered": 0.38271604938271603,
+        "mean_precision_returned_covered_nonempty": 0.7962962962962963,
+        "precision_returned_denominator_queries": 27,
+        "gap_no_result_count": 4,
+        "false_positive_rate_unsupported": 0.2,
+        "covered_no_result_count": 0,
+        "status_counts": {
+          "no-results": 4,
+          "ok": 28
+        },
+        "median_scenario_latency_ms": 108.1547955,
+        "mean_context_bytes": 4919.5,
+        "mean_estimated_tokens": 1230.34375,
+        "verified_entry_fraction": 1.0,
+        "task_correctness": null,
+        "agent_without_retrieval": null,
+        "agent_with_retrieval": null,
+        "token_savings": null,
+        "mrr_covered": 1.0,
+        "ndcg_at_k_covered": 0.9826193064436016
+      },
+      "results": [
+        {
+          "id": "de-etl-elt",
+          "split": "dev",
+          "query": "ETL vs ELT OLTP vs OLAP data contracts",
+          "relevant_ids": [
+            "de-foundations-architecture"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "de-foundations-architecture",
+            "cloud-cross-cloud-patterns"
+          ],
+          "latency_ms_median": 92.281703,
+          "latency_ms_min": 86.445533,
+          "latency_ms_max": 106.377231,
+          "context_bytes": 7425,
+          "estimated_tokens": 1857,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "de-retry-ingest",
+          "split": "dev",
+          "query": "retry-safe ingestion Change Data Capture dead-letter queue",
+          "relevant_ids": [
+            "de-ingestion-reliability",
+            "de-idempotent-etl"
+          ],
+          "precision_at_k": 0.6666666666666666,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "de-ingestion-reliability",
+            "de-idempotent-etl"
+          ],
+          "latency_ms_median": 106.825855,
+          "latency_ms_min": 105.030321,
+          "latency_ms_max": 108.645325,
+          "context_bytes": 6080,
+          "estimated_tokens": 1520,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "de-scd2",
+          "split": "dev",
+          "query": "Slowly Changing Dimensions SCD Type 2 schema evolution",
+          "relevant_ids": [
+            "de-transformation-scd"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "de-transformation-scd"
+          ],
+          "latency_ms_median": 104.556155,
+          "latency_ms_min": 102.724411,
+          "latency_ms_max": 205.462213,
+          "context_bytes": 3587,
+          "estimated_tokens": 897,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "de-quality",
+          "split": "dev",
+          "query": "data quality checks completeness freshness dbt tests",
+          "relevant_ids": [
+            "de-quality-governance"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "de-quality-governance",
+            "de-orchestration-dags"
+          ],
+          "latency_ms_median": 172.853451,
+          "latency_ms_min": 148.948793,
+          "latency_ms_max": 183.643281,
+          "context_bytes": 6530,
+          "estimated_tokens": 1633,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "de-lakehouse",
+          "split": "dev",
+          "query": "data warehouse vs data lake lakehouse Medallion Parquet",
+          "relevant_ids": [
+            "de-lakehouse-formats"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "de-lakehouse-formats",
+            "de-foundations-architecture"
+          ],
+          "latency_ms_median": 146.971846,
+          "latency_ms_min": 125.24926,
+          "latency_ms_max": 160.376423,
+          "context_bytes": 7389,
+          "estimated_tokens": 1848,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "db-windows",
+          "split": "dev",
+          "query": "SQL window functions ROW_NUMBER RANK LAG LEAD",
+          "relevant_ids": [
+            "db-advanced-sql"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "db-advanced-sql"
+          ],
+          "latency_ms_median": 142.897498,
+          "latency_ms_min": 122.73903,
+          "latency_ms_max": 215.235413,
+          "context_bytes": 4040,
+          "estimated_tokens": 1010,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "db-opt",
+          "split": "dev",
+          "query": "SQL query optimization PostgreSQL indexing EXPLAIN ANALYZE",
+          "relevant_ids": [
+            "db-query-optimization"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "db-query-optimization",
+            "cloud-security-finops"
+          ],
+          "latency_ms_median": 137.582225,
+          "latency_ms_min": 129.569762,
+          "latency_ms_max": 141.705667,
+          "context_bytes": 7277,
+          "estimated_tokens": 1820,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "db-iso",
+          "split": "dev",
+          "query": "transaction isolation levels MVCC write skew WAL",
+          "relevant_ids": [
+            "db-transactions-concurrency"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "db-transactions-concurrency"
+          ],
+          "latency_ms_median": 111.88237,
+          "latency_ms_min": 104.451859,
+          "latency_ms_max": 130.303006,
+          "context_bytes": 3634,
+          "estimated_tokens": 909,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "bd-spark-part",
+          "split": "dev",
+          "query": "Spark partitioning shuffle optimization broadcast join",
+          "relevant_ids": [
+            "bd-apache-spark"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "bd-apache-spark",
+            "db-query-optimization"
+          ],
+          "latency_ms_median": 137.192327,
+          "latency_ms_min": 135.083853,
+          "latency_ms_max": 137.357639,
+          "context_bytes": 7087,
+          "estimated_tokens": 1772,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "bd-kafka-lag",
+          "split": "dev",
+          "query": "Kafka consumer lag delivery semantics offsets",
+          "relevant_ids": [
+            "bd-apache-kafka"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "bd-apache-kafka"
+          ],
+          "latency_ms_median": 136.489454,
+          "latency_ms_min": 134.568009,
+          "latency_ms_max": 140.422742,
+          "context_bytes": 3210,
+          "estimated_tokens": 803,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "bd-event-time",
+          "split": "dev",
+          "query": "event-time processing watermarks Flink tumbling windows",
+          "relevant_ids": [
+            "bd-stream-processing-flink"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "bd-stream-processing-flink"
+          ],
+          "latency_ms_median": 133.743853,
+          "latency_ms_min": 127.580892,
+          "latency_ms_max": 141.312907,
+          "context_bytes": 3189,
+          "estimated_tokens": 798,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "ds-cap",
+          "split": "dev",
+          "query": "CAP theorem PACELC linearizability quorums",
+          "relevant_ids": [
+            "ds-foundations-consistency"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "ds-foundations-consistency"
+          ],
+          "latency_ms_median": 126.699432,
+          "latency_ms_min": 125.137,
+          "latency_ms_max": 127.062841,
+          "context_bytes": 3073,
+          "estimated_tokens": 769,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "ds-saga",
+          "split": "dev",
+          "query": "distributed transactions Saga pattern Transactional Outbox",
+          "relevant_ids": [
+            "ds-distributed-transactions"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "ds-distributed-transactions"
+          ],
+          "latency_ms_median": 125.011888,
+          "latency_ms_min": 123.571133,
+          "latency_ms_max": 129.504921,
+          "context_bytes": 3701,
+          "estimated_tokens": 926,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "cloud-aws",
+          "split": "dev",
+          "query": "AWS data pipeline architecture S3 Glue Athena Redshift",
+          "relevant_ids": [
+            "cloud-aws-data-engineering"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "cloud-aws-data-engineering",
+            "cloud-cross-cloud-patterns"
+          ],
+          "latency_ms_median": 103.733894,
+          "latency_ms_min": 102.615487,
+          "latency_ms_max": 106.157791,
+          "context_bytes": 7664,
+          "estimated_tokens": 1916,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "cloud-bq-adf",
+          "split": "dev",
+          "query": "BigQuery analytics Azure Data Factory Microsoft Fabric",
+          "relevant_ids": [
+            "cloud-gcp-azure-data"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "cloud-gcp-azure-data"
+          ],
+          "latency_ms_median": 118.46771,
+          "latency_ms_min": 100.643984,
+          "latency_ms_max": 126.87614,
+          "context_bytes": 4943,
+          "estimated_tokens": 1236,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "cloud-tf",
+          "split": "dev",
+          "query": "Terraform state management remote state locking drift",
+          "relevant_ids": [
+            "cloud-iac-terraform"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "cloud-iac-terraform"
+          ],
+          "latency_ms_median": 110.161255,
+          "latency_ms_min": 107.176034,
+          "latency_ms_max": 112.26634,
+          "context_bytes": 3152,
+          "estimated_tokens": 788,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "cloud-sec-finops",
+          "split": "dev",
+          "query": "cloud cost optimization data platform security IAM least privilege",
+          "relevant_ids": [
+            "cloud-security-finops"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "cloud-security-finops",
+            "cloud-cross-cloud-patterns"
+          ],
+          "latency_ms_median": 109.483736,
+          "latency_ms_min": 106.089891,
+          "latency_ms_max": 112.287752,
+          "context_bytes": 7887,
+          "estimated_tokens": 1972,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-star",
+          "split": "held-out",
+          "query": "star schema fact table grain surrogate keys Data Vault",
+          "relevant_ids": [
+            "de-dimensional-modeling"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "de-dimensional-modeling",
+            "de-transformation-scd"
+          ],
+          "latency_ms_median": 102.598484,
+          "latency_ms_min": 100.767666,
+          "latency_ms_max": 105.099679,
+          "context_bytes": 6573,
+          "estimated_tokens": 1644,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-dag",
+          "split": "held-out",
+          "query": "Airflow Prefect Dagster data intervals backfill DAG",
+          "relevant_ids": [
+            "de-orchestration-dags"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "de-orchestration-dags",
+            "de-transformation-scd"
+          ],
+          "latency_ms_median": 100.398089,
+          "latency_ms_min": 100.244752,
+          "latency_ms_max": 104.397949,
+          "context_bytes": 6927,
+          "estimated_tokens": 1732,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-sqli",
+          "split": "held-out",
+          "query": "parameterized queries SQL injection database migrations PITR",
+          "relevant_ids": [
+            "db-operations-security"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "db-operations-security",
+            "db-engine-selection"
+          ],
+          "latency_ms_median": 105.305338,
+          "latency_ms_min": 100.423972,
+          "latency_ms_max": 112.499886,
+          "context_bytes": 6965,
+          "estimated_tokens": 1742,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-raft",
+          "split": "held-out",
+          "query": "Raft consensus leader election fencing tokens Lamport timestamps",
+          "relevant_ids": [
+            "ds-coordination-consensus"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "ds-coordination-consensus"
+          ],
+          "latency_ms_median": 100.057063,
+          "latency_ms_min": 99.677021,
+          "latency_ms_max": 100.676192,
+          "context_bytes": 3049,
+          "estimated_tokens": 763,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-cb",
+          "split": "held-out",
+          "query": "circuit breaker transitions exponential backoff jitter RTO RPO",
+          "relevant_ids": [
+            "ds-resilience-patterns"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "ds-resilience-patterns",
+            "de-ingestion-reliability"
+          ],
+          "latency_ms_median": 103.588554,
+          "latency_ms_min": 100.564502,
+          "latency_ms_max": 108.408533,
+          "context_bytes": 6635,
+          "estimated_tokens": 1659,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-k8s",
+          "split": "held-out",
+          "query": "Kubernetes Pods Deployments StatefulSets Dockerfile non-root",
+          "relevant_ids": [
+            "cloud-containers-kubernetes"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "cloud-containers-kubernetes"
+          ],
+          "latency_ms_median": 99.707999,
+          "latency_ms_min": 99.243116,
+          "latency_ms_max": 103.371524,
+          "context_bytes": 3834,
+          "estimated_tokens": 959,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-xcloud",
+          "split": "held-out",
+          "query": "AWS vs GCP vs Azure mapping vendor lock-in portability",
+          "relevant_ids": [
+            "cloud-cross-cloud-patterns"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "cloud-cross-cloud-patterns"
+          ],
+          "latency_ms_median": 101.385387,
+          "latency_ms_min": 100.888194,
+          "latency_ms_max": 101.695129,
+          "context_bytes": 4191,
+          "estimated_tokens": 1048,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "ambig-partition",
+          "split": "held-out",
+          "query": "partitioning Spark Kafka Parquet",
+          "relevant_ids": [
+            "bd-apache-spark",
+            "bd-apache-kafka",
+            "de-lakehouse-formats"
+          ],
+          "precision_at_k": 0.6666666666666666,
+          "precision_returned": 1.0,
+          "recall": 0.6666666666666666,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "bd-apache-spark",
+            "de-lakehouse-formats"
+          ],
+          "latency_ms_median": 99.80179,
+          "latency_ms_min": 99.562982,
+          "latency_ms_max": 104.049034,
+          "context_bytes": 7589,
+          "estimated_tokens": 1898,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 0.7653606369886217
+        },
+        {
+          "id": "ambig-window",
+          "split": "held-out",
+          "query": "window functions tumbling windows",
+          "relevant_ids": [
+            "db-advanced-sql",
+            "bd-stream-processing-flink"
+          ],
+          "precision_at_k": 0.6666666666666666,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "db-advanced-sql",
+            "bd-stream-processing-flink"
+          ],
+          "latency_ms_median": 99.893763,
+          "latency_ms_min": 99.732236,
+          "latency_ms_max": 99.996518,
+          "context_bytes": 7002,
+          "estimated_tokens": 1751,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "ambig-checkpoint",
+          "split": "held-out",
+          "query": "checkpointing watermarks streaming",
+          "relevant_ids": [
+            "de-ingestion-reliability",
+            "bd-stream-processing-flink",
+            "bd-apache-spark"
+          ],
+          "precision_at_k": 0.6666666666666666,
+          "precision_returned": 1.0,
+          "recall": 0.6666666666666666,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "bd-stream-processing-flink",
+            "bd-apache-spark"
+          ],
+          "latency_ms_median": 101.749125,
+          "latency_ms_min": 100.352069,
+          "latency_ms_max": 105.036921,
+          "context_bytes": 6652,
+          "estimated_tokens": 1663,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 0.7653606369886217
+        },
+        {
+          "id": "gap-quantum",
+          "split": "held-out",
+          "query": "quantum error correction surface code qubits",
+          "relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 105.01339,
+          "latency_ms_min": 100.5356,
+          "latency_ms_max": 110.203405,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "gap-ios-swift",
+          "split": "held-out",
+          "query": "SwiftUI Combine CoreData iOS lifecycle",
+          "relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 101.271551,
+          "latency_ms_min": 99.50741,
+          "latency_ms_max": 124.737896,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "gap-compiler",
+          "split": "held-out",
+          "query": "LLVM IR SSA register allocation pass",
+          "relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 117.232252,
+          "latency_ms_min": 117.172755,
+          "latency_ms_max": 142.938157,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "gap-rag-agent",
+          "split": "held-out",
+          "query": "LangGraph MCP tool calling prompt injection defense",
+          "relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": 0.0,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": false,
+          "false_positive_query": true,
+          "returned_ids": [
+            "safety-hallucination-injection",
+            "mcp-tool-calling-protocol"
+          ],
+          "latency_ms_median": 122.285866,
+          "latency_ms_min": 114.015013,
+          "latency_ms_max": 130.894434,
+          "context_bytes": 6887,
+          "estimated_tokens": 1722,
+          "retrieval_status": "ok"
+        },
+        {
+          "id": "gap-unity-ecs",
+          "split": "held-out",
+          "query": "Unity DOTS shader graph physics raycasting",
+          "relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 113.792044,
+          "latency_ms_min": 108.526559,
+          "latency_ms_max": 117.571147,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        }
+      ],
+      "original_scenarios_sha256": "50d05fd10d063655c7b3bad6b3c7918e5233b76ba05f26dc41f75a5e8379cbe6"
+    },
+    "baseline119_genai_agents": {
+      "executed_at": "2026-12-22T06:07:43.457921+00:00",
+      "scope": "retrieval-only declared-query benchmark; no independent judgment, agent or task execution",
+      "judgment_policy": "Implementation-authored Phase 2.7 GenAI, LLM, RAG, Agent, MCP, Context and Safety scenarios with explicit dev vs held-out splits and ambiguous/negative controls.",
+      "python": "3.13.15",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.42",
+      "catalog_sha256": "a2d92aba7785721662b1bc73093fa879830ab92bc6487868a02b4bba113410e2",
+      "scenarios_sha256": "3a1135f43288c288670d65320628409d124ceaf9ca41d8122a0a014af8a330b2",
+      "engine_sha256": {
+        "common.py": "095bc98209e7e065dae62045b13b175b2a003ab92a17fbbec603d7fd4540b650",
+        "search.py": "103c9660993275e6ed590843517cc026b135bddf0b48918324452a536575edf2"
+      },
+      "parameters": {
+        "repeats": 3,
+        "top_k": 3,
+        "budget_bytes": 8192,
+        "mode": "summary",
+        "format": "json"
+      },
+      "measurement_notes": [
+        "Latency includes catalog/schema reading, validation, ranking and serialization; excludes Python process startup.",
+        "Token estimate is ceil(rendered UTF-8 bytes/4), not a tokenizer measurement.",
+        "Precision@K uses K as denominator, including unfilled slots; precision_returned uses actual returned count.",
+        "Recall and hit@1 are undefined for empty relevance sets; gap behavior is reported separately.",
+        "Unsupported-query false-positive rate counts queries returning any entry divided by unsupported queries; it is not a document-level FPR.",
+        "Empty precision_returned ratios are undefined; its macro denominator is reported separately.",
+        "Budget exhaustion is reported separately from no-match; neither proves a coverage gap.",
+        "Queries are declared by the implementation agent; no independently judged held-out evaluation."
+      ],
+      "summary": {
+        "scenarios": 32,
+        "covered_scenarios": 1,
+        "coverage_gaps": 31,
+        "mean_recall_covered": 1.0,
+        "hit_at_1_covered": 1,
+        "mean_precision_at_k_covered": 0.3333333333333333,
+        "mean_precision_returned_covered_nonempty": 1.0,
+        "precision_returned_denominator_queries": 1,
+        "gap_no_result_count": 20,
+        "false_positive_rate_unsupported": 0.3548387096774194,
+        "covered_no_result_count": 0,
+        "status_counts": {
+          "no-results": 20,
+          "ok": 12
+        },
+        "median_scenario_latency_ms": 82.22787149999999,
+        "mean_context_bytes": 1725.9375,
+        "mean_estimated_tokens": 432.0625,
+        "verified_entry_fraction": 1.0,
+        "task_correctness": null,
+        "agent_without_retrieval": null,
+        "agent_with_retrieval": null,
+        "token_savings": null,
+        "mrr_covered": 1.0,
+        "ndcg_at_k_covered": 1.0
+      },
+      "results": [
+        {
+          "id": "genai-vae-gan",
+          "split": "dev",
+          "query": "VAE vs GAN ELBO reparameterization mode collapse",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "genai-foundations-vae",
+            "genai-gans"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": 0.0,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": false,
+          "false_positive_query": true,
+          "returned_ids": [
+            "dl-autoencoders"
+          ],
+          "latency_ms_median": 82.806738,
+          "latency_ms_min": 81.319872,
+          "latency_ms_max": 84.022758,
+          "context_bytes": 3587,
+          "estimated_tokens": 897,
+          "retrieval_status": "ok"
+        },
+        {
+          "id": "genai-diffusion",
+          "split": "dev",
+          "query": "diffusion noise schedules DDPM DDIM Classifier-Free Guidance",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "genai-diffusion"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 83.446232,
+          "latency_ms_min": 80.64648,
+          "latency_ms_max": 86.078162,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "llm-kv-cache",
+          "split": "dev",
+          "query": "KV cache prefill decode top-p sampling TTFT",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "llm-inference-selection"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 93.964644,
+          "latency_ms_min": 87.215194,
+          "latency_ms_max": 95.030262,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "llm-tokenization",
+          "split": "dev",
+          "query": "Byte Pair Encoding BPE tokenization Vietnamese token counts",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "llm-tokenization"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": 0.0,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": false,
+          "false_positive_query": true,
+          "returned_ids": [
+            "nlp-vietnamese-processing"
+          ],
+          "latency_ms_median": 86.554951,
+          "latency_ms_min": 84.683096,
+          "latency_ms_max": 91.888764,
+          "context_bytes": 3888,
+          "estimated_tokens": 972,
+          "retrieval_status": "ok"
+        },
+        {
+          "id": "llm-gqa-rope",
+          "split": "dev",
+          "query": "Grouped-Query Attention RoPE RMSNorm Mixture of Experts",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "llm-architecture-scaling"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 81.36892,
+          "latency_ms_min": 80.873334,
+          "latency_ms_max": 81.870285,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "emb-sim",
+          "split": "dev",
+          "query": "embedding similarity cosine HNSW IVF Product Quantization",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "llm-embeddings-ann"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": 0.0,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": false,
+          "false_positive_query": true,
+          "returned_ids": [
+            "nlp-embeddings-similarity"
+          ],
+          "latency_ms_median": 82.146126,
+          "latency_ms_min": 80.126571,
+          "latency_ms_max": 83.446334,
+          "context_bytes": 3836,
+          "estimated_tokens": 959,
+          "retrieval_status": "ok"
+        },
+        {
+          "id": "ret-bm25-hybrid",
+          "split": "dev",
+          "query": "BM25 hybrid retrieval Reciprocal Rank Fusion MMR",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "llm-lexical-hybrid-retrieval"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 80.095589,
+          "latency_ms_min": 79.972512,
+          "latency_ms_max": 82.078199,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "rag-chunking",
+          "split": "dev",
+          "query": "RAG chunking strategies parent-child hierarchical metadata",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "rag-architecture-chunking"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 81.222609,
+          "latency_ms_min": 80.571215,
+          "latency_ms_max": 84.944125,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "ft-lora-qlora",
+          "split": "dev",
+          "query": "LoRA vs QLoRA low-rank adaptation adapter merging",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "llm-peft-lora"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 80.433651,
+          "latency_ms_min": 80.359677,
+          "latency_ms_max": 82.55454,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "ft-quant-vram",
+          "split": "dev",
+          "query": "GPU memory estimation FP16 INT4 NF4 gradient checkpointing",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "llm-quantization-memory"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": 0.0,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": false,
+          "false_positive_query": true,
+          "returned_ids": [
+            "dl-pytorch-cnn",
+            "rl-policy-gradients-ppo"
+          ],
+          "latency_ms_median": 82.681433,
+          "latency_ms_min": 82.26511,
+          "latency_ms_max": 84.999179,
+          "context_bytes": 7897,
+          "estimated_tokens": 1975,
+          "retrieval_status": "ok"
+        },
+        {
+          "id": "agent-orch",
+          "split": "dev",
+          "query": "ReAct Plan-and-Execute agent orchestration state machine",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "agent-foundations-patterns"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": 0.0,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": false,
+          "false_positive_query": true,
+          "returned_ids": [
+            "cloud-iac-terraform"
+          ],
+          "latency_ms_median": 80.753084,
+          "latency_ms_min": 80.330047,
+          "latency_ms_max": 81.002793,
+          "context_bytes": 3255,
+          "estimated_tokens": 814,
+          "retrieval_status": "ok"
+        },
+        {
+          "id": "agent-multi",
+          "split": "dev",
+          "query": "multi-agent coordination LangGraph AutoGen OpenAI Agents SDK",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "agent-multi-agent-frameworks"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": 0.0,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": false,
+          "false_positive_query": true,
+          "returned_ids": [
+            "rl-reward-advanced"
+          ],
+          "latency_ms_median": 80.335986,
+          "latency_ms_min": 80.274477,
+          "latency_ms_max": 85.69807,
+          "context_bytes": 3879,
+          "estimated_tokens": 970,
+          "retrieval_status": "ok"
+        },
+        {
+          "id": "mcp-perms",
+          "split": "dev",
+          "query": "MCP tool permissions tool poisoning path traversal SSRF",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "mcp-integration-security"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 81.073749,
+          "latency_ms_min": 80.188347,
+          "latency_ms_max": 81.611104,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "ctx-compress",
+          "split": "dev",
+          "query": "context compression conversation compaction project context recovery",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "context-compression-recovery"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 82.309617,
+          "latency_ms_min": 80.80592,
+          "latency_ms_max": 85.48937,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "agent-mem",
+          "split": "dev",
+          "query": "agent memory episodic semantic procedural memory poisoning",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "agent-memory-architectures"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 81.015552,
+          "latency_ms_min": 80.718988,
+          "latency_ms_max": 81.853508,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "safety-inj-halluc",
+          "split": "dev",
+          "query": "prompt injection defense hallucination mitigation abstention",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "safety-hallucination-injection"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": 0.0,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": false,
+          "false_positive_query": true,
+          "returned_ids": [
+            "db-operations-security"
+          ],
+          "latency_ms_median": 82.818277,
+          "latency_ms_min": 81.318228,
+          "latency_ms_max": 84.884746,
+          "context_bytes": 3654,
+          "estimated_tokens": 914,
+          "retrieval_status": "ok"
+        },
+        {
+          "id": "heldout-dpo-rlhf",
+          "split": "held-out",
+          "query": "Direct Preference Optimization DPO vs RLHF reward overoptimization",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "llm-training-alignment"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": 0.0,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": false,
+          "false_positive_query": true,
+          "returned_ids": [
+            "bd-apache-spark"
+          ],
+          "latency_ms_median": 82.954335,
+          "latency_ms_min": 81.363513,
+          "latency_ms_max": 92.587007,
+          "context_bytes": 3839,
+          "estimated_tokens": 960,
+          "retrieval_status": "ok"
+        },
+        {
+          "id": "heldout-rag-eval",
+          "split": "held-out",
+          "query": "RAG evaluation nDCG faithfulness citation accuracy LLM judge",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "rag-evaluation-grounding"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": 0.0,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": false,
+          "false_positive_query": true,
+          "returned_ids": [
+            "cv-segmentation-metrics"
+          ],
+          "latency_ms_median": 89.293514,
+          "latency_ms_min": 85.621072,
+          "latency_ms_max": 101.55634,
+          "context_bytes": 3711,
+          "estimated_tokens": 928,
+          "retrieval_status": "ok"
+        },
+        {
+          "id": "heldout-vectordb",
+          "split": "held-out",
+          "query": "FAISS Chroma Qdrant Milvus pgvector GraphRAG CRAG",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "rag-advanced-vectordb"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 88.96807,
+          "latency_ms_min": 80.737181,
+          "latency_ms_max": 89.660959,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "heldout-mcp-proto",
+          "split": "held-out",
+          "query": "Model Context Protocol JSON-RPC stdio Streamable HTTP",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "mcp-tool-calling-protocol"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 86.869764,
+          "latency_ms_min": 84.354188,
+          "latency_ms_max": 87.577296,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "heldout-ctx-budget",
+          "split": "held-out",
+          "query": "Lost in the Middle progressive disclosure context budget allocator",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "context-engineering-assembly"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 102.014889,
+          "latency_ms_min": 88.625732,
+          "latency_ms_max": 127.375793,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "heldout-agent-rel",
+          "split": "held-out",
+          "query": "step limits retry budgets loop detection human approval gate",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "agent-reliability-controls"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": 0.0,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": false,
+          "false_positive_query": true,
+          "returned_ids": [
+            "rl-environments-reproducibility"
+          ],
+          "latency_ms_median": 86.117136,
+          "latency_ms_min": 83.843773,
+          "latency_ms_max": 89.207111,
+          "context_bytes": 3998,
+          "estimated_tokens": 1000,
+          "retrieval_status": "ok"
+        },
+        {
+          "id": "heldout-owasp-nist",
+          "split": "held-out",
+          "query": "OWASP LLM Top 10 NIST AI RMF secret redaction denial-of-wallet",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "safety-security-responsible-ai"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 86.15212,
+          "latency_ms_min": 86.102898,
+          "latency_ms_max": 92.023766,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "heldout-agent-eval",
+          "split": "held-out",
+          "query": "evaluate AI agent reliability pass@k tool-call argument correctness",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "safety-agent-evaluation"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 86.364778,
+          "latency_ms_min": 81.735609,
+          "latency_ms_max": 87.987807,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "ambig-agent",
+          "split": "held-out",
+          "query": "agent state policy",
+          "relevant_ids": [
+            "rl-mdp-bellman"
+          ],
+          "phase_2_7_relevant_ids": [
+            "agent-foundations-patterns",
+            "rl-mdp-bellman",
+            "safety-security-responsible-ai"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "rl-mdp-bellman"
+          ],
+          "latency_ms_median": 80.312864,
+          "latency_ms_min": 78.481873,
+          "latency_ms_max": 81.973747,
+          "context_bytes": 3140,
+          "estimated_tokens": 785,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "ambig-memory",
+          "split": "held-out",
+          "query": "memory CUDA agent memory",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "llm-quantization-memory",
+            "agent-memory-architectures"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": 0.0,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": false,
+          "false_positive_query": true,
+          "returned_ids": [
+            "dl-pytorch-cnn"
+          ],
+          "latency_ms_median": 83.491772,
+          "latency_ms_min": 81.831474,
+          "latency_ms_max": 84.156676,
+          "context_bytes": 4286,
+          "estimated_tokens": 1072,
+          "retrieval_status": "ok"
+        },
+        {
+          "id": "ambig-alignment",
+          "split": "held-out",
+          "query": "multimodal alignment RLHF",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [
+            "genai-multimodal",
+            "llm-training-alignment"
+          ],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 80.199409,
+          "latency_ms_min": 80.117515,
+          "latency_ms_max": 81.214592,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "gap-fpga",
+          "split": "held-out",
+          "query": "Verilog RTL FPGA synthesis timing closure",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 80.632285,
+          "latency_ms_min": 80.443273,
+          "latency_ms_max": 82.749615,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "gap-flutter",
+          "split": "held-out",
+          "query": "Flutter Dart Riverpod widget tree animation",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 80.600346,
+          "latency_ms_min": 80.561099,
+          "latency_ms_max": 80.967395,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "gap-sap-abap",
+          "split": "held-out",
+          "query": "SAP ABAP ERP BAPI ledger posting",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 80.20714,
+          "latency_ms_min": 79.501265,
+          "latency_ms_max": 84.083316,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "gap-blender",
+          "split": "held-out",
+          "query": "Blender Cycles raytracing UV unwrapping shader",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 79.516389,
+          "latency_ms_min": 79.000614,
+          "latency_ms_max": 79.64522,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "gap-cobol",
+          "split": "held-out",
+          "query": "COBOL mainframe JCL CICS copybook",
+          "relevant_ids": [],
+          "phase_2_7_relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 80.472144,
+          "latency_ms_min": 79.934661,
+          "latency_ms_max": 85.005516,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        }
+      ],
+      "original_scenarios_sha256": "091fab712d1c65765d6d261c9b3d5b625fb857e3a6a4e00733dffeb01328de39"
+    },
+    "expanded145_genai_agents": {
+      "executed_at": "2026-12-22T06:07:54.253044+00:00",
+      "scope": "retrieval-only declared-query benchmark; no independent judgment, agent or task execution",
+      "judgment_policy": "Implementation-authored Phase 2.7 GenAI, LLM, RAG, Agent, MCP, Context and Safety scenarios with explicit dev vs held-out splits and ambiguous/negative controls.",
+      "python": "3.13.15",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.42",
+      "catalog_sha256": "c244d29793e729d1299a63133ff4ec31720c3de4f960d341ac532c480ef22592",
+      "scenarios_sha256": "091fab712d1c65765d6d261c9b3d5b625fb857e3a6a4e00733dffeb01328de39",
+      "engine_sha256": {
+        "common.py": "095bc98209e7e065dae62045b13b175b2a003ab92a17fbbec603d7fd4540b650",
+        "search.py": "103c9660993275e6ed590843517cc026b135bddf0b48918324452a536575edf2"
+      },
+      "parameters": {
+        "repeats": 3,
+        "top_k": 3,
+        "budget_bytes": 8192,
+        "mode": "summary",
+        "format": "json"
+      },
+      "measurement_notes": [
+        "Latency includes catalog/schema reading, validation, ranking and serialization; excludes Python process startup.",
+        "Token estimate is ceil(rendered UTF-8 bytes/4), not a tokenizer measurement.",
+        "Precision@K uses K as denominator, including unfilled slots; precision_returned uses actual returned count.",
+        "Recall and hit@1 are undefined for empty relevance sets; gap behavior is reported separately.",
+        "Unsupported-query false-positive rate counts queries returning any entry divided by unsupported queries; it is not a document-level FPR.",
+        "Empty precision_returned ratios are undefined; its macro denominator is reported separately.",
+        "Budget exhaustion is reported separately from no-match; neither proves a coverage gap.",
+        "Queries are declared by the implementation agent; no independently judged held-out evaluation."
+      ],
+      "summary": {
+        "scenarios": 32,
+        "covered_scenarios": 27,
+        "coverage_gaps": 5,
+        "mean_recall_covered": 0.9691358024691358,
+        "hit_at_1_covered": 1,
+        "mean_precision_at_k_covered": 0.37037037037037035,
+        "mean_precision_returned_covered_nonempty": 0.7037037037037037,
+        "precision_returned_denominator_queries": 27,
+        "gap_no_result_count": 5,
+        "false_positive_rate_unsupported": 0,
+        "covered_no_result_count": 0,
+        "status_counts": {
+          "no-results": 5,
+          "ok": 27
+        },
+        "median_scenario_latency_ms": 106.66544250000001,
+        "mean_context_bytes": 5068.5,
+        "mean_estimated_tokens": 1267.59375,
+        "verified_entry_fraction": 1.0,
+        "task_correctness": null,
+        "agent_without_retrieval": null,
+        "agent_with_retrieval": null,
+        "token_savings": null,
+        "mrr_covered": 1.0,
+        "ndcg_at_k_covered": 0.9769817714723733
+      },
+      "results": [
+        {
+          "id": "genai-vae-gan",
+          "split": "dev",
+          "query": "VAE vs GAN ELBO reparameterization mode collapse",
+          "relevant_ids": [
+            "genai-foundations-vae",
+            "genai-gans"
+          ],
+          "precision_at_k": 0.6666666666666666,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "genai-foundations-vae",
+            "genai-gans"
+          ],
+          "latency_ms_median": 106.779447,
+          "latency_ms_min": 102.474171,
+          "latency_ms_max": 106.932635,
+          "context_bytes": 6427,
+          "estimated_tokens": 1607,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "genai-diffusion",
+          "split": "dev",
+          "query": "diffusion noise schedules DDPM DDIM Classifier-Free Guidance",
+          "relevant_ids": [
+            "genai-diffusion"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "genai-diffusion"
+          ],
+          "latency_ms_median": 101.279822,
+          "latency_ms_min": 101.259265,
+          "latency_ms_max": 103.183394,
+          "context_bytes": 4627,
+          "estimated_tokens": 1157,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "llm-kv-cache",
+          "split": "dev",
+          "query": "KV cache prefill decode top-p sampling TTFT",
+          "relevant_ids": [
+            "llm-inference-selection"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "llm-inference-selection"
+          ],
+          "latency_ms_median": 102.115084,
+          "latency_ms_min": 101.189727,
+          "latency_ms_max": 104.533056,
+          "context_bytes": 3764,
+          "estimated_tokens": 941,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "llm-tokenization",
+          "split": "dev",
+          "query": "Byte Pair Encoding BPE tokenization Vietnamese token counts",
+          "relevant_ids": [
+            "llm-tokenization"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "llm-tokenization",
+            "nlp-vietnamese-processing"
+          ],
+          "latency_ms_median": 105.264938,
+          "latency_ms_min": 102.165608,
+          "latency_ms_max": 106.009198,
+          "context_bytes": 7081,
+          "estimated_tokens": 1771,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "llm-gqa-rope",
+          "split": "dev",
+          "query": "Grouped-Query Attention RoPE RMSNorm Mixture of Experts",
+          "relevant_ids": [
+            "llm-architecture-scaling"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "llm-architecture-scaling"
+          ],
+          "latency_ms_median": 105.911311,
+          "latency_ms_min": 102.736596,
+          "latency_ms_max": 111.903129,
+          "context_bytes": 4109,
+          "estimated_tokens": 1028,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "emb-sim",
+          "split": "dev",
+          "query": "embedding similarity cosine HNSW IVF Product Quantization",
+          "relevant_ids": [
+            "llm-embeddings-ann"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "llm-embeddings-ann",
+            "nlp-embeddings-similarity"
+          ],
+          "latency_ms_median": 130.895943,
+          "latency_ms_min": 109.288497,
+          "latency_ms_max": 139.319637,
+          "context_bytes": 7302,
+          "estimated_tokens": 1826,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "ret-bm25-hybrid",
+          "split": "dev",
+          "query": "BM25 hybrid retrieval Reciprocal Rank Fusion MMR",
+          "relevant_ids": [
+            "llm-lexical-hybrid-retrieval"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "llm-lexical-hybrid-retrieval"
+          ],
+          "latency_ms_median": 109.274637,
+          "latency_ms_min": 106.878871,
+          "latency_ms_max": 109.845851,
+          "context_bytes": 3626,
+          "estimated_tokens": 907,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rag-chunking",
+          "split": "dev",
+          "query": "RAG chunking strategies parent-child hierarchical metadata",
+          "relevant_ids": [
+            "rag-architecture-chunking"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "rag-architecture-chunking"
+          ],
+          "latency_ms_median": 101.135933,
+          "latency_ms_min": 100.434546,
+          "latency_ms_max": 105.076098,
+          "context_bytes": 3163,
+          "estimated_tokens": 791,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "ft-lora-qlora",
+          "split": "dev",
+          "query": "LoRA vs QLoRA low-rank adaptation adapter merging",
+          "relevant_ids": [
+            "llm-peft-lora"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "llm-peft-lora",
+            "llm-lexical-hybrid-retrieval"
+          ],
+          "latency_ms_median": 106.897237,
+          "latency_ms_min": 106.676182,
+          "latency_ms_max": 109.160878,
+          "context_bytes": 7556,
+          "estimated_tokens": 1889,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "ft-quant-vram",
+          "split": "dev",
+          "query": "GPU memory estimation FP16 INT4 NF4 gradient checkpointing",
+          "relevant_ids": [
+            "llm-quantization-memory"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "llm-quantization-memory",
+            "dl-pytorch-cnn"
+          ],
+          "latency_ms_median": 104.37113,
+          "latency_ms_min": 101.777342,
+          "latency_ms_max": 106.543693,
+          "context_bytes": 7298,
+          "estimated_tokens": 1825,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "agent-orch",
+          "split": "dev",
+          "query": "ReAct Plan-and-Execute agent orchestration state machine",
+          "relevant_ids": [
+            "agent-foundations-patterns"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "agent-foundations-patterns",
+            "cloud-iac-terraform"
+          ],
+          "latency_ms_median": 100.217692,
+          "latency_ms_min": 100.049223,
+          "latency_ms_max": 100.786471,
+          "context_bytes": 6606,
+          "estimated_tokens": 1652,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "agent-multi",
+          "split": "dev",
+          "query": "multi-agent coordination LangGraph AutoGen OpenAI Agents SDK",
+          "relevant_ids": [
+            "agent-multi-agent-frameworks"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "agent-multi-agent-frameworks",
+            "agent-foundations-patterns"
+          ],
+          "latency_ms_median": 107.944003,
+          "latency_ms_min": 105.836391,
+          "latency_ms_max": 110.786009,
+          "context_bytes": 7553,
+          "estimated_tokens": 1889,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "mcp-perms",
+          "split": "dev",
+          "query": "MCP tool permissions tool poisoning path traversal SSRF",
+          "relevant_ids": [
+            "mcp-integration-security"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "mcp-integration-security",
+            "mcp-tool-calling-protocol"
+          ],
+          "latency_ms_median": 112.073085,
+          "latency_ms_min": 100.335446,
+          "latency_ms_max": 118.419873,
+          "context_bytes": 6564,
+          "estimated_tokens": 1641,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "ctx-compress",
+          "split": "dev",
+          "query": "context compression conversation compaction project context recovery",
+          "relevant_ids": [
+            "context-compression-recovery"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "context-compression-recovery",
+            "context-engineering-assembly"
+          ],
+          "latency_ms_median": 111.579646,
+          "latency_ms_min": 108.948392,
+          "latency_ms_max": 122.95533,
+          "context_bytes": 6127,
+          "estimated_tokens": 1532,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "agent-mem",
+          "split": "dev",
+          "query": "agent memory episodic semantic procedural memory poisoning",
+          "relevant_ids": [
+            "agent-memory-architectures"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "agent-memory-architectures",
+            "llm-quantization-memory"
+          ],
+          "latency_ms_median": 138.458904,
+          "latency_ms_min": 117.161691,
+          "latency_ms_max": 176.030927,
+          "context_bytes": 6637,
+          "estimated_tokens": 1660,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "safety-inj-halluc",
+          "split": "dev",
+          "query": "prompt injection defense hallucination mitigation abstention",
+          "relevant_ids": [
+            "safety-hallucination-injection"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "safety-hallucination-injection",
+            "db-operations-security"
+          ],
+          "latency_ms_median": 103.920196,
+          "latency_ms_min": 103.51146,
+          "latency_ms_max": 120.167084,
+          "context_bytes": 7158,
+          "estimated_tokens": 1790,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-dpo-rlhf",
+          "split": "held-out",
+          "query": "Direct Preference Optimization DPO vs RLHF reward overoptimization",
+          "relevant_ids": [
+            "llm-training-alignment"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "llm-training-alignment",
+            "bd-apache-spark"
+          ],
+          "latency_ms_median": 131.579403,
+          "latency_ms_min": 107.400048,
+          "latency_ms_max": 134.710822,
+          "context_bytes": 6721,
+          "estimated_tokens": 1681,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-rag-eval",
+          "split": "held-out",
+          "query": "RAG evaluation nDCG faithfulness citation accuracy LLM judge",
+          "relevant_ids": [
+            "rag-evaluation-grounding"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "rag-evaluation-grounding",
+            "safety-agent-evaluation"
+          ],
+          "latency_ms_median": 106.141767,
+          "latency_ms_min": 105.43681,
+          "latency_ms_max": 180.574136,
+          "context_bytes": 6084,
+          "estimated_tokens": 1521,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-vectordb",
+          "split": "held-out",
+          "query": "FAISS Chroma Qdrant Milvus pgvector GraphRAG CRAG",
+          "relevant_ids": [
+            "rag-advanced-vectordb"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "rag-advanced-vectordb"
+          ],
+          "latency_ms_median": 116.405286,
+          "latency_ms_min": 108.539242,
+          "latency_ms_max": 148.034293,
+          "context_bytes": 3685,
+          "estimated_tokens": 922,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-mcp-proto",
+          "split": "held-out",
+          "query": "Model Context Protocol JSON-RPC stdio Streamable HTTP",
+          "relevant_ids": [
+            "mcp-tool-calling-protocol"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "mcp-tool-calling-protocol"
+          ],
+          "latency_ms_median": 114.358065,
+          "latency_ms_min": 107.285672,
+          "latency_ms_max": 118.030821,
+          "context_bytes": 3239,
+          "estimated_tokens": 810,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-ctx-budget",
+          "split": "held-out",
+          "query": "Lost in the Middle progressive disclosure context budget allocator",
+          "relevant_ids": [
+            "context-engineering-assembly"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "context-engineering-assembly"
+          ],
+          "latency_ms_median": 109.046132,
+          "latency_ms_min": 104.149991,
+          "latency_ms_max": 113.311637,
+          "context_bytes": 3209,
+          "estimated_tokens": 803,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-agent-rel",
+          "split": "held-out",
+          "query": "step limits retry budgets loop detection human approval gate",
+          "relevant_ids": [
+            "agent-reliability-controls"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "agent-reliability-controls",
+            "rl-environments-reproducibility"
+          ],
+          "latency_ms_median": 103.225831,
+          "latency_ms_min": 102.966341,
+          "latency_ms_max": 103.820838,
+          "context_bytes": 7338,
+          "estimated_tokens": 1835,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-owasp-nist",
+          "split": "held-out",
+          "query": "OWASP LLM Top 10 NIST AI RMF secret redaction denial-of-wallet",
+          "relevant_ids": [
+            "safety-security-responsible-ai"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "safety-security-responsible-ai",
+            "agent-foundations-patterns"
+          ],
+          "latency_ms_median": 108.219723,
+          "latency_ms_min": 105.205084,
+          "latency_ms_max": 118.456234,
+          "context_bytes": 7122,
+          "estimated_tokens": 1781,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "heldout-agent-eval",
+          "split": "held-out",
+          "query": "evaluate AI agent reliability pass@k tool-call argument correctness",
+          "relevant_ids": [
+            "safety-agent-evaluation"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "safety-agent-evaluation",
+            "agent-foundations-patterns"
+          ],
+          "latency_ms_median": 105.709428,
+          "latency_ms_min": 104.860726,
+          "latency_ms_max": 118.051405,
+          "context_bytes": 6592,
+          "estimated_tokens": 1648,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "ambig-agent",
+          "split": "held-out",
+          "query": "agent state policy",
+          "relevant_ids": [
+            "agent-foundations-patterns",
+            "rl-mdp-bellman",
+            "safety-security-responsible-ai"
+          ],
+          "precision_at_k": 0.6666666666666666,
+          "precision_returned": 1.0,
+          "recall": 0.6666666666666666,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "agent-foundations-patterns",
+            "safety-security-responsible-ai"
+          ],
+          "latency_ms_median": 106.551438,
+          "latency_ms_min": 102.900917,
+          "latency_ms_max": 114.004083,
+          "context_bytes": 7010,
+          "estimated_tokens": 1753,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 0.7653606369886217
+        },
+        {
+          "id": "ambig-memory",
+          "split": "held-out",
+          "query": "memory CUDA agent memory",
+          "relevant_ids": [
+            "llm-quantization-memory",
+            "agent-memory-architectures"
+          ],
+          "precision_at_k": 0.3333333333333333,
+          "precision_returned": 0.5,
+          "recall": 0.5,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "agent-memory-architectures",
+            "dl-pytorch-cnn"
+          ],
+          "latency_ms_median": 106.196444,
+          "latency_ms_min": 103.846359,
+          "latency_ms_max": 111.609727,
+          "context_bytes": 7602,
+          "estimated_tokens": 1901,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 0.6131471927654584
+        },
+        {
+          "id": "ambig-alignment",
+          "split": "held-out",
+          "query": "multimodal alignment RLHF",
+          "relevant_ids": [
+            "genai-multimodal",
+            "llm-training-alignment"
+          ],
+          "precision_at_k": 0.6666666666666666,
+          "precision_returned": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1,
+          "gap_returned_no_results": null,
+          "false_positive_query": null,
+          "returned_ids": [
+            "genai-multimodal",
+            "llm-training-alignment"
+          ],
+          "latency_ms_median": 100.694178,
+          "latency_ms_min": 99.636864,
+          "latency_ms_max": 105.26547,
+          "context_bytes": 6427,
+          "estimated_tokens": 1607,
+          "retrieval_status": "ok",
+          "reciprocal_rank": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "gap-fpga",
+          "split": "held-out",
+          "query": "Verilog RTL FPGA synthesis timing closure",
+          "relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 109.976761,
+          "latency_ms_min": 105.989407,
+          "latency_ms_max": 110.186721,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "gap-flutter",
+          "split": "held-out",
+          "query": "Flutter Dart Riverpod widget tree animation",
+          "relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 108.394144,
+          "latency_ms_min": 106.346313,
+          "latency_ms_max": 124.680679,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "gap-sap-abap",
+          "split": "held-out",
+          "query": "SAP ABAP ERP BAPI ledger posting",
+          "relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 105.612299,
+          "latency_ms_min": 104.868334,
+          "latency_ms_max": 109.315854,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "gap-blender",
+          "split": "held-out",
+          "query": "Blender Cycles raytracing UV unwrapping shader",
+          "relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 107.766802,
+          "latency_ms_min": 106.568634,
+          "latency_ms_max": 108.201318,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        },
+        {
+          "id": "gap-cobol",
+          "split": "held-out",
+          "query": "COBOL mainframe JCL CICS copybook",
+          "relevant_ids": [],
+          "precision_at_k": 0.0,
+          "precision_returned": null,
+          "recall": null,
+          "hit_at_1": null,
+          "gap_returned_no_results": true,
+          "false_positive_query": false,
+          "returned_ids": [],
+          "latency_ms_median": 105.807439,
+          "latency_ms_min": 103.100767,
+          "latency_ms_max": 108.405789,
+          "context_bytes": 313,
+          "estimated_tokens": 79,
+          "retrieval_status": "no-results"
+        }
+      ],
+      "original_scenarios_sha256": "091fab712d1c65765d6d261c9b3d5b625fb857e3a6a4e00733dffeb01328de39"
+    }
+  }
+}

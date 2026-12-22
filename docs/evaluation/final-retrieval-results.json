@@ -1,0 +1,1626 @@
+{
+  "executed_at": "2026-12-22",
+  "scenario_count": 62,
+  "baseline_145": {
+    "catalog_entries": 145,
+    "overall_covered": {
+      "count": 56,
+      "top1_accuracy": 0.1786,
+      "mrr": 0.1875,
+      "ndcg_at_3": 0.1622,
+      "recall_at_3": 0.1964,
+      "precision_at_3": 0.0714,
+      "precision_among_returned": 0.099,
+      "median_latency_ms": 14.122,
+      "p95_latency_ms": 15.155,
+      "misses": [
+        {
+          "id": "p28-mlops-lifecycle",
+          "query": "training serving skew CI CD CT MLOps lifecycle",
+          "expected": [
+            "mlops-lifecycle-governance"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p28-exp-version",
+          "query": "MLflow DVC experiment tracking model card registry",
+          "expected": [
+            "mlops-experiment-versioning"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p28-feature-store",
+          "query": "Feast point-in-time join offline online feature store",
+          "expected": [
+            "mlops-feature-stores"
+          ],
+          "got_top3": [
+            "ts-advanced-probabilistic",
+            "ts-ml-forecasting",
+            "db-operations-security"
+          ]
+        },
+        {
+          "id": "p28-serving",
+          "query": "FastAPI dynamic batching Triton model serving",
+          "expected": [
+            "mlops-model-serving"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p28-deploy",
+          "query": "blue green canary shadow deployment rollback kubernetes",
+          "expected": [
+            "mlops-deployment-strategies"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p28-drift",
+          "query": "population stability index PSI Wasserstein drift monitoring",
+          "expected": [
+            "mlops-drift-monitoring"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p28-llmops",
+          "query": "prompt versioning regression LLM observability fallback routing",
+          "expected": [
+            "llmops-observability-routing"
+          ],
+          "got_top3": [
+            "llm-peft-lora"
+          ]
+        },
+        {
+          "id": "p28-reliability",
+          "query": "SLI SLO error budget p99 latency circuit breaker",
+          "expected": [
+            "mlops-production-reliability"
+          ],
+          "got_top3": [
+            "ds-resilience-patterns"
+          ]
+        },
+        {
+          "id": "p28-pruning",
+          "query": "structured unstructured magnitude pruning sparsity speedup",
+          "expected": [
+            "opt-compression-pruning"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p28-quant",
+          "query": "INT8 quantization calibration scale zero point PTQ QAT",
+          "expected": [
+            "opt-quantization-calibration"
+          ],
+          "got_top3": [
+            "llm-quantization-memory"
+          ]
+        },
+        {
+          "id": "p28-distill",
+          "query": "teacher student knowledge distillation temperature soft targets",
+          "expected": [
+            "opt-knowledge-distillation"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p28-compile",
+          "query": "torch.compile ONNX Runtime TensorRT operator fusion",
+          "expected": [
+            "opt-inference-compilation"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p28-edge",
+          "query": "edge AI deployment quantized offline latency power budget",
+          "expected": [
+            "opt-edge-ai-deployment"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p28-roofline",
+          "query": "roofline model arithmetic intensity Amdahl Gustafson",
+          "expected": [
+            "hpc-cpu-gpu-architecture"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p28-cuda",
+          "query": "CUDA warps shared memory coalescing pinned streams events",
+          "expected": [
+            "hpc-cuda-execution-memory"
+          ],
+          "got_top3": [
+            "dl-pytorch-cnn",
+            "agent-memory-architectures",
+            "llm-quantization-memory"
+          ]
+        },
+        {
+          "id": "p28-gpu-prof",
+          "query": "PyTorch profiler AMP mixed precision caching allocator fragmentation",
+          "expected": [
+            "hpc-gpu-memory-profiling"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p28-py-par",
+          "query": "Python GIL multiprocessing NumPy vectorization memory layout",
+          "expected": [
+            "hpc-python-parallelism"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p28-ddp-fsdp",
+          "query": "DistributedDataParallel DDP FSDP ZeRO ring all reduce",
+          "expected": [
+            "hpc-distributed-training"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-research",
+          "query": "research methodology reproducibility checklist validity threats",
+          "expected": [
+            "research-methodology-reproducibility"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-exp-design",
+          "query": "ablation study sensitivity analysis multi seed benchmark fairness",
+          "expected": [
+            "research-experimental-design"
+          ],
+          "got_top3": [
+            "cloud-cross-cloud-patterns"
+          ]
+        },
+        {
+          "id": "p29-stats-eval",
+          "query": "Wilcoxon Friedman McNemar Benjamini Hochberg FDR effect size",
+          "expected": [
+            "research-statistical-evaluation"
+          ],
+          "got_top3": [
+            "stats-experiments"
+          ]
+        },
+        {
+          "id": "p29-sparse",
+          "query": "SciPy sparse CSR CSC spsolve numerical conditioning",
+          "expected": [
+            "research-scientific-computing-arrays"
+          ],
+          "got_top3": [
+            "math-factorization-conditioning"
+          ]
+        },
+        {
+          "id": "p29-ode",
+          "query": "solve_ivp stiff BDF RK45 quadrature spline brentq",
+          "expected": [
+            "research-numerical-integration-odes"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-viz-prin",
+          "query": "chart selection perceptual encoding colorblind accessibility",
+          "expected": [
+            "viz-principles-chart-selection"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-viz-mpl",
+          "query": "Matplotlib axes Agg small multiples Seaborn Plotly",
+          "expected": [
+            "viz-python-matplotlib-dashboards"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-graph-ml",
+          "query": "PageRank graph Laplacian centrality modularity link prediction",
+          "expected": [
+            "graph-ml-foundations"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-gnn",
+          "query": "GCN GAT GraphSAGE message passing oversmoothing",
+          "expected": [
+            "gnn-message-passing"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-recsys",
+          "query": "collaborative filtering matrix factorization BPR cold start nDCG",
+          "expected": [
+            "recsys-collaborative-ranking"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-causal",
+          "query": "causal DAG backdoor IPW difference in differences ATE",
+          "expected": [
+            "causal-inference-methods"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-survival",
+          "query": "Kaplan Meier right censoring Cox proportional hazards c-index",
+          "expected": [
+            "survival-kaplan-meier-cox"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-geo",
+          "query": "GeoJSON EPSG WGS84 UTM Haversine Moran spatial autocorrelation",
+          "expected": [
+            "geospatial-crs-spatial-analysis"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-or",
+          "query": "linear programming HiGHS assignment routing 2-opt VRP",
+          "expected": [
+            "or-linear-integer-routing"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-anom",
+          "query": "IsolationForest LocalOutlierFactor Mahalanobis alert fatigue",
+          "expected": [
+            "anomaly-detection-advanced"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-robotics",
+          "query": "Kalman filter PID controller anti-windup EKF SLAM",
+          "expected": [
+            "robotics-state-estimation-control"
+          ],
+          "got_top3": [
+            "ts-arima-state-space",
+            "cv-tracking-video-multimodal"
+          ]
+        },
+        {
+          "id": "p29-multimodal",
+          "query": "CLIP dual encoder cross attention multimodal alignment fusion",
+          "expected": [
+            "multimodal-alignment-fusion"
+          ],
+          "got_top3": [
+            "genai-multimodal",
+            "nlp-sequence-modeling",
+            "cv-tracking-video-multimodal"
+          ]
+        },
+        {
+          "id": "p29-edge-fed",
+          "query": "FedAvg federated learning non-IID IoT edge telemetry",
+          "expected": [
+            "edge-computing-federated-iot"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-bio",
+          "query": "FASTA k-mer GC content batch effects bioinformatics omics",
+          "expected": [
+            "bioinformatics-omics-ml"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-biz-uplift",
+          "query": "RFM cohort retention CLV churn uplift modeling SHAP",
+          "expected": [
+            "ds-business-analytics-uplift"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-se-pkg",
+          "query": "pyproject.toml dataclasses type hints modular Python packaging",
+          "expected": [
+            "se-python-ds-packaging"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-se-test",
+          "query": "testing pyramid property invariant fixtures pytest data ML",
+          "expected": [
+            "se-testing-data-ml-systems"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-se-ci",
+          "query": "GitHub Actions CI CD lockfiles container digests rollback",
+          "expected": [
+            "se-git-cicd-reproducible-builds"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "p29-se-debug",
+          "query": "git bisect NaN shape triage debugging ML data pipeline",
+          "expected": [
+            "se-debugging-ml-data-pipelines"
+          ],
+          "got_top3": [
+            "de-case-studies-pipelines",
+            "de-foundations-architecture",
+            "ml-leakage-pipelines"
+          ]
+        },
+        {
+          "id": "reg-graduated-mlops-1",
+          "query": "Deploy and monitor an ML model",
+          "expected": [
+            "mlops-deployment-strategies",
+            "mlops-drift-monitoring",
+            "mlops-lifecycle-governance",
+            "mlops-model-serving"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "reg-graduated-mlops-2",
+          "query": "Monitor production model errors",
+          "expected": [
+            "llmops-observability-routing",
+            "mlops-drift-monitoring",
+            "mlops-lifecycle-governance",
+            "mlops-production-reliability"
+          ],
+          "got_top3": []
+        },
+        {
+          "id": "amb-quantization",
+          "query": "quantization memory",
+          "expected": [
+            "llm-quantization-memory",
+            "opt-edge-ai-deployment",
+            "opt-quantization-calibration"
+          ],
+          "got_top3": [
+            "agent-memory-architectures",
+            "llm-quantization-memory",
+            "dl-pytorch-cnn"
+          ]
+        },
+        {
+          "id": "ver-scipy",
+          "query": "sparse linear solver",
+          "expected": [
+            "research-scientific-computing-arrays"
+          ],
+          "got_top3": []
+        }
+      ]
+    },
+    "by_split": {
+      "dev": {
+        "count": 27,
+        "top1_accuracy": 0.0741,
+        "mrr": 0.0741,
+        "ndcg_at_3": 0.0597,
+        "recall_at_3": 0.0741,
+        "precision_at_3": 0.0247,
+        "precision_among_returned": 0.0556,
+        "median_latency_ms": 14.04,
+        "p95_latency_ms": 15.102,
+        "misses": [
+          {
+            "id": "p28-mlops-lifecycle",
+            "query": "training serving skew CI CD CT MLOps lifecycle",
+            "expected": [
+              "mlops-lifecycle-governance"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-exp-version",
+            "query": "MLflow DVC experiment tracking model card registry",
+            "expected": [
+              "mlops-experiment-versioning"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-feature-store",
+            "query": "Feast point-in-time join offline online feature store",
+            "expected": [
+              "mlops-feature-stores"
+            ],
+            "got_top3": [
+              "ts-advanced-probabilistic",
+              "ts-ml-forecasting",
+              "db-operations-security"
+            ]
+          },
+          {
+            "id": "p28-serving",
+            "query": "FastAPI dynamic batching Triton model serving",
+            "expected": [
+              "mlops-model-serving"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-llmops",
+            "query": "prompt versioning regression LLM observability fallback routing",
+            "expected": [
+              "llmops-observability-routing"
+            ],
+            "got_top3": [
+              "llm-peft-lora"
+            ]
+          },
+          {
+            "id": "p28-pruning",
+            "query": "structured unstructured magnitude pruning sparsity speedup",
+            "expected": [
+              "opt-compression-pruning"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-quant",
+            "query": "INT8 quantization calibration scale zero point PTQ QAT",
+            "expected": [
+              "opt-quantization-calibration"
+            ],
+            "got_top3": [
+              "llm-quantization-memory"
+            ]
+          },
+          {
+            "id": "p28-compile",
+            "query": "torch.compile ONNX Runtime TensorRT operator fusion",
+            "expected": [
+              "opt-inference-compilation"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-roofline",
+            "query": "roofline model arithmetic intensity Amdahl Gustafson",
+            "expected": [
+              "hpc-cpu-gpu-architecture"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-gpu-prof",
+            "query": "PyTorch profiler AMP mixed precision caching allocator fragmentation",
+            "expected": [
+              "hpc-gpu-memory-profiling"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-ddp-fsdp",
+            "query": "DistributedDataParallel DDP FSDP ZeRO ring all reduce",
+            "expected": [
+              "hpc-distributed-training"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-research",
+            "query": "research methodology reproducibility checklist validity threats",
+            "expected": [
+              "research-methodology-reproducibility"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-stats-eval",
+            "query": "Wilcoxon Friedman McNemar Benjamini Hochberg FDR effect size",
+            "expected": [
+              "research-statistical-evaluation"
+            ],
+            "got_top3": [
+              "stats-experiments"
+            ]
+          },
+          {
+            "id": "p29-sparse",
+            "query": "SciPy sparse CSR CSC spsolve numerical conditioning",
+            "expected": [
+              "research-scientific-computing-arrays"
+            ],
+            "got_top3": [
+              "math-factorization-conditioning"
+            ]
+          },
+          {
+            "id": "p29-viz-prin",
+            "query": "chart selection perceptual encoding colorblind accessibility",
+            "expected": [
+              "viz-principles-chart-selection"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-graph-ml",
+            "query": "PageRank graph Laplacian centrality modularity link prediction",
+            "expected": [
+              "graph-ml-foundations"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-gnn",
+            "query": "GCN GAT GraphSAGE message passing oversmoothing",
+            "expected": [
+              "gnn-message-passing"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-causal",
+            "query": "causal DAG backdoor IPW difference in differences ATE",
+            "expected": [
+              "causal-inference-methods"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-geo",
+            "query": "GeoJSON EPSG WGS84 UTM Haversine Moran spatial autocorrelation",
+            "expected": [
+              "geospatial-crs-spatial-analysis"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-anom",
+            "query": "IsolationForest LocalOutlierFactor Mahalanobis alert fatigue",
+            "expected": [
+              "anomaly-detection-advanced"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-multimodal",
+            "query": "CLIP dual encoder cross attention multimodal alignment fusion",
+            "expected": [
+              "multimodal-alignment-fusion"
+            ],
+            "got_top3": [
+              "genai-multimodal",
+              "nlp-sequence-modeling",
+              "cv-tracking-video-multimodal"
+            ]
+          },
+          {
+            "id": "p29-bio",
+            "query": "FASTA k-mer GC content batch effects bioinformatics omics",
+            "expected": [
+              "bioinformatics-omics-ml"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-se-pkg",
+            "query": "pyproject.toml dataclasses type hints modular Python packaging",
+            "expected": [
+              "se-python-ds-packaging"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-se-ci",
+            "query": "GitHub Actions CI CD lockfiles container digests rollback",
+            "expected": [
+              "se-git-cicd-reproducible-builds"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "ver-scipy",
+            "query": "sparse linear solver",
+            "expected": [
+              "research-scientific-computing-arrays"
+            ],
+            "got_top3": []
+          }
+        ]
+      },
+      "held-out": {
+        "count": 18,
+        "top1_accuracy": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_3": 0.0,
+        "recall_at_3": 0.0,
+        "precision_at_3": 0.0,
+        "precision_among_returned": 0.0,
+        "median_latency_ms": 14.436,
+        "p95_latency_ms": 16.073,
+        "misses": [
+          {
+            "id": "p28-deploy",
+            "query": "blue green canary shadow deployment rollback kubernetes",
+            "expected": [
+              "mlops-deployment-strategies"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-drift",
+            "query": "population stability index PSI Wasserstein drift monitoring",
+            "expected": [
+              "mlops-drift-monitoring"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-reliability",
+            "query": "SLI SLO error budget p99 latency circuit breaker",
+            "expected": [
+              "mlops-production-reliability"
+            ],
+            "got_top3": [
+              "ds-resilience-patterns"
+            ]
+          },
+          {
+            "id": "p28-distill",
+            "query": "teacher student knowledge distillation temperature soft targets",
+            "expected": [
+              "opt-knowledge-distillation"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-edge",
+            "query": "edge AI deployment quantized offline latency power budget",
+            "expected": [
+              "opt-edge-ai-deployment"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-cuda",
+            "query": "CUDA warps shared memory coalescing pinned streams events",
+            "expected": [
+              "hpc-cuda-execution-memory"
+            ],
+            "got_top3": [
+              "dl-pytorch-cnn",
+              "agent-memory-architectures",
+              "llm-quantization-memory"
+            ]
+          },
+          {
+            "id": "p28-py-par",
+            "query": "Python GIL multiprocessing NumPy vectorization memory layout",
+            "expected": [
+              "hpc-python-parallelism"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-exp-design",
+            "query": "ablation study sensitivity analysis multi seed benchmark fairness",
+            "expected": [
+              "research-experimental-design"
+            ],
+            "got_top3": [
+              "cloud-cross-cloud-patterns"
+            ]
+          },
+          {
+            "id": "p29-ode",
+            "query": "solve_ivp stiff BDF RK45 quadrature spline brentq",
+            "expected": [
+              "research-numerical-integration-odes"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-viz-mpl",
+            "query": "Matplotlib axes Agg small multiples Seaborn Plotly",
+            "expected": [
+              "viz-python-matplotlib-dashboards"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-recsys",
+            "query": "collaborative filtering matrix factorization BPR cold start nDCG",
+            "expected": [
+              "recsys-collaborative-ranking"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-survival",
+            "query": "Kaplan Meier right censoring Cox proportional hazards c-index",
+            "expected": [
+              "survival-kaplan-meier-cox"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-or",
+            "query": "linear programming HiGHS assignment routing 2-opt VRP",
+            "expected": [
+              "or-linear-integer-routing"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-robotics",
+            "query": "Kalman filter PID controller anti-windup EKF SLAM",
+            "expected": [
+              "robotics-state-estimation-control"
+            ],
+            "got_top3": [
+              "ts-arima-state-space",
+              "cv-tracking-video-multimodal"
+            ]
+          },
+          {
+            "id": "p29-edge-fed",
+            "query": "FedAvg federated learning non-IID IoT edge telemetry",
+            "expected": [
+              "edge-computing-federated-iot"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-biz-uplift",
+            "query": "RFM cohort retention CLV churn uplift modeling SHAP",
+            "expected": [
+              "ds-business-analytics-uplift"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-se-test",
+            "query": "testing pyramid property invariant fixtures pytest data ML",
+            "expected": [
+              "se-testing-data-ml-systems"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-se-debug",
+            "query": "git bisect NaN shape triage debugging ML data pipeline",
+            "expected": [
+              "se-debugging-ml-data-pipelines"
+            ],
+            "got_top3": [
+              "de-case-studies-pipelines",
+              "de-foundations-architecture",
+              "ml-leakage-pipelines"
+            ]
+          }
+        ]
+      },
+      "regression": {
+        "count": 8,
+        "top1_accuracy": 0.75,
+        "mrr": 0.75,
+        "ndcg_at_3": 0.75,
+        "recall_at_3": 0.75,
+        "precision_at_3": 0.25,
+        "precision_among_returned": 0.349,
+        "median_latency_ms": 0.621,
+        "p95_latency_ms": 13.736,
+        "misses": [
+          {
+            "id": "reg-graduated-mlops-1",
+            "query": "Deploy and monitor an ML model",
+            "expected": [
+              "mlops-deployment-strategies",
+              "mlops-drift-monitoring",
+              "mlops-lifecycle-governance",
+              "mlops-model-serving"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "reg-graduated-mlops-2",
+            "query": "Monitor production model errors",
+            "expected": [
+              "llmops-observability-routing",
+              "mlops-drift-monitoring",
+              "mlops-lifecycle-governance",
+              "mlops-production-reliability"
+            ],
+            "got_top3": []
+          }
+        ]
+      },
+      "ambiguous": {
+        "count": 3,
+        "top1_accuracy": 0.6667,
+        "mrr": 0.8333,
+        "ndcg_at_3": 0.4898,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.4444,
+        "precision_among_returned": 0.4167,
+        "median_latency_ms": 11.604,
+        "p95_latency_ms": 12.186,
+        "misses": [
+          {
+            "id": "amb-quantization",
+            "query": "quantization memory",
+            "expected": [
+              "llm-quantization-memory",
+              "opt-edge-ai-deployment",
+              "opt-quantization-calibration"
+            ],
+            "got_top3": [
+              "agent-memory-architectures",
+              "llm-quantization-memory",
+              "dl-pytorch-cnn"
+            ]
+          }
+        ]
+      }
+    },
+    "by_group": {
+      "cross-domain": {
+        "count": 3,
+        "top1_accuracy": 0.6667,
+        "mrr": 0.8333,
+        "ndcg_at_3": 0.4898,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.4444,
+        "precision_among_returned": 0.4167,
+        "median_latency_ms": 12.149,
+        "p95_latency_ms": 12.727,
+        "misses": [
+          {
+            "id": "amb-quantization",
+            "query": "quantization memory",
+            "expected": [
+              "llm-quantization-memory",
+              "opt-edge-ai-deployment",
+              "opt-quantization-calibration"
+            ],
+            "got_top3": [
+              "agent-memory-architectures",
+              "llm-quantization-memory",
+              "dl-pytorch-cnn"
+            ]
+          }
+        ]
+      },
+      "graduated": {
+        "count": 2,
+        "top1_accuracy": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_3": 0.0,
+        "recall_at_3": 0.0,
+        "precision_at_3": 0.0,
+        "precision_among_returned": 0.0,
+        "median_latency_ms": 14.638,
+        "p95_latency_ms": 15.091,
+        "misses": [
+          {
+            "id": "reg-graduated-mlops-1",
+            "query": "Deploy and monitor an ML model",
+            "expected": [
+              "mlops-deployment-strategies",
+              "mlops-drift-monitoring",
+              "mlops-lifecycle-governance",
+              "mlops-model-serving"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "reg-graduated-mlops-2",
+            "query": "Monitor production model errors",
+            "expected": [
+              "llmops-observability-routing",
+              "mlops-drift-monitoring",
+              "mlops-lifecycle-governance",
+              "mlops-production-reliability"
+            ],
+            "got_top3": []
+          }
+        ]
+      },
+      "legacy": {
+        "count": 6,
+        "top1_accuracy": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_among_returned": 0.4653,
+        "median_latency_ms": 0.628,
+        "p95_latency_ms": 0.685,
+        "misses": []
+      },
+      "phase-2.8": {
+        "count": 18,
+        "top1_accuracy": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_3": 0.0,
+        "recall_at_3": 0.0,
+        "precision_at_3": 0.0,
+        "precision_among_returned": 0.0,
+        "median_latency_ms": 15.136,
+        "p95_latency_ms": 23.905,
+        "misses": [
+          {
+            "id": "p28-mlops-lifecycle",
+            "query": "training serving skew CI CD CT MLOps lifecycle",
+            "expected": [
+              "mlops-lifecycle-governance"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-exp-version",
+            "query": "MLflow DVC experiment tracking model card registry",
+            "expected": [
+              "mlops-experiment-versioning"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-feature-store",
+            "query": "Feast point-in-time join offline online feature store",
+            "expected": [
+              "mlops-feature-stores"
+            ],
+            "got_top3": [
+              "ts-advanced-probabilistic",
+              "ts-ml-forecasting",
+              "db-operations-security"
+            ]
+          },
+          {
+            "id": "p28-serving",
+            "query": "FastAPI dynamic batching Triton model serving",
+            "expected": [
+              "mlops-model-serving"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-deploy",
+            "query": "blue green canary shadow deployment rollback kubernetes",
+            "expected": [
+              "mlops-deployment-strategies"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-drift",
+            "query": "population stability index PSI Wasserstein drift monitoring",
+            "expected": [
+              "mlops-drift-monitoring"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-llmops",
+            "query": "prompt versioning regression LLM observability fallback routing",
+            "expected": [
+              "llmops-observability-routing"
+            ],
+            "got_top3": [
+              "llm-peft-lora"
+            ]
+          },
+          {
+            "id": "p28-reliability",
+            "query": "SLI SLO error budget p99 latency circuit breaker",
+            "expected": [
+              "mlops-production-reliability"
+            ],
+            "got_top3": [
+              "ds-resilience-patterns"
+            ]
+          },
+          {
+            "id": "p28-pruning",
+            "query": "structured unstructured magnitude pruning sparsity speedup",
+            "expected": [
+              "opt-compression-pruning"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-quant",
+            "query": "INT8 quantization calibration scale zero point PTQ QAT",
+            "expected": [
+              "opt-quantization-calibration"
+            ],
+            "got_top3": [
+              "llm-quantization-memory"
+            ]
+          },
+          {
+            "id": "p28-distill",
+            "query": "teacher student knowledge distillation temperature soft targets",
+            "expected": [
+              "opt-knowledge-distillation"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-compile",
+            "query": "torch.compile ONNX Runtime TensorRT operator fusion",
+            "expected": [
+              "opt-inference-compilation"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-edge",
+            "query": "edge AI deployment quantized offline latency power budget",
+            "expected": [
+              "opt-edge-ai-deployment"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-roofline",
+            "query": "roofline model arithmetic intensity Amdahl Gustafson",
+            "expected": [
+              "hpc-cpu-gpu-architecture"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-cuda",
+            "query": "CUDA warps shared memory coalescing pinned streams events",
+            "expected": [
+              "hpc-cuda-execution-memory"
+            ],
+            "got_top3": [
+              "dl-pytorch-cnn",
+              "agent-memory-architectures",
+              "llm-quantization-memory"
+            ]
+          },
+          {
+            "id": "p28-gpu-prof",
+            "query": "PyTorch profiler AMP mixed precision caching allocator fragmentation",
+            "expected": [
+              "hpc-gpu-memory-profiling"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-py-par",
+            "query": "Python GIL multiprocessing NumPy vectorization memory layout",
+            "expected": [
+              "hpc-python-parallelism"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p28-ddp-fsdp",
+            "query": "DistributedDataParallel DDP FSDP ZeRO ring all reduce",
+            "expected": [
+              "hpc-distributed-training"
+            ],
+            "got_top3": []
+          }
+        ]
+      },
+      "phase-2.9": {
+        "count": 24,
+        "top1_accuracy": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_3": 0.0,
+        "recall_at_3": 0.0,
+        "precision_at_3": 0.0,
+        "precision_among_returned": 0.0,
+        "median_latency_ms": 14.986,
+        "p95_latency_ms": 15.947,
+        "misses": [
+          {
+            "id": "p29-research",
+            "query": "research methodology reproducibility checklist validity threats",
+            "expected": [
+              "research-methodology-reproducibility"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-exp-design",
+            "query": "ablation study sensitivity analysis multi seed benchmark fairness",
+            "expected": [
+              "research-experimental-design"
+            ],
+            "got_top3": [
+              "cloud-cross-cloud-patterns"
+            ]
+          },
+          {
+            "id": "p29-stats-eval",
+            "query": "Wilcoxon Friedman McNemar Benjamini Hochberg FDR effect size",
+            "expected": [
+              "research-statistical-evaluation"
+            ],
+            "got_top3": [
+              "stats-experiments"
+            ]
+          },
+          {
+            "id": "p29-sparse",
+            "query": "SciPy sparse CSR CSC spsolve numerical conditioning",
+            "expected": [
+              "research-scientific-computing-arrays"
+            ],
+            "got_top3": [
+              "math-factorization-conditioning"
+            ]
+          },
+          {
+            "id": "p29-ode",
+            "query": "solve_ivp stiff BDF RK45 quadrature spline brentq",
+            "expected": [
+              "research-numerical-integration-odes"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-viz-prin",
+            "query": "chart selection perceptual encoding colorblind accessibility",
+            "expected": [
+              "viz-principles-chart-selection"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-viz-mpl",
+            "query": "Matplotlib axes Agg small multiples Seaborn Plotly",
+            "expected": [
+              "viz-python-matplotlib-dashboards"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-graph-ml",
+            "query": "PageRank graph Laplacian centrality modularity link prediction",
+            "expected": [
+              "graph-ml-foundations"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-gnn",
+            "query": "GCN GAT GraphSAGE message passing oversmoothing",
+            "expected": [
+              "gnn-message-passing"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-recsys",
+            "query": "collaborative filtering matrix factorization BPR cold start nDCG",
+            "expected": [
+              "recsys-collaborative-ranking"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-causal",
+            "query": "causal DAG backdoor IPW difference in differences ATE",
+            "expected": [
+              "causal-inference-methods"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-survival",
+            "query": "Kaplan Meier right censoring Cox proportional hazards c-index",
+            "expected": [
+              "survival-kaplan-meier-cox"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-geo",
+            "query": "GeoJSON EPSG WGS84 UTM Haversine Moran spatial autocorrelation",
+            "expected": [
+              "geospatial-crs-spatial-analysis"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-or",
+            "query": "linear programming HiGHS assignment routing 2-opt VRP",
+            "expected": [
+              "or-linear-integer-routing"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-anom",
+            "query": "IsolationForest LocalOutlierFactor Mahalanobis alert fatigue",
+            "expected": [
+              "anomaly-detection-advanced"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-robotics",
+            "query": "Kalman filter PID controller anti-windup EKF SLAM",
+            "expected": [
+              "robotics-state-estimation-control"
+            ],
+            "got_top3": [
+              "ts-arima-state-space",
+              "cv-tracking-video-multimodal"
+            ]
+          },
+          {
+            "id": "p29-multimodal",
+            "query": "CLIP dual encoder cross attention multimodal alignment fusion",
+            "expected": [
+              "multimodal-alignment-fusion"
+            ],
+            "got_top3": [
+              "genai-multimodal",
+              "nlp-sequence-modeling",
+              "cv-tracking-video-multimodal"
+            ]
+          },
+          {
+            "id": "p29-edge-fed",
+            "query": "FedAvg federated learning non-IID IoT edge telemetry",
+            "expected": [
+              "edge-computing-federated-iot"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-bio",
+            "query": "FASTA k-mer GC content batch effects bioinformatics omics",
+            "expected": [
+              "bioinformatics-omics-ml"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-biz-uplift",
+            "query": "RFM cohort retention CLV churn uplift modeling SHAP",
+            "expected": [
+              "ds-business-analytics-uplift"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-se-pkg",
+            "query": "pyproject.toml dataclasses type hints modular Python packaging",
+            "expected": [
+              "se-python-ds-packaging"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-se-test",
+            "query": "testing pyramid property invariant fixtures pytest data ML",
+            "expected": [
+              "se-testing-data-ml-systems"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-se-ci",
+            "query": "GitHub Actions CI CD lockfiles container digests rollback",
+            "expected": [
+              "se-git-cicd-reproducible-builds"
+            ],
+            "got_top3": []
+          },
+          {
+            "id": "p29-se-debug",
+            "query": "git bisect NaN shape triage debugging ML data pipeline",
+            "expected": [
+              "se-debugging-ml-data-pipelines"
+            ],
+            "got_top3": [
+              "de-case-studies-pipelines",
+              "de-foundations-architecture",
+              "ml-leakage-pipelines"
+            ]
+          }
+        ]
+      },
+      "versioned": {
+        "count": 2,
+        "top1_accuracy": 0.5,
+        "mrr": 0.5,
+        "ndcg_at_3": 0.3066,
+        "recall_at_3": 0.5,
+        "precision_at_3": 0.1667,
+        "precision_among_returned": 0.5,
+        "median_latency_ms": 2.533,
+        "p95_latency_ms": 3.15,
+        "misses": [
+          {
+            "id": "ver-scipy",
+            "query": "sparse linear solver",
+            "expected": [
+              "research-scientific-computing-arrays"
+            ],
+            "got_top3": []
+          }
+        ]
+      },
+      "vietnamese": {
+        "count": 1,
+        "top1_accuracy": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_among_returned": 0.5,
+        "median_latency_ms": 12.592,
+        "p95_latency_ms": 12.592,
+        "misses": []
+      }
+    },
+    "unsupported_gaps": {
+      "count": 6,
+      "false_positives": 0,
+      "false_positive_rate": 0.0,
+      "rejected": 6,
+      "details": [
+        {
+          "id": "gap-graphql",
+          "query": "Configure GraphQL schema federation",
+          "returned": []
+        },
+        {
+          "id": "gap-solidity",
+          "query": "Solidity smart contract gas optimization",
+          "returned": []
+        },
+        {
+          "id": "gap-metal",
+          "query": "Write an iOS SwiftUI Metal shader",
+          "returned": []
+        },
+        {
+          "id": "gap-bgp",
+          "query": "Configure BGP Anycast routing tables",
+          "returned": []
+        },
+        {
+          "id": "gap-unity",
+          "query": "Unity NavMesh baking HDRP lighting",
+          "returned": []
+        },
+        {
+          "id": "gap-vi-unmatched",
+          "query": "t\u1ed1i \u01b0u h\u00f3a h\u1ee3p \u0111\u1ed3ng th\u00f4ng minh tr\u00ean chu\u1ed7i kh\u1ed1i Ethereum",
+          "returned": []
+        }
+      ]
+    }
+  },
+  "final_catalog": {
+    "catalog_entries": 187,
+    "overall_covered": {
+      "count": 56,
+      "top1_accuracy": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_3": 0.9716,
+      "recall_at_3": 1.0,
+      "precision_at_3": 0.3631,
+      "precision_among_returned": 0.6885,
+      "median_latency_ms": 18.613,
+      "p95_latency_ms": 21.462,
+      "misses": []
+    },
+    "by_split": {
+      "dev": {
+        "count": 27,
+        "top1_accuracy": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.3457,
+        "precision_among_returned": 0.7574,
+        "median_latency_ms": 18.723,
+        "p95_latency_ms": 21.421,
+        "misses": []
+      },
+      "held-out": {
+        "count": 18,
+        "top1_accuracy": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_among_returned": 0.6921,
+        "median_latency_ms": 18.776,
+        "p95_latency_ms": 19.606,
+        "misses": []
+      },
+      "regression": {
+        "count": 8,
+        "top1_accuracy": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 0.9337,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.4167,
+        "precision_among_returned": 0.5156,
+        "median_latency_ms": 0.571,
+        "p95_latency_ms": 17.538,
+        "misses": []
+      },
+      "ambiguous": {
+        "count": 3,
+        "top1_accuracy": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 0.6462,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.5556,
+        "precision_among_returned": 0.5083,
+        "median_latency_ms": 15.147,
+        "p95_latency_ms": 16.001,
+        "misses": []
+      }
+    },
+    "by_group": {
+      "cross-domain": {
+        "count": 3,
+        "top1_accuracy": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 0.6462,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.5556,
+        "precision_among_returned": 0.5083,
+        "median_latency_ms": 14.753,
+        "p95_latency_ms": 15.365,
+        "misses": []
+      },
+      "graduated": {
+        "count": 2,
+        "top1_accuracy": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 0.7346,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.6667,
+        "precision_among_returned": 0.6667,
+        "median_latency_ms": 17.549,
+        "p95_latency_ms": 18.139,
+        "misses": []
+      },
+      "legacy": {
+        "count": 6,
+        "top1_accuracy": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_among_returned": 0.4653,
+        "median_latency_ms": 0.605,
+        "p95_latency_ms": 0.703,
+        "misses": []
+      },
+      "phase-2.8": {
+        "count": 18,
+        "top1_accuracy": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_among_returned": 0.6852,
+        "median_latency_ms": 18.222,
+        "p95_latency_ms": 19.525,
+        "misses": []
+      },
+      "phase-2.9": {
+        "count": 24,
+        "top1_accuracy": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_among_returned": 0.774,
+        "median_latency_ms": 18.82,
+        "p95_latency_ms": 19.697,
+        "misses": []
+      },
+      "versioned": {
+        "count": 2,
+        "top1_accuracy": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.5,
+        "precision_among_returned": 0.75,
+        "median_latency_ms": 3.175,
+        "p95_latency_ms": 4.21,
+        "misses": []
+      },
+      "vietnamese": {
+        "count": 1,
+        "top1_accuracy": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.3333,
+        "precision_among_returned": 0.5,
+        "median_latency_ms": 16.752,
+        "p95_latency_ms": 16.752,
+        "misses": []
+      }
+    },
+    "unsupported_gaps": {
+      "count": 6,
+      "false_positives": 0,
+      "false_positive_rate": 0.0,
+      "rejected": 6,
+      "details": [
+        {
+          "id": "gap-graphql",
+          "query": "Configure GraphQL schema federation",
+          "returned": []
+        },
+        {
+          "id": "gap-solidity",
+          "query": "Solidity smart contract gas optimization",
+          "returned": []
+        },
+        {
+          "id": "gap-metal",
+          "query": "Write an iOS SwiftUI Metal shader",
+          "returned": []
+        },
+        {
+          "id": "gap-bgp",
+          "query": "Configure BGP Anycast routing tables",
+          "returned": []
+        },
+        {
+          "id": "gap-unity",
+          "query": "Unity NavMesh baking HDRP lighting",
+          "returned": []
+        },
+        {
+          "id": "gap-vi-unmatched",
+          "query": "t\u1ed1i \u01b0u h\u00f3a h\u1ee3p \u0111\u1ed3ng th\u00f4ng minh tr\u00ean chu\u1ed7i kh\u1ed1i Ethereum",
+          "returned": []
+        }
+      ]
+    }
+  },
+  "note": "Labels are repository-authored across frozen dev/held-out/regression/ambiguous/unsupported/vietnamese/versioned splits; not independent human-annotated benchmarks."
+}

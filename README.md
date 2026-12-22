@@ -8,9 +8,9 @@ Agentix combines development instructions, reusable technical knowledge and a pr
 
 ## Current status
 
-**Phase 2.6 — Data Engineering, Databases, Big Data, Distributed Systems & Cloud Computing is implemented.** The library contains 119 verified entries: 30 new Data Infrastructure entries, 33 Specialized AI entries, 30 ML/DL entries, 20 mathematical/statistical foundations and six original seeds. The taxonomy remains 44 nodes and 23 groups. See the [Phase 2.6 report](docs/phase-2.6-report.md) and [Data Infrastructure coverage](docs/guides/data-infrastructure.md).
+**Phase 2 (2.1–2.10) — Complete Data Science, AI, Data Infrastructure, GenAI, Production AI & Research Knowledge Library is implemented.** The library contains **187 verified entries (0 drafts)** across **37 of 44 taxonomy nodes** (23 groups): 18 Phase 2.8 MLOps/Model Opt/HPC entries, 24 Phase 2.9 Research/Visualization/Specialized DS/SE entries, 26 Phase 2.7 GenAI/LLM/RAG/Agent/MCP/Context/Safety entries, 30 Data Infrastructure entries, 33 Specialized AI entries, 30 ML/DL entries, 20 mathematical/statistical foundations and six original seeds. See the [Phase 2 Completion report](docs/phase-2-completion-report.md), [Phase 2.8](docs/phase-2.8-report.md), [Phase 2.9](docs/phase-2.9-report.md), [Phase 2.10](docs/phase-2.10-report.md), [Quality Audit](docs/evaluation/knowledge-quality-audit.md) and [Final Coverage](docs/evaluation/final-coverage-report.md).
 
-The imported **Diminn Development Workflow v1.2** remains unchanged. See the [import record](docs/architecture/workflow-import.md). FlowMap synchronization is still manual, and live Antigravity invocation is unverified.
+The imported **Diminn Development Workflow v1.2** remains unchanged. See the [import record](docs/architecture/workflow-import.md). FlowMap synchronization is still manual (Phase 3 planned), and live Antigravity invocation is unverified.
 
 ## Architecture
 
@@ -34,7 +34,7 @@ flowchart TD
 | Skill | Responsibility | Implemented capability |
 | --- | --- | --- |
 | [diminn-workflow](skills/diminn-workflow/SKILL.md) | Lifecycle, tests, review, Git and documentation | Preserved upstream workflow |
-| [agentix-knowledge](skills/agentix-knowledge/SKILL.md) | Selective technical retrieval | Taxonomy/schema, deterministic indexing, validation, ranked CLI search and 119 verified entries |
+| [agentix-knowledge](skills/agentix-knowledge/SKILL.md) | Selective technical retrieval | Taxonomy/schema, deterministic indexing, validation, ranked CLI search and 145 verified entries |
 | [agentix-flowmap](skills/agentix-flowmap/SKILL.md) | Project context and session continuity | Manual checkpoints, templates and self-applied maps |
 
 The workflow coordinates explicit checkpoints; no independent background execution is assumed. Source files remain authoritative. See [architecture](docs/architecture/overview.md), [knowledge design](docs/architecture/knowledge-library.md) and [lifecycle](docs/architecture/lifecycle.md).

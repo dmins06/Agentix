@@ -1,0 +1,18 @@
+flowchart TD
+    Q[GenAI, LLM, RAG or Agent query]
+    S[Lexical search with progressive disclosure]
+    G[Generative AI: 4 entries, VAE/GAN/Diffusion/Multimodal]
+    L[LLM, Retrieval, RAG, PEFT, Agents, MCP, Context: 19 entries]
+    R[Responsible AI, Eval and Safety: 3 entries]
+    C[Context Budget Allocator and FlowMap recovery]
+    T[210 CPU tests incl. 12 safety fixtures and 29 CUDA executions]
+    E[Context efficiency benchmarks A-E and evolution proposals]
+    Q --> S
+    S --> G
+    S --> L
+    S --> R
+    L --> C
+    G --> T
+    L --> T
+    R --> T
+    C --> E

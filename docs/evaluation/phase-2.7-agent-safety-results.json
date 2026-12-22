@@ -1,0 +1,8 @@
+{
+  "executed_at": "2026-12-22T06:07:21.588389+00:00",
+  "scope": "12 benign controlled safety fixtures (untrusted doc instructions, unauthorized tool, invalid args, synthetic secret redaction, path traversal, loop cap, budget exhaustion, missing evidence, contradictory evidence, stale context, malicious memory, unauthorized write).",
+  "tests_run": 1,
+  "failures": 0,
+  "errors": 0,
+  "passed": true
+}

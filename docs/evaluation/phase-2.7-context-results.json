@@ -1,0 +1,84 @@
+{
+  "executed_at": "2026-12-22T06:07:04.286986+00:00",
+  "token_estimator": "ceil(UTF-8 bytes / 4); approximate (no external model tokenizer installed)",
+  "caveat": "Context-size and local retrieval measurements only; no controlled end-to-end LLM agent experiment performed.",
+  "benchmark_a_selective_retrieval": {
+    "description": "Full document vs section vs summary vs metadata-first on 5 Phase 2.7 queries (top_k=1).",
+    "modes": {
+      "metadata": {
+        "mean_bytes": 3504.6,
+        "mean_approx_tokens": 877,
+        "median_latency_ms": 89.692,
+        "required_entry_retained": "5/5"
+      },
+      "summary": {
+        "mean_bytes": 3864.8,
+        "mean_approx_tokens": 967,
+        "median_latency_ms": 86.774,
+        "required_entry_retained": "5/5"
+      },
+      "section": {
+        "mean_bytes": 5379.6,
+        "mean_approx_tokens": 1345,
+        "median_latency_ms": 85.2,
+        "required_entry_retained": "5/5"
+      },
+      "full": {
+        "mean_bytes": 8116.4,
+        "mean_approx_tokens": 2030,
+        "median_latency_ms": 119.229,
+        "required_entry_retained": "5/5"
+      }
+    },
+    "summary_vs_full_byte_reduction_pct": 52.4,
+    "section_vs_full_byte_reduction_pct": 33.7
+  },
+  "benchmark_b_lexical_vs_experimental_bm25_rrf": {
+    "description": "Existing lexical matcher vs isolated experimental BM25 and RRF on 27 covered Phase 2.7 queries. No local dense embedding model installed; dense retrieval not fabricated.",
+    "dense_embeddings_available": false,
+    "existing_lexical": {
+      "top_1": 1,
+      "recall_at_3": 0.9691
+    },
+    "experimental_bm25_metadata": {
+      "top_1": 1,
+      "recall_at_3": 1.0
+    },
+    "experimental_lexical_plus_bm25_rrf": {
+      "top_1": 1,
+      "recall_at_3": 1.0
+    }
+  },
+  "benchmark_c_deduplication_and_budget": {
+    "unfiltered_bytes": 1416,
+    "exact_dedup_bytes": 1236,
+    "budgeted_bytes": 396,
+    "byte_reduction_pct": 72.0,
+    "required_facts_retained": true
+  },
+  "benchmark_d_project_context_recovery": {
+    "description": "Static repository snapshot read-volume comparison for locating a retrieval regression; does not claim end-to-end LLM task savings.",
+    "broad_exploration": {
+      "files": 212,
+      "bytes": 1792845,
+      "approx_tokens": 448212
+    },
+    "flowmap_guided": {
+      "files": 4,
+      "bytes": 27393,
+      "approx_tokens": 6849
+    },
+    "task_specific_assembly": {
+      "files": 4,
+      "bytes": 18682,
+      "approx_tokens": 4671
+    },
+    "task_vs_broad_byte_reduction_pct": 99.0
+  },
+  "benchmark_e_memory_and_handoff": {
+    "raw_transcript_bytes": 26000,
+    "structured_state_handoff_bytes": 5110,
+    "required_signals_retained": "6/6",
+    "byte_reduction_pct": 80.3
+  }
+}

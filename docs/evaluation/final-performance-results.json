@@ -1,0 +1,12 @@
+{
+  "catalog_entries": 187,
+  "catalog_bytes": 680553,
+  "catalog_sha256": "ca2009f0b8dc3003e8637f33fd024367dfd01926ce7461919a5382e869df6087",
+  "index_check_passed": true,
+  "index_check_ms": 314.62,
+  "validate_passed": true,
+  "validate_ms": 328.85,
+  "in_process_select_median_ms": 15.725,
+  "in_process_select_p95_ms": 17.13,
+  "cli_cold_median_ms": 349.48
+}

@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "plan": "P07 Agentix \u2014 Phase 2.8 + 2.9 + 2.10 Knowledge Library Completion",
+  "created_at": "2026-12-22",
+  "updated_at": "2026-12-22",
+  "git_baseline": "2863ca3844a3a0d1a94a06cecf4c79a35e53b1bf",
+  "execution_mode": "native-subagents-with-lead-integration",
+  "gpu_policy": "serialized-rtx-3050-lead-only",
+  "shared_files_owner": "agent-00-lead",
+  "tasks": [
+    {
+      "id": "T0-init",
+      "phase": "wave-0",
+      "role": "agent-00-lead",
+      "scope": "Context recovery, baseline freeze, runtime check, task manifest, and authoritative HTTPS URL verification",
+      "dependencies": [],
+      "owned_paths": [
+        "docs/evaluation/phase-2.8-baseline.json",
+        ".agentix/tasks/phase-2-completion.json"
+      ],
+      "deliverables": [
+        "docs/evaluation/phase-2.8-baseline.json",
+        ".agentix/tasks/phase-2-completion.json",
+        "verified URL allowlist"
+      ],
+      "acceptance_criteria": [
+        "Baseline 145 entries and 210 CPU tests confirmed",
+        "Workflow SHA-256 unchanged",
+        "Reachable HTTPS URLs verified on 2026-12-22"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "Baseline 145 entries, SHA-256 f7331279..., 62/67+13/16 HTTPS URLs HTTP 200",
+      "handoff_summary": "Frozen baseline and URL allowlist completed by Lead Agent"
+    },
+    {
+      "id": "T1-mlops",
+      "phase": "phase-2.8",
+      "role": "agent-01-mlops-specialist",
+      "scope": "Author 8 MLOps and LLMOps knowledge entries with self-contained CPU Python examples",
+      "dependencies": [
+        "T0-init"
+      ],
+      "owned_paths": [
+        "skills/agentix-knowledge/references/mlops/"
+      ],
+      "deliverables": [
+        "mlops-lifecycle-governance.md",
+        "mlops-experiment-versioning.md",
+        "mlops-feature-stores.md",
+        "mlops-model-serving.md",
+        "mlops-deployment-strategies.md",
+        "mlops-drift-monitoring.md",
+        "llmops-observability-routing.md",
+        "mlops-production-reliability.md"
+      ],
+      "acceptance_criteria": [
+        "Valid JSON frontmatter per knowledge.schema.json",
+        "Single-paragraph Summary <= 1000 chars",
+        "Exactly one runnable CPU Python code block per entry",
+        "Only verified HTTPS sources cited"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "8/8 entries validated and CPU-executed (subagent ec4d9619-ff4d-402a-a74c-1a15486815ba)",
+      "handoff_summary": "All 8 mlops/ entries delivered"
+    },
+    {
+      "id": "T2-opt-hpc",
+      "phase": "phase-2.8",
+      "role": "agent-02-optimization-hpc-specialist",
+      "scope": "Author 5 Model Optimization and 5 High Performance Computing entries with CPU-safe PyTorch/NumPy examples",
+      "dependencies": [
+        "T0-init"
+      ],
+      "owned_paths": [
+        "skills/agentix-knowledge/references/model-optimization/",
+        "skills/agentix-knowledge/references/high-performance-computing/"
+      ],
+      "deliverables": [
+        "opt-compression-pruning.md",
+        "opt-quantization-calibration.md",
+        "opt-knowledge-distillation.md",
+        "opt-inference-compilation.md",
+        "opt-edge-ai-deployment.md",
+        "hpc-cpu-gpu-architecture.md",
+        "hpc-cuda-execution-memory.md",
+        "hpc-gpu-memory-profiling.md",
+        "hpc-python-parallelism.md",
+        "hpc-distributed-training.md"
+      ],
+      "acceptance_criteria": [
+        "Valid JSON frontmatter and unique slugs",
+        "PyTorch 2.9.1 APIs accurate; absent frameworks marked conceptual",
+        "Exactly one runnable CPU-safe Python code block per entry"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "10/10 entries validated and CPU-executed (subagent c4fa3ec7-47cf-49a0-823e-68331a6e8e59)",
+      "handoff_summary": "5 model-optimization/ + 5 high-performance-computing/ entries delivered"
+    },
+    {
+      "id": "T3-research-viz",
+      "phase": "phase-2.9",
+      "role": "agent-03-research-viz-specialist",
+      "scope": "Author 5 Research/Scientific Computing and 2 Data Visualization entries",
+      "dependencies": [
+        "T0-init"
+      ],
+      "owned_paths": [
+        "skills/agentix-knowledge/references/research/",
+        "skills/agentix-knowledge/references/data-visualization/"
+      ],
+      "deliverables": [
+        "research-methodology-reproducibility.md",
+        "research-experimental-design.md",
+        "research-statistical-evaluation.md",
+        "research-scientific-computing-arrays.md",
+        "research-numerical-integration-odes.md",
+        "viz-principles-chart-selection.md",
+        "viz-python-matplotlib-dashboards.md"
+      ],
+      "acceptance_criteria": [
+        "Valid schema and verified SciPy/NumPy/Matplotlib/NIST sources",
+        "Headless Agg backend in Matplotlib examples",
+        "Exactly one runnable CPU Python code block per entry"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "7/7 entries validated and CPU-executed (subagent 9b6c35f3-6c9f-4fda-bec0-26a1c5fa417d)",
+      "handoff_summary": "5 research/ + 2 data-visualization/ entries delivered"
+    },
+    {
+      "id": "T4-adv-ds-se",
+      "phase": "phase-2.9",
+      "role": "agent-04-advanced-ds-specialist",
+      "scope": "Author 17 specialized AI/DS and software engineering priority gap entries",
+      "dependencies": [
+        "T0-init"
+      ],
+      "owned_paths": [
+        "skills/agentix-knowledge/references/graph-machine-learning/",
+        "skills/agentix-knowledge/references/graph-neural-networks/",
+        "skills/agentix-knowledge/references/recommender-systems/",
+        "skills/agentix-knowledge/references/causal-inference/",
+        "skills/agentix-knowledge/references/survival-analysis/",
+        "skills/agentix-knowledge/references/geospatial-data-science/",
+        "skills/agentix-knowledge/references/operations-research/",
+        "skills/agentix-knowledge/references/anomaly-detection/",
+        "skills/agentix-knowledge/references/robotics/",
+        "skills/agentix-knowledge/references/multimodal-ai/",
+        "skills/agentix-knowledge/references/edge-computing/",
+        "skills/agentix-knowledge/references/bioinformatics/",
+        "skills/agentix-knowledge/references/data-science/ds-business-analytics-uplift.md",
+        "skills/agentix-knowledge/references/programming/",
+        "skills/agentix-knowledge/references/testing/",
+        "skills/agentix-knowledge/references/devops/",
+        "skills/agentix-knowledge/references/troubleshooting/"
+      ],
+      "deliverables": [
+        "17 entries across 12 specialized sub-domains, data-science (+1), and 4 SE sub-domains"
+      ],
+      "acceptance_criteria": [
+        "Do not touch existing 3 data-science entries",
+        "Valid schema and verified sources",
+        "Exactly one runnable CPU Python code block per entry"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "17/17 entries validated and CPU-executed (subagent 5679ee2f-53bf-41b2-a651-4625b7b40cc2)",
+      "handoff_summary": "12 specialized + 1 data-science + 4 SE entries delivered"
+    },
+    {
+      "id": "T5-qa-review",
+      "phase": "wave-1-qa",
+      "role": "agent-05-qa-source-reviewer",
+      "scope": "Independent read-only audit of all 42 new entries for schema, citations, accuracy, duplicates, and code quality",
+      "dependencies": [
+        "T1-mlops",
+        "T2-opt-hpc",
+        "T3-research-viz",
+        "T4-adv-ds-se"
+      ],
+      "owned_paths": [],
+      "deliverables": [
+        "Structured QA findings report"
+      ],
+      "acceptance_criteria": [
+        "Zero schema/contract violations",
+        "No fabricated URLs or duplicate topics",
+        "All findings triaged and resolved by Lead Agent"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "PASS WITH NOTES (read-only subagent c22c8223-2793-435f-a533-f6e7c8017f5c); 6 surgical fixes applied by Lead Agent",
+      "handoff_summary": "Audit report recorded in docs/evaluation/knowledge-quality-audit.md"
+    },
+    {
+      "id": "T6-p28-integration",
+      "phase": "phase-2.8",
+      "role": "agent-00-lead",
+      "scope": "Phase 2.8 CPU+CUDA tests, benchmark_phase_2_8.py, sources ledger, guide, and report",
+      "dependencies": [
+        "T5-qa-review"
+      ],
+      "owned_paths": [
+        "tests/numerical/phase-2-8-examples.json",
+        "tests/numerical/test_phase_2_8.py",
+        "tests/knowledge/test_relevance.py",
+        "scripts/benchmark_phase_2_8.py",
+        "docs/evaluation/phase-2.8-performance-results.json",
+        "docs/evaluation/phase-2.8-sources.json",
+        "docs/guides/production-ai.md",
+        "docs/phase-2.8-report.md"
+      ],
+      "deliverables": [
+        "Phase 2.8 validated test suite, GPU benchmarks, and report"
+      ],
+      "acceptance_criteria": [
+        "All 18 Phase 2.8 CPU tests and serialized CUDA tests pass",
+        "Performance results recorded from actual RTX 3050 runs"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "18 CPU + 6 CUDA tests pass; RTX 3050 benchmarks recorded in phase-2.8-performance-results.json",
+      "handoff_summary": "Phase 2.8 report and source ledger complete"
+    },
+    {
+      "id": "T7-p29-integration",
+      "phase": "phase-2.9",
+      "role": "agent-00-lead",
+      "scope": "Phase 2.9 CPU tests, catalog rebuild, sources ledger, guide, and report",
+      "dependencies": [
+        "T6-p28-integration"
+      ],
+      "owned_paths": [
+        "tests/numerical/phase-2-9-examples.json",
+        "tests/numerical/test_phase_2_9.py",
+        "docs/evaluation/phase-2.9-sources.json",
+        "docs/guides/research-advanced-data-science.md",
+        "docs/phase-2.9-report.md"
+      ],
+      "deliverables": [
+        "Phase 2.9 validated test suite, catalog rebuild, and report"
+      ],
+      "acceptance_criteria": [
+        "All 24 Phase 2.9 CPU tests pass",
+        "Catalog deterministically rebuilt with 187 entries"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "24/24 CPU tests pass; 187-entry catalog rebuilt deterministically",
+      "handoff_summary": "Phase 2.9 report and source ledger complete"
+    },
+    {
+      "id": "T8-p210-eval-docs",
+      "phase": "phase-2.10",
+      "role": "agent-07-eval-and-agent-06-flowmap-via-lead",
+      "scope": "Final audit, unified retrieval/context/performance/safety benchmarks, FlowMap sync, completion reports",
+      "dependencies": [
+        "T7-p29-integration"
+      ],
+      "owned_paths": [
+        "tests/knowledge/scenarios-phase-2-10.json",
+        "tests/knowledge/test_phase_2_10.py",
+        "scripts/evaluate_phase_2_10.py",
+        "docs/evaluation/",
+        ".agentix/",
+        "README.md",
+        "CHANGELOG.md",
+        "AI_USAGE.md",
+        "docs/roadmap.md",
+        "docs/phase-2.10-report.md",
+        "docs/phase-2-completion-report.md"
+      ],
+      "deliverables": [
+        "final-retrieval-results.json",
+        "final-context-efficiency-results.json",
+        "final-performance-results.json",
+        "final-safety-results.json",
+        "knowledge-quality-audit.md",
+        "final-coverage-report.md",
+        "phase-2.10-report.md",
+        "phase-2-completion-report.md"
+      ],
+      "acceptance_criteria": [
+        "All CPU + CUDA + static + workflow hash checks pass with 0 failures and 0 skips",
+        "FlowMap and docs synchronized",
+        "No automatic staging, commit, or push"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "56/56 Top-1, MRR 1.000, nDCG@3 0.9716, 6/6 gaps rejected, 9/9 safety checks pass, FlowMap and docs synced",
+      "handoff_summary": "Phase 2.10 and Phase 2 Completion reports ready"
+    }
+  ]
+}

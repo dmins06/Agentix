@@ -1,0 +1,43 @@
+{
+  "token_estimation_note": "No external LLM tokenizer installed; approximate tokens = ceil(UTF-8 bytes / 4). Not end-to-end LLM token savings.",
+  "selective_retrieval_5_entries": {
+    "metadata": {
+      "avg_bytes": 4131.2,
+      "avg_approx_tokens_ceil_bytes_div4": 1033,
+      "retained": "5/5",
+      "reduction_vs_full_pct": 71.5
+    },
+    "summary": {
+      "avg_bytes": 4591.8,
+      "avg_approx_tokens_ceil_bytes_div4": 1148,
+      "retained": "5/5",
+      "reduction_vs_full_pct": 68.3
+    },
+    "section": {
+      "avg_bytes": 4619.8,
+      "avg_approx_tokens_ceil_bytes_div4": 1155,
+      "retained": "5/5",
+      "reduction_vs_full_pct": 68.1
+    },
+    "full": {
+      "avg_bytes": 14504.0,
+      "avg_approx_tokens_ceil_bytes_div4": 3626,
+      "retained": "5/5"
+    }
+  },
+  "project_context_recovery": {
+    "broad_scan_files": 341,
+    "broad_scan_bytes": 4234073,
+    "broad_scan_approx_tokens": 1058519,
+    "flowmap_bytes": 31380,
+    "flowmap_approx_tokens": 7845,
+    "flowmap_reduction_vs_broad_pct": 99.26,
+    "targeted_4files_bytes": 31592,
+    "targeted_reduction_vs_broad_pct": 99.25
+  },
+  "budget_enforcement": {
+    "unbounded_bytes": 7406,
+    "budget_1500_bytes": 331,
+    "within_budget": true
+  }
+}

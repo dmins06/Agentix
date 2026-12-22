@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+### Phase 2.8–2.10 (Phase 2 Completion)
+
+- **Phase 2.8 (+18 verified entries):** Added MLOps & LLMOps (`mlops/`, 8), Model Optimization (`model-optimization/`, 5), and High Performance Computing (`high-performance-computing/`, 5), with real FastAPI 0.165.0 validation, CPU/CUDA test suite (`18 CPU + 6 CUDA`), and RTX 3050 benchmarks (`docs/evaluation/phase-2.8-performance-results.json`: dense vs 70% masked pruning, INT8 per-channel vs per-tensor RMSE, distillation, FP32 vs FP16 AMP `2.10×`, NumPy `48.6×`).
+- **Phase 2.9 (+24 verified entries):** Populated `research` (5), `data-visualization` (2), all 12 `specialized/*` sub-domains (12), `data-science` (+1), and 4 SE priority domains (`programming`, `testing`, `devops`, `troubleshooting`) with 24 passing CPU examples.
+- **Phase 2.10 (Final Audit & Evaluation):** Independent read-only QA audit (`PASS WITH NOTES`; 6 surgical defects resolved), unified 145-vs-187 retrieval eval (`56/56 Top-1, MRR 1.000, nDCG@3 0.9716, 6/6 unsupported gaps rejected`), context efficiency (`99.26%` FlowMap read-volume reduction vs 336 repo files), performance scaling (`17.71 ms` in-process median), and 9/9 targeted safety checks.
+- Catalog now holds **187 verified entries, 0 drafts** across **37/44 taxonomy nodes** (`catalog.json` SHA-256 `378143592dca734e7dd7cda9df45cd3579dc00a53d98ef66fb61af3ff633e012`). Preserved all 145 prior entries, `search.py`, schema, taxonomy, and workflow v1.2 unchanged.
+
+### Phase 2.7
+
+- Added 26 source-verified entries across Generative AI (+4), LLMs/Retrieval/RAG/Fine-Tuning/Agents/MCP/Context/Memory (+19), and Responsible AI/Evaluation/Safety (+3); total 145 verified entries, 0 drafts.
+- Added 26 executable examples (8 new CUDA-capable PyTorch fixtures → 29 total CUDA executions) plus 12 controlled benign agent-safety fixtures (210 passing CPU tests, 0 failures, 0 skips).
+- Added Section 19 context-efficiency benchmarks (A–E: selective retrieval, isolated experimental BM25+RRF, deduplication/budgeting, FlowMap context recovery, handoff compaction), 119-vs-145 retrieval comparison with MRR & nDCG@3, and Agentix self-application evolution proposals (`docs/architecture/agentix-evolution-proposals.md`).
+- Preserved all 119 prior entries, stable lexical matcher, schema, taxonomy, and workflow v1.2 unchanged; synchronized manual FlowMap and Phase 2.7 report.
+
 ### Phase 2.6
 
 - Added 30 source-verified Data Infrastructure entries across Data Engineering (+8, incl. Fuel Price/Drone/E-commerce case studies), Databases & Advanced SQL (+6), Big Data (+4), Distributed Systems (+5) and Cloud Computing & Cross-Cloud (+7); total 119 verified entries, 0 drafts.

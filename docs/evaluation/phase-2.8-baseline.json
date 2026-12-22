@@ -1,0 +1,49 @@
+{
+  "snapshot_date": "2026-12-22",
+  "phase": "pre-2.8-baseline",
+  "git_head": "2863ca3844a3a0d1a94a06cecf4c79a35e53b1bf",
+  "uncommitted_files_preserved": 58,
+  "workflow_sha256": "f7331279c307cf865fd09336281c46a40cb381607e0bb62eac2c1aae5d324105",
+  "catalog_sha256": "e5bf25fa78dde85f2691f277493f8294f85209145ec58853a01bc2ed2752997b",
+  "catalog_bytes": 507014,
+  "total_entries": 145,
+  "total_domains_in_taxonomy": 44,
+  "populated_domains": 16,
+  "entries_by_status": {
+    "verified": 145
+  },
+  "entries_by_domain": {
+    "big-data": 9,
+    "cloud-computing": 8,
+    "computer-vision": 11,
+    "data-engineering": 9,
+    "data-science": 3,
+    "database": 6,
+    "deep-learning": 12,
+    "generative-ai": 4,
+    "llm-agents": 19,
+    "machine-learning": 16,
+    "mathematics": 10,
+    "nlp": 8,
+    "probability-statistics": 10,
+    "reinforcement-learning": 9,
+    "responsible-ai": 3,
+    "time-series": 8
+  },
+  "runtime": {
+    "os": "Linux-7.0.0-38-generic-x86_64-with-glibc2.42",
+    "python": "3.13.15",
+    "pytorch": "2.9.1+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "baseline_tests": {
+    "knowledge_passed": 56,
+    "integration_passed": 12,
+    "numerical_cpu_passed": 142,
+    "total_cpu_passed": 210,
+    "cuda_preserved_reported": 29,
+    "failures": 0,
+    "skips": 0
+  }
+}

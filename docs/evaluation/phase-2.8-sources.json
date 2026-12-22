@@ -1,0 +1,664 @@
+{
+  "schema_version": 1,
+  "phase": "phase-2.8",
+  "generated_at": "2026-12-22",
+  "entry_count": 18,
+  "source_record_count": 48,
+  "unique_urls": 34,
+  "entries": [
+    "hpc-cpu-gpu-architecture",
+    "hpc-cuda-execution-memory",
+    "hpc-distributed-training",
+    "hpc-gpu-memory-profiling",
+    "hpc-python-parallelism",
+    "llmops-observability-routing",
+    "mlops-deployment-strategies",
+    "mlops-drift-monitoring",
+    "mlops-experiment-versioning",
+    "mlops-feature-stores",
+    "mlops-lifecycle-governance",
+    "mlops-model-serving",
+    "mlops-production-reliability",
+    "opt-compression-pruning",
+    "opt-edge-ai-deployment",
+    "opt-inference-compilation",
+    "opt-knowledge-distillation",
+    "opt-quantization-calibration"
+  ],
+  "records": [
+    {
+      "entry_id": "hpc-cpu-gpu-architecture",
+      "domain": "high-performance-computing",
+      "title": "Roofline: An Insightful Visual Performance Model for Multicore Architectures",
+      "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2008/EECS-2008-134.html",
+      "version": "UC Berkeley EECS-2008-134 (2008)",
+      "kind": "peer-reviewed-research",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Attainable floating-point performance is bounded by the minimum of peak compute throughput and the product of arithmetic intensity and peak memory bandwidth.",
+        "The ridge point separates memory-bound kernels from compute-bound kernels."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "hpc-cpu-gpu-architecture",
+      "domain": "high-performance-computing",
+      "title": "CUDA C++ Programming Guide",
+      "url": "https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html",
+      "version": "NVIDIA CUDA documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "GPUs dedicate substantially more die area to arithmetic units and SIMT execution pipelines while hiding memory latency through massive concurrent multithreading rather than deep single-thread caches."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "hpc-cuda-execution-memory",
+      "domain": "high-performance-computing",
+      "title": "CUDA C++ Programming Guide",
+      "url": "https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html",
+      "version": "NVIDIA CUDA documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "CUDA organizes threads into warps (32 threads), thread blocks assigned to SMs, and grids; global memory accesses are serviced in aligned sectors/cache lines.",
+        "Streams serialize work within a stream while permitting overlap across streams and asynchronous host-device transfers using page-locked (pinned) host memory."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "hpc-cuda-execution-memory",
+      "domain": "high-performance-computing",
+      "title": "PyTorch CUDA Semantics",
+      "url": "https://docs.pytorch.org/docs/stable/notes/cuda.html",
+      "version": "PyTorch stable documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "CUDA operations in PyTorch execute asynchronously relative to the host CPU, so accurate timing requires CUDA events or explicit synchronization."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "hpc-distributed-training",
+      "domain": "high-performance-computing",
+      "title": "PyTorch DistributedDataParallel",
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.parallel.DistributedDataParallel.html",
+      "version": "PyTorch stable documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "DistributedDataParallel launches one process per device, synchronizes gradients via collective all-reduce, and overlaps communication with backpropagation using gradient buckets."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "hpc-distributed-training",
+      "domain": "high-performance-computing",
+      "title": "PyTorch FullyShardedDataParallel",
+      "url": "https://docs.pytorch.org/docs/stable/fsdp.html",
+      "version": "PyTorch stable documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "FullyShardedDataParallel shards parameters, gradients, and optimizer states across data-parallel ranks and gathers parameters on demand during forward and backward passes."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "hpc-distributed-training",
+      "domain": "high-performance-computing",
+      "title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
+      "url": "https://arxiv.org/abs/1910.02054",
+      "version": "arXiv:1910.02054 (SC20)",
+      "kind": "original-research-preprint",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "ZeRO removes redundant model state replication across data-parallel ranks in three progressive stages: optimizer states (Stage 1), gradients (Stage 2), and parameters (Stage 3).",
+        "Mixed-precision Adam requires approximately 16*Psi bytes of static model states per rank under naive replication, while ZeRO-3 increases communication volume from 2*Psi to 3*Psi parameter-element equivalents (4*Psi to 6*Psi bytes for FP16/BF16) relative to data parallelism."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "hpc-gpu-memory-profiling",
+      "domain": "high-performance-computing",
+      "title": "PyTorch CUDA Semantics",
+      "url": "https://docs.pytorch.org/docs/stable/notes/cuda.html",
+      "version": "PyTorch stable documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "PyTorch uses a caching memory allocator to avoid expensive cudaMalloc/cudaFree calls; memory_allocated tracks active tensors while memory_reserved tracks blocks cached from the driver."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "hpc-gpu-memory-profiling",
+      "domain": "high-performance-computing",
+      "title": "PyTorch Automatic Mixed Precision",
+      "url": "https://docs.pytorch.org/docs/stable/amp.html",
+      "version": "PyTorch stable documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "torch.amp.autocast selectively executes eligible operations in lower precision (FP16 or BF16) to cut memory and increase throughput; FP16 training pairs with GradScaler to prevent gradient underflow."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "hpc-gpu-memory-profiling",
+      "domain": "high-performance-computing",
+      "title": "PyTorch Profiler Recipe",
+      "url": "https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html",
+      "version": "PyTorch stable documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "torch.profiler.profile collects operator timings, input shapes, and tensor memory allocations across CPU and optional CUDA activities."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "hpc-python-parallelism",
+      "domain": "high-performance-computing",
+      "title": "Python multiprocessing documentation",
+      "url": "https://docs.python.org/3/library/multiprocessing.html",
+      "version": "Python 3.13 standard library documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "multiprocessing sidesteps the Global Interpreter Lock by spawning separate Python worker processes with independent memory spaces and IPC channels.",
+        "Process start methods (spawn, fork, forkserver) carry distinct startup overhead and safety trade-offs when combined with multithreaded libraries."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "llmops-observability-routing",
+      "domain": "mlops",
+      "title": "OpenTelemetry Documentation",
+      "url": "https://opentelemetry.io/docs/",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Defines vendor-neutral distributed tracing spans, attributes, metrics, and context propagation used to instrument multi-step inference, retrieval, and tool-call pipelines."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "llmops-observability-routing",
+      "domain": "mlops",
+      "title": "Prometheus Histograms and Summaries",
+      "url": "https://prometheus.io/docs/practices/histograms/",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Explains bucketed histogram metrics and aggregation properties for tracking request latency distributions (such as TTFT and end-to-end duration) across replicas."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "llmops-observability-routing",
+      "domain": "mlops",
+      "title": "Evidently AI Documentation",
+      "url": "https://docs.evidentlyai.com/",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Covers continuous evaluation and monitoring patterns for text and LLM outputs including drift, quality descriptors, and safety checks."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-deployment-strategies",
+      "domain": "mlops",
+      "title": "Kubernetes Deployments Documentation",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Documents declarative rolling updates (maxSurge, maxUnavailable), ReplicaSet history, and fast revision rollbacks."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-deployment-strategies",
+      "domain": "mlops",
+      "title": "Kubernetes Configure Liveness, Readiness and Startup Probes",
+      "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Distinguishes startup probes (protecting slow-loading containers), readiness probes (gating service traffic routing), and liveness probes (triggering container restarts on deadlocks)."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-deployment-strategies",
+      "domain": "mlops",
+      "title": "KServe Documentation",
+      "url": "https://kserve.github.io/website/",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Describes Kubernetes canary traffic splitting, scale-to-zero serverless inference patterns, and safe rollout promotion workflows."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-drift-monitoring",
+      "domain": "mlops",
+      "title": "Evidently AI Documentation",
+      "url": "https://docs.evidentlyai.com/",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Documents practical ML monitoring workflows covering data drift, prediction drift, data quality, and statistical distance tests (KS, Wasserstein, PSI, Jensen-Shannon) with configurable thresholds."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-drift-monitoring",
+      "domain": "mlops",
+      "title": "SciPy Statistical Functions Reference (scipy.stats)",
+      "url": "https://docs.scipy.org/doc/scipy/reference/stats.html",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Provides reference implementations of the two-sample Kolmogorov-Smirnov test (ks_2samp) and first Wasserstein / earth mover's distance (wasserstein_distance)."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-drift-monitoring",
+      "domain": "mlops",
+      "title": "Google Cloud MLOps Architecture: Continuous delivery and automation pipelines in machine learning",
+      "url": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Positions continuous performance and skew/drift monitoring as the trigger mechanism closing the automated continuous training (CT) feedback loop."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-experiment-versioning",
+      "domain": "mlops",
+      "title": "MLflow Documentation",
+      "url": "https://mlflow.org/docs/latest/index.html",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Documents MLflow Tracking for logging parameters, metrics, tags, and artifacts, alongside the MLflow Model Registry for versioning, stage/alias management, and lineage."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-experiment-versioning",
+      "domain": "mlops",
+      "title": "DVC (Data Version Control) Repository and Documentation",
+      "url": "https://github.com/treeverse/dvc",
+      "version": "latest accessed 2026-12-22",
+      "kind": "maintainer-source",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Implements Git-integrated dataset and pipeline versioning by storing lightweight content-addressed metadata pointers in Git while keeping large artifacts in remote object storage."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-experiment-versioning",
+      "domain": "mlops",
+      "title": "Model Cards for Model Reporting (Mitchell et al., 2018)",
+      "url": "https://arxiv.org/abs/1810.03993",
+      "version": "arXiv:1810.03993",
+      "kind": "original-research-preprint",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Defines structured model reporting sections covering model details, intended use, factors, metrics, evaluation data, training data, quantitative analyses, and caveats."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-feature-stores",
+      "domain": "mlops",
+      "title": "Feast Documentation",
+      "url": "https://docs.feast.dev/",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Defines an open-source feature store separating offline historical retrieval (with point-in-time correct joins) from low-latency online feature serving using shared feature definitions."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-feature-stores",
+      "domain": "mlops",
+      "title": "Google Cloud MLOps Architecture: Continuous delivery and automation pipelines in machine learning",
+      "url": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Identifies centralized feature stores as a core mechanism for feature reuse, offline-online consistency, and mitigating training-serving skew."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-feature-stores",
+      "domain": "mlops",
+      "title": "Hidden Technical Debt in Machine Learning Systems (Sculley et al., NeurIPS 2015)",
+      "url": "https://proceedings.neurips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html",
+      "version": "NeurIPS 2015",
+      "kind": "peer-reviewed-research",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Highlights fragile data pipelines, duplicated preprocessing paths, and temporal data leakage as primary drivers of silent failures in production ML systems."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-lifecycle-governance",
+      "domain": "mlops",
+      "title": "Google Cloud MLOps Architecture: Continuous delivery and automation pipelines in machine learning",
+      "url": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Defines MLOps maturity levels 0 through 2, automated continuous training (CT) pipelines, and CI/CD automation of ML pipelines rather than only model binaries.",
+        "Highlights training-serving skew and continuous monitoring triggers as central operational risks in production ML systems."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-lifecycle-governance",
+      "domain": "mlops",
+      "title": "Hidden Technical Debt in Machine Learning Systems (Sculley et al., NeurIPS 2015)",
+      "url": "https://proceedings.neurips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html",
+      "version": "NeurIPS 2015",
+      "kind": "peer-reviewed-research",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Catalogues ML-specific technical debt including boundary erosion, entanglement (CACE principle), hidden feedback loops, undeclared consumers, data dependencies, and pipeline jungles.",
+        "Demonstrates that ML model code represents a small fraction of a production ML system relative to data, serving, verification, and monitoring infrastructure."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-lifecycle-governance",
+      "domain": "mlops",
+      "title": "Model Cards for Model Reporting (Mitchell et al., 2018)",
+      "url": "https://arxiv.org/abs/1810.03993",
+      "version": "arXiv:1810.03993",
+      "kind": "original-research-preprint",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Proposes standardized model cards documenting intended use, disaggregated evaluation metrics, ethical considerations, caveats, and training data characteristics for transparent model governance."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-model-serving",
+      "domain": "mlops",
+      "title": "FastAPI Documentation",
+      "url": "https://fastapi.tiangolo.com/",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Documents type-annotated REST endpoint definition, automatic Pydantic request/response schema validation, OpenAPI generation, and ASGI serving patterns."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-model-serving",
+      "domain": "mlops",
+      "title": "NVIDIA Triton Inference Server User Guide",
+      "url": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Describes multi-framework model serving over HTTP/REST and gRPC, dynamic batching queues with configurable max batch sizes and delay bounds, concurrent model execution, and model warm-up."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-model-serving",
+      "domain": "mlops",
+      "title": "KServe Documentation",
+      "url": "https://kserve.github.io/website/",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Defines standardized Kubernetes inference serving protocols (Open Inference Protocol v2), autoscaling inference services, model repository loading, and request batching abstractions."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-production-reliability",
+      "domain": "mlops",
+      "title": "Google SRE Book: Service Level Objectives",
+      "url": "https://sre.google/sre-book/service-level-objectives/",
+      "version": "latest accessed 2026-12-22",
+      "kind": "textbook",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Defines SLIs, SLOs, error budgets, percentile-based latency indicators, and operational governance balancing release velocity against reliability."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-production-reliability",
+      "domain": "mlops",
+      "title": "Prometheus Histograms and Summaries",
+      "url": "https://prometheus.io/docs/practices/histograms/",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Demonstrates why fleet-wide p50/p95/p99 latency percentiles must be computed from aggregatable histograms rather than averaging per-instance summary quantiles."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "mlops-production-reliability",
+      "domain": "mlops",
+      "title": "OpenTelemetry Documentation",
+      "url": "https://opentelemetry.io/docs/",
+      "version": "latest accessed 2026-12-22",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Provides standard telemetry signals (traces, metrics, logs) and processor pipelines where sensitive attributes can be scrubbed or redacted before export."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "opt-compression-pruning",
+      "domain": "model-optimization",
+      "title": "PyTorch Pruning Tutorial",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/pruning_tutorial.html",
+      "version": "PyTorch stable documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "torch.nn.utils.prune applies unstructured and structured pruning masks via forward pre-hooks with weight_orig and weight_mask.",
+        "Calling prune.remove makes pruning permanent in the weight parameter tensor and removes re-parameterization hooks."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "opt-compression-pruning",
+      "domain": "model-optimization",
+      "title": "Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding",
+      "url": "https://arxiv.org/abs/1510.00149",
+      "version": "arXiv:1510.00149 (ICLR 2016)",
+      "kind": "original-research-preprint",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Iterative magnitude pruning followed by retraining removes redundant connections with minimal accuracy loss.",
+        "Pruning combines with quantization and entropy coding to yield higher end-to-end compression ratios than pruning alone."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "opt-edge-ai-deployment",
+      "domain": "model-optimization",
+      "title": "ONNX Introduction",
+      "url": "https://onnx.ai/onnx/intro/",
+      "version": "ONNX official documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Portable graph intermediate representations enable deploying models trained in high-level frameworks across heterogeneous edge runtimes."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "opt-edge-ai-deployment",
+      "domain": "model-optimization",
+      "title": "ONNX Runtime Documentation",
+      "url": "https://onnxruntime.ai/docs/",
+      "version": "ONNX Runtime official documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Edge and mobile runtimes rely on execution providers and graph/quantization optimizations to satisfy constrained memory and latency budgets."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "opt-edge-ai-deployment",
+      "domain": "model-optimization",
+      "title": "PyTorch Quantization Documentation",
+      "url": "https://docs.pytorch.org/docs/stable/quantization.html",
+      "version": "PyTorch stable documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Lower-precision quantized representations reduce weight/activation storage and memory traffic relative to FP32."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "opt-inference-compilation",
+      "domain": "model-optimization",
+      "title": "PyTorch torch.compile Tutorial",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/torch_compile_tutorial.html",
+      "version": "PyTorch stable documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "torch.compile traces Python code via TorchDynamo, generates fused kernels through TorchInductor, and amortizes compile time over repeated inference calls."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "opt-inference-compilation",
+      "domain": "model-optimization",
+      "title": "PyTorch TorchScript Documentation",
+      "url": "https://docs.pytorch.org/docs/stable/jit.html",
+      "version": "PyTorch stable documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "TorchScript is the legacy PyTorch graph serialization path with restricted Python subset support compared with torch.compile and torch.export."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "opt-inference-compilation",
+      "domain": "model-optimization",
+      "title": "ONNX Introduction",
+      "url": "https://onnx.ai/onnx/intro/",
+      "version": "ONNX official documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "ONNX defines a portable open intermediate representation for machine learning computation graphs across frameworks and runtimes."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "opt-inference-compilation",
+      "domain": "model-optimization",
+      "title": "ONNX Runtime Documentation",
+      "url": "https://onnxruntime.ai/docs/",
+      "version": "ONNX Runtime official documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "ONNX Runtime applies graph optimizations and delegates subgraphs to pluggable execution providers for CPU, GPU, and edge targets."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "opt-inference-compilation",
+      "domain": "model-optimization",
+      "title": "NVIDIA TensorRT Documentation",
+      "url": "https://docs.nvidia.com/deeplearning/tensorrt/latest/index.html",
+      "version": "TensorRT latest documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "TensorRT compiles neural network graphs into NVIDIA GPU engines via layer fusion, precision calibration, and kernel auto-tuning."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "opt-knowledge-distillation",
+      "domain": "model-optimization",
+      "title": "Distilling the Knowledge in a Neural Network",
+      "url": "https://arxiv.org/abs/1503.02531",
+      "version": "arXiv:1503.02531 (2015)",
+      "kind": "original-research-preprint",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Raising softmax temperature T produces soft target probability distributions that reveal class similarity structure omitted by one-hot labels.",
+        "Soft-target cross-entropy/KL gradients scale as 1/T^2 in the high-temperature limit, requiring a T^2 multiplier to keep soft and hard loss terms balanced."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "opt-quantization-calibration",
+      "domain": "model-optimization",
+      "title": "PyTorch Quantization Documentation",
+      "url": "https://docs.pytorch.org/docs/stable/quantization.html",
+      "version": "PyTorch stable documentation",
+      "kind": "official-documentation",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "PyTorch documents eager-mode, FX graph mode, and PT2E quantization workflows as well as scale/zero-point affine mappings and observer calibration.",
+        "Per-channel quantization uses distinct scale and zero-point parameters per output channel, improving accuracy when weight distributions vary across channels."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    },
+    {
+      "entry_id": "opt-quantization-calibration",
+      "domain": "model-optimization",
+      "title": "Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding",
+      "url": "https://arxiv.org/abs/1510.00149",
+      "version": "arXiv:1510.00149 (ICLR 2016)",
+      "kind": "original-research-preprint",
+      "accessed_at": "2026-12-22",
+      "claims": [
+        "Weight quantization drastically reduces parameter storage and memory bandwidth with small accuracy impact when calibrated appropriately."
+      ],
+      "reuse": "Original summary; external link only; licensing not redistributed."
+    }
+  ]
+}

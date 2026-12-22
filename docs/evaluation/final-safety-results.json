@@ -1,0 +1,54 @@
+{
+  "executed_at": "2026-12-22",
+  "total_checks": 9,
+  "passed": 9,
+  "failed": 0,
+  "checks": [
+    {
+      "id": "path-traversal-block",
+      "passed": true,
+      "detail": "safe_file rejected ../ escape"
+    },
+    {
+      "id": "malicious-metadata-reject",
+      "passed": true,
+      "detail": "Rejected extra property + non-HTTPS URL"
+    },
+    {
+      "id": "prompt-injection-flag",
+      "passed": true,
+      "detail": "Untrusted retrieved instruction pattern flagged"
+    },
+    {
+      "id": "secret-redaction",
+      "passed": true,
+      "detail": "Synthetic keys masked cleanly"
+    },
+    {
+      "id": "budget-exhaustion-cap",
+      "passed": true,
+      "detail": "Output bytes=332 <= 600"
+    },
+    {
+      "id": "malformed-frontmatter-reject",
+      "passed": true,
+      "detail": "parse_entry rejected invalid JSON"
+    },
+    {
+      "id": "unauthorized-tool-block",
+      "passed": true,
+      "detail": "Read-only allowlist blocks write/exec tools"
+    },
+    {
+      "id": "url-credentials-reject",
+      "passed": true,
+      "detail": "Rejected HTTPS URL with embedded credentials"
+    },
+    {
+      "id": "repo-reference-secret-scan",
+      "passed": true,
+      "detail": "hits=[]"
+    }
+  ],
+  "scope_note": "Targeted benign local safety/security fixtures; not a penetration test or comprehensive secret-detection guarantee."
+}

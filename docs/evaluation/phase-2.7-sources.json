@@ -1,0 +1,744 @@
+{
+  "scope": "Phase 2.7 GenAI, LLM, RAG, Agent, MCP, Context & Safety source verification ledger (26 new entries).",
+  "entry_count": 26,
+  "unique_urls": 31,
+  "total_source_records": 48,
+  "entries": [
+    {
+      "id": "agent-foundations-patterns",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/agent-foundations-patterns.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Interleaving explicit reasoning traces with tool actions and environment observations to ground multi-step execution."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local deterministic mock-agent simulation; no paper redistributed.",
+          "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+          "url": "https://arxiv.org/abs/2210.03629",
+          "version": "arXiv:2210.03629 (ICLR 2023)"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Stateful graph/state-machine orchestration, conditional routing, reflection and human-in-the-loop checkpoints."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "LangGraph Documentation",
+          "url": "https://langchain-ai.github.io/langgraph/",
+          "version": "accessed 2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "agent-memory-architectures",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/agent-memory-architectures.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Persistent memory and RAG data poisoning risks, untrusted content persistence and privacy controls."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local memory-store conflict/poisoning fixture; no documentation mirrored.",
+          "title": "OWASP Top 10 for LLM Applications",
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "version": "latest accessed 2026-12-22"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Separation of short-term thread-scoped checkpoint state from long-term cross-session memory stores."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "LangGraph Documentation",
+          "url": "https://langchain-ai.github.io/langgraph/",
+          "version": "latest accessed 2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "agent-multi-agent-frameworks",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/agent-multi-agent-frameworks.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Graph-based multi-agent state machines, supervisor/handoff topologies and checkpointed persistence."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "LangGraph Documentation",
+          "url": "https://langchain-ai.github.io/langgraph/",
+          "version": "accessed 2026-12-22"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Lightweight primitives for agents, typed tool calls, explicit agent handoffs and input/output guardrails."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "OpenAI Agents SDK Documentation",
+          "url": "https://openai.github.io/openai-agents-python/",
+          "version": "accessed 2026-12-22"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Modular multi-agent hierarchies (sequential, parallel, loop, LLM-driven delegation), session state and tool integration."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Google Agent Development Kit (ADK)",
+          "url": "https://google.github.io/adk-docs/",
+          "version": "accessed 2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "agent-reliability-controls",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/agent-reliability-controls.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Checkpointed execution state, bounded recursion limits, resume-after-failure and human-in-the-loop interrupts."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local deterministic control-plane fixture; no documentation mirrored.",
+          "title": "LangGraph Documentation",
+          "url": "https://langchain-ai.github.io/langgraph/",
+          "version": "accessed 2026-12-22"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Max-turn enforcement, structured output validation and guardrails halting unsafe or runaway runs."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "OpenAI Agents SDK Documentation",
+          "url": "https://openai.github.io/openai-agents-python/",
+          "version": "accessed 2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "context-compression-recovery",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/context-compression-recovery.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Shorter, higher-signal context inputs preserve retrieval accuracy better than bloated raw transcripts."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local compaction/freshness check; no paper redistributed.",
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://arxiv.org/abs/2307.03172",
+          "version": "arXiv:2307.03172 (TACL 2024)"
+        }
+      ]
+    },
+    {
+      "id": "context-engineering-assembly",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/context-engineering-assembly.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "U-shaped attention recall curve where relevant facts placed in the middle of long contexts degrade performance compared to beginning/end placement."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local budget allocator; no paper redistributed.",
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://arxiv.org/abs/2307.03172",
+          "version": "arXiv:2307.03172 (TACL 2024)"
+        }
+      ]
+    },
+    {
+      "id": "genai-diffusion",
+      "domain": "generative-ai",
+      "path": "skills/agentix-knowledge/references/generative-ai/genai-diffusion.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Forward Gaussian noising schedule alpha_bar_t, closed-form sampling q(x_t|x_0) and simplified epsilon-prediction denoising objective."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local PyTorch schedule check; no paper redistributed.",
+          "title": "Denoising Diffusion Probabilistic Models",
+          "url": "https://arxiv.org/abs/2006.11239",
+          "version": "arXiv:2006.11239 (NeurIPS 2020)"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Non-Markovian deterministic reverse sampling enabling 10-50x fewer inference steps."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistributed.",
+          "title": "Denoising Diffusion Implicit Models",
+          "url": "https://arxiv.org/abs/2010.02502",
+          "version": "arXiv:2010.02502 (ICLR 2021)"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Running diffusion in a perceptual VAE latent space with cross-attention text conditioning."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistributed.",
+          "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+          "url": "https://arxiv.org/abs/2112.10752",
+          "version": "arXiv:2112.10752 (CVPR 2022)"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Interpolating conditional and unconditional noise predictions at scale w to trade off fidelity vs diversity."
+          ],
+          "kind": "original-research-preprint",
+          "reuse": "Original summary only; no paper redistributed.",
+          "title": "Classifier-Free Diffusion Guidance",
+          "url": "https://arxiv.org/abs/2207.12598",
+          "version": "arXiv:2207.12598 (NeurIPS 2021 Workshop)"
+        }
+      ]
+    },
+    {
+      "id": "genai-foundations-vae",
+      "domain": "generative-ai",
+      "path": "skills/agentix-knowledge/references/generative-ai/genai-foundations-vae.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Variational inference via ELBO maximization, Gaussian KL closed form and the reparameterization trick z = mu + sigma * eps."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local PyTorch example; no paper redistributed.",
+          "title": "Auto-Encoding Variational Bayes",
+          "url": "https://arxiv.org/abs/1312.6114",
+          "version": "arXiv:1312.6114 (ICLR 2014)"
+        }
+      ]
+    },
+    {
+      "id": "genai-gans",
+      "domain": "generative-ai",
+      "path": "skills/agentix-knowledge/references/generative-ai/genai-gans.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Minimax two-player game between generator G and discriminator D, non-saturating generator loss and implicit sampling."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local PyTorch example; no paper redistributed.",
+          "title": "Generative Adversarial Nets",
+          "url": "https://arxiv.org/abs/1406.2661",
+          "version": "arXiv:1406.2661 (NeurIPS 2014)"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Earth-Mover (Wasserstein-1) critic objective providing smoother gradients and mitigating vanishing gradients/mode collapse."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistributed.",
+          "title": "Wasserstein GAN",
+          "url": "https://arxiv.org/abs/1701.07875",
+          "version": "arXiv:1701.07875 (ICML 2017)"
+        }
+      ]
+    },
+    {
+      "id": "genai-multimodal",
+      "domain": "generative-ai",
+      "path": "skills/agentix-knowledge/references/generative-ai/genai-multimodal.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Contrastive cross-modal image-text alignment in a shared normalized embedding space."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local NumPy InfoNCE check; no paper redistributed.",
+          "title": "Learning Transferable Visual Models From Natural Language Supervision",
+          "url": "https://arxiv.org/abs/2103.00020",
+          "version": "arXiv:2103.00020 (ICML 2021)"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Cross-attention multimodal conditioning linking text/layout encoders to visual generation."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistributed.",
+          "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+          "url": "https://arxiv.org/abs/2112.10752",
+          "version": "arXiv:2112.10752 (CVPR 2022)"
+        }
+      ]
+    },
+    {
+      "id": "llm-architecture-scaling",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-architecture-scaling.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Relative position encoding via 2D rotation matrices applied to Query and Key vectors."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local PyTorch example; no paper redistributed.",
+          "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+          "url": "https://arxiv.org/abs/2104.09864",
+          "version": "arXiv:2104.09864 (Neurocomputing 2024)"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Sharing Key/Value heads across query head groups cuts KV-cache memory bandwidth while preserving near-MHA quality."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local PyTorch example; no paper redistributed.",
+          "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+          "url": "https://arxiv.org/abs/2305.13245",
+          "version": "arXiv:2305.13245 (EMNLP 2023)"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Sparse top-k router Mixture-of-Experts FFN decoupling total parameter capacity from active per-token FLOPs."
+          ],
+          "kind": "original-research-preprint",
+          "reuse": "Original summary only; no paper redistributed.",
+          "title": "Mixtral of Experts",
+          "url": "https://arxiv.org/abs/2401.04088",
+          "version": "arXiv:2401.04088v1 (2024)"
+        }
+      ]
+    },
+    {
+      "id": "llm-embeddings-ann",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-embeddings-ann.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Multi-layer proximity graph HNSW achieving logarithmic-like ANN search with tunable recall-latency parameters (M, efConstruction, efSearch)."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local exact-NN NumPy check; no paper redistributed.",
+          "title": "Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs",
+          "url": "https://arxiv.org/abs/1603.09320",
+          "version": "arXiv:1603.09320 (IEEE TPAMI 2020)"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Exact Flat, Inverted File (IVF), HNSW and Product Quantization (PQ) vector index trade-offs."
+          ],
+          "kind": "maintainer-source",
+          "reuse": "Original summary only; no code copied.",
+          "title": "FAISS — Facebook AI Similarity Search",
+          "url": "https://github.com/facebookresearch/faiss",
+          "version": "accessed 2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "llm-inference-selection",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-inference-selection.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Nucleus (top-p) sampling truncates the unreliable probability tail while avoiding repetitive greedy/beam degeneration."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local PyTorch sampling check; no paper redistributed.",
+          "title": "The Curious Case of Neural Text Degeneration",
+          "url": "https://arxiv.org/abs/1904.09751",
+          "version": "arXiv:1904.09751 (ICLR 2020)"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "KV-cache reuse across autoregressive decode steps, temperature/top-k/top-p/repetition penalty/stop sequences and batching."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Transformers — Hugging Face Documentation",
+          "url": "https://huggingface.co/docs/transformers/index",
+          "version": "latest accessed 2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "llm-lexical-hybrid-retrieval",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-lexical-hybrid-retrieval.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-21",
+          "claims": [
+            "Inverted-index term weighting and TF-IDF lexical representation."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and independent BM25/RRF/MMR implementation; no documentation mirrored.",
+          "title": "8.2. Feature extraction — scikit-learn 1.9.1 documentation",
+          "url": "https://scikit-learn.org/1.9/modules/feature_extraction.html",
+          "version": "1.9.1 documentation"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Dense passage retrieval trade-offs relative to lexical retrieval and top-K conditioning."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistributed.",
+          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "url": "https://arxiv.org/abs/2005.11401",
+          "version": "arXiv:2005.11401 (NeurIPS 2020)"
+        }
+      ]
+    },
+    {
+      "id": "llm-peft-lora",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-peft-lora.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Frozen base weight W0 augmented by trainable low-rank update (alpha/r) * B @ A with zero-initialized B and lossless post-training merge."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local PyTorch LoRA fixture; no paper redistributed.",
+          "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+          "url": "https://arxiv.org/abs/2106.09685",
+          "version": "arXiv:2106.09685 (ICLR 2022)"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "4-bit NormalFloat (NF4) frozen base weights, double quantization and paged optimizers enabling low-VRAM adapter fine-tuning."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistributed.",
+          "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+          "url": "https://arxiv.org/abs/2305.14314",
+          "version": "arXiv:2305.14314 (NeurIPS 2023)"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "PEFT families (LoRA, prefix/prompt tuning, adapters), target_modules selection and adapter checkpoint management."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "PEFT — Hugging Face Documentation",
+          "url": "https://huggingface.co/docs/peft/index",
+          "version": "latest accessed 2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "llm-quantization-memory",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-quantization-memory.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "4-bit NF4 weight quantization, memory breakdown of base weights, optimizer states and activations."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local PyTorch quantization/gradient-accumulation check; no paper redistributed.",
+          "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+          "url": "https://arxiv.org/abs/2305.14314",
+          "version": "arXiv:2305.14314 (NeurIPS 2023)"
+        }
+      ]
+    },
+    {
+      "id": "llm-tokenization",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-tokenization.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Iterative frequency-based Byte Pair Encoding (BPE) subword merge vocabulary construction."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local BPE implementation; no paper redistributed.",
+          "title": "Neural Machine Translation of Rare Words with Subword Units",
+          "url": "https://arxiv.org/abs/1508.07909",
+          "version": "arXiv:1508.07909 (ACL 2016)"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Subword tokenizers (BPE, WordPiece, Unigram/SentencePiece), special tokens and chat template formatting."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "Transformers — Hugging Face Documentation",
+          "url": "https://huggingface.co/docs/transformers/index",
+          "version": "latest accessed 2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "llm-training-alignment",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-training-alignment.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Closed-form preference loss optimizing policy directly on (chosen, rejected) pairs relative to a frozen reference policy without a separate reward model or PPO loop."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local PyTorch DPO loss check; no paper redistributed.",
+          "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+          "url": "https://arxiv.org/abs/2305.18290",
+          "version": "arXiv:2305.18290 (NeurIPS 2023)"
+        }
+      ]
+    },
+    {
+      "id": "mcp-integration-security",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/mcp-integration-security.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Human-in-the-loop consent for tool invocations, least-privilege authorization, token audience validation and untrusted-server risks."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local security-boundary fixture; no specification mirrored.",
+          "title": "Specification — Model Context Protocol",
+          "url": "https://modelcontextprotocol.io/specification/latest",
+          "version": "2026-07-28 specification accessed 2026-12-22"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Excessive agency, prompt injection via tool outputs, data exfiltration and least-privilege tool scoping."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "OWASP Top 10 for LLM Applications",
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "version": "latest accessed 2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "mcp-tool-calling-protocol",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/mcp-tool-calling-protocol.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Host-Client-Server architecture, JSON-RPC 2.0 messaging, initialize capability negotiation, Tools/Resources/Prompts primitives, stdio and Streamable HTTP transports."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local protocol simulation; no specification mirrored.",
+          "title": "Specification — Model Context Protocol",
+          "url": "https://modelcontextprotocol.io/specification/latest",
+          "version": "2026-07-28 specification accessed 2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "rag-advanced-vectordb",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/rag-advanced-vectordb.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "In-process vector similarity search library without built-in database persistence or metadata filtering."
+          ],
+          "kind": "maintainer-source",
+          "reuse": "Original summary only; no code copied.",
+          "title": "FAISS — Facebook AI Similarity Search",
+          "url": "https://github.com/facebookresearch/faiss",
+          "version": "accessed 2026-12-22"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Foundational RAG retrieval-conditioning baseline against which advanced query/reranking extensions must be evaluated."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary only; no paper redistributed.",
+          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "url": "https://arxiv.org/abs/2005.11401",
+          "version": "arXiv:2005.11401 (NeurIPS 2020)"
+        }
+      ]
+    },
+    {
+      "id": "rag-architecture-chunking",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/rag-architecture-chunking.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Grounding generation on non-parametric retrieved passages to update knowledge and expose provenance without retraining weights."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and local structure-aware chunker; no paper redistributed.",
+          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "url": "https://arxiv.org/abs/2005.11401",
+          "version": "arXiv:2005.11401 (NeurIPS 2020)"
+        }
+      ]
+    },
+    {
+      "id": "rag-evaluation-grounding",
+      "domain": "llm-agents",
+      "path": "skills/agentix-knowledge/references/llm-agents/rag-evaluation-grounding.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Separating retrieval recall from generation factuality and provenance attribution."
+          ],
+          "kind": "peer-reviewed-research",
+          "reuse": "Original summary and isolated deterministic RAG fixture; no paper redistributed.",
+          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "url": "https://arxiv.org/abs/2005.11401",
+          "version": "arXiv:2005.11401 (NeurIPS 2020)"
+        }
+      ]
+    },
+    {
+      "id": "safety-agent-evaluation",
+      "domain": "responsible-ai",
+      "path": "skills/agentix-knowledge/references/responsible-ai/safety-agent-evaluation.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Structured Measure function: valid, reliable, repeatable testing with explicit uncertainty and human oversight."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local evaluation metrics fixture; no documentation mirrored.",
+          "title": "AI Risk Management Framework — NIST",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+          "version": "AI RMF 1.0 accessed 2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "safety-hallucination-injection",
+      "domain": "responsible-ai",
+      "path": "skills/agentix-knowledge/references/responsible-ai/safety-hallucination-injection.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "LLM01 Prompt Injection (direct and indirect via documents/tools), LLM09 Misinformation/hallucination and defense-in-depth controls."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local injection/contradiction fixture; no documentation mirrored.",
+          "title": "OWASP Top 10 for LLM Applications",
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "version": "latest accessed 2026-12-22"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Adversarial threat taxonomy including indirect prompt injection, data/memory poisoning and tool misuse."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "MITRE ATLAS — Adversarial Threat Landscape for Artificial-Intelligence Systems",
+          "url": "https://atlas.mitre.org/",
+          "version": "accessed 2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "safety-security-responsible-ai",
+      "domain": "responsible-ai",
+      "path": "skills/agentix-knowledge/references/responsible-ai/safety-security-responsible-ai.md",
+      "last_verified": "2026-12-22",
+      "sources": [
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Sensitive information disclosure, supply chain risks, excessive agency and unbounded consumption (denial-of-wallet)."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary and local secret-redaction/budget fixture; no documentation mirrored.",
+          "title": "OWASP Top 10 for LLM Applications",
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "version": "latest accessed 2026-12-22"
+        },
+        {
+          "accessed_at": "2026-12-22",
+          "claims": [
+            "Govern, Map, Measure, Manage lifecycle addressing privacy, fairness, explainability, transparency and human oversight."
+          ],
+          "kind": "official-documentation",
+          "reuse": "Original summary only; no documentation mirrored.",
+          "title": "AI Risk Management Framework — NIST",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+          "version": "AI RMF 1.0 accessed 2026-12-22"
+        }
+      ]
+    }
+  ]
+}
