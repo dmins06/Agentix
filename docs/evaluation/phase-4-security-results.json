@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {
+      "id": "mcp-write-shell-blocked",
+      "passed": true
+    },
+    {
+      "id": "mcp-traversal-blocked",
+      "passed": true
+    },
+    {
+      "id": "approval-default-readonly",
+      "passed": true
+    },
+    {
+      "id": "no-shell-true-eval-exec",
+      "passed": true
+    }
+  ],
+  "executed_at": "2026-12-22",
+  "failed": 0,
+  "passed": 4,
+  "total_checks": 4
+}

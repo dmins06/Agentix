@@ -1,0 +1,11 @@
+{
+  "executed_at": "2026-12-22",
+  "initialize_ok": true,
+  "live_antigravity_mcp_attached": false,
+  "protocol_status": "stdlib-stdio-prototype",
+  "read_only_call_ok": true,
+  "sdk_installed": false,
+  "tools_count": 9,
+  "traversal_blocked": true,
+  "write_shell_blocked": true
+}

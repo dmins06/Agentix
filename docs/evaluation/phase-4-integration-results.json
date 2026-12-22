@@ -1,0 +1,20 @@
+{
+  "checkpoint_session_start_idempotent": true,
+  "checkpoint_session_start_status": "stale",
+  "executed_at": "2026-12-22",
+  "live_antigravity_smoke": {
+    "approval_boundary_enforced": true,
+    "handoff_preview_status": "ok",
+    "mcp_support": "unsupported",
+    "platform": "antigravity",
+    "skill_loading": "supported",
+    "subagent_exec": "unverified"
+  },
+  "multi_agent_distribution": {
+    "avg_worker_context_bytes": 490.6,
+    "full_map_broadcast_total_bytes": 194660,
+    "reduction_vs_broadcast_pct": 98.74,
+    "total_worker_context_bytes": 2453,
+    "workers": 5
+  }
+}

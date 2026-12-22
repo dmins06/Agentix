@@ -1,0 +1,7 @@
+{
+  "assembled_4096_bytes": 3025,
+  "executed_at": "2026-12-22",
+  "full_search_py_bytes": 11987,
+  "reduction_vs_full_file_pct": 74.76,
+  "token_estimation_note": "Approximate tokens = ceil(UTF-8 bytes / 4). Not measured LLM provider tokens."
+}

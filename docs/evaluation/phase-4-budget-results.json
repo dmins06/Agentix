@@ -1,0 +1,60 @@
+{
+  "byte_budgets": [
+    {
+      "budget_bytes": 2048,
+      "compacted_count": 0,
+      "deduplicated_count": 0,
+      "estimated_tokens": 0,
+      "omitted_items": 15,
+      "required_retained": false,
+      "selected_items": 0,
+      "status": "insufficient-budget",
+      "used_bytes": 0,
+      "within_budget": true
+    },
+    {
+      "budget_bytes": 4096,
+      "compacted_count": 2,
+      "deduplicated_count": 0,
+      "estimated_tokens": 757,
+      "omitted_items": 8,
+      "required_retained": true,
+      "selected_items": 7,
+      "status": "partial",
+      "used_bytes": 3025,
+      "within_budget": true
+    },
+    {
+      "budget_bytes": 8192,
+      "compacted_count": 0,
+      "deduplicated_count": 0,
+      "estimated_tokens": 1932,
+      "omitted_items": 5,
+      "required_retained": true,
+      "selected_items": 10,
+      "status": "partial",
+      "used_bytes": 7726,
+      "within_budget": true
+    },
+    {
+      "budget_bytes": 16384,
+      "compacted_count": 0,
+      "deduplicated_count": 0,
+      "estimated_tokens": 2712,
+      "omitted_items": 0,
+      "required_retained": true,
+      "selected_items": 15,
+      "status": "ok",
+      "used_bytes": 10846,
+      "within_budget": true
+    }
+  ],
+  "executed_at": "2026-12-22",
+  "token_unit_1024": {
+    "budget_bytes_converted": 4096,
+    "budget_unit": "tokens",
+    "status": "partial",
+    "token_measurement": "estimated",
+    "used_bytes": 3025
+  }
+}

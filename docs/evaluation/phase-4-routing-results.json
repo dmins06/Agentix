@@ -1,0 +1,104 @@
+{
+  "cases": [
+    {
+      "categories": [
+        "data-engineering"
+      ],
+      "classification_ms": 57.128,
+      "context_bytes": 1888,
+      "gaps": 0,
+      "id": "de",
+      "ok": true,
+      "results": 1,
+      "should_retrieve": true,
+      "status": "ok",
+      "task": "Build an idempotent ETL pipeline with Apache Airflow"
+    },
+    {
+      "categories": [
+        "sql"
+      ],
+      "classification_ms": 58.972,
+      "context_bytes": 3006,
+      "gaps": 0,
+      "id": "sql",
+      "ok": true,
+      "results": 1,
+      "should_retrieve": true,
+      "status": "ok",
+      "task": "Optimize a SQL query with composite index"
+    },
+    {
+      "categories": [
+        "deep-learning"
+      ],
+      "classification_ms": 54.154,
+      "context_bytes": 3127,
+      "gaps": 0,
+      "id": "dl",
+      "ok": true,
+      "results": 1,
+      "should_retrieve": true,
+      "status": "ok",
+      "task": "Train a PyTorch CNN on GPU"
+    },
+    {
+      "categories": [
+        "mlops",
+        "deep-learning"
+      ],
+      "classification_ms": 57.77,
+      "context_bytes": 6966,
+      "gaps": 0,
+      "id": "cross",
+      "ok": true,
+      "results": 2,
+      "should_retrieve": true,
+      "status": "ok",
+      "task": "Deploy PyTorch CNN model with FastAPI and monitor drift"
+    },
+    {
+      "categories": [
+        "sql"
+      ],
+      "classification_ms": 59.671,
+      "context_bytes": 2663,
+      "gaps": 0,
+      "id": "vi-sql",
+      "ok": true,
+      "results": 1,
+      "should_retrieve": true,
+      "status": "ok",
+      "task": "Tối ưu hóa truy vấn SQL với index"
+    },
+    {
+      "categories": [],
+      "classification_ms": 54.773,
+      "context_bytes": 0,
+      "gaps": 0,
+      "id": "trivial",
+      "ok": true,
+      "results": 0,
+      "should_retrieve": false,
+      "status": "ok",
+      "task": "fix typo in README"
+    },
+    {
+      "categories": [],
+      "classification_ms": 57.129,
+      "context_bytes": 0,
+      "gaps": 1,
+      "id": "gap",
+      "ok": true,
+      "results": 0,
+      "should_retrieve": true,
+      "status": "no-results",
+      "task": "Configure GraphQL schema federation"
+    }
+  ],
+  "executed_at": "2026-12-22",
+  "routing_accuracy": 1.0,
+  "total_cases": 7,
+  "total_routed_context_bytes": 17650,
+  "unnecessary_retrievals": 0
+}

@@ -1,0 +1,14 @@
+{
+  "adapter_inprocess_cached_ms": 0.828,
+  "adapter_inprocess_cold_ms": 2058.72,
+  "adapter_peak_memory_kb": 3785.3,
+  "adapter_stats": {
+    "cache_hits": 2,
+    "flowmap_calls": 1,
+    "knowledge_calls": 1,
+    "subprocesses_run": 0
+  },
+  "direct_flowmap_cli_median_ms": 937.09,
+  "direct_knowledge_cli_median_ms": 459.18,
+  "executed_at": "2026-12-22"
+}
