@@ -1,0 +1,9 @@
+{
+  "agentix_real_repo_freshness": "stale",
+  "executed_at": "2026-12-22",
+  "fixture_files": 60,
+  "fresh_check_latency_ms": 71.37,
+  "fresh_check_status": "fresh",
+  "stale_check_after_edit_status": "stale",
+  "stale_check_head_unchanged": true
+}

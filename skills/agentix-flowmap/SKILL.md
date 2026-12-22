@@ -1,16 +1,20 @@
 ---
 name: agentix-flowmap
-description: Recover project context and manually maintain architecture diagrams, file relationships, decisions, and handoffs at Agentix session and feature checkpoints.
+description: Recover project context, check Git freshness, analyze AST dependencies and change impact, and maintain living Agentix project maps.
 ---
 
 # Agentix FlowMap
 
-Own the target project's `.agentix/` map. The core workflow owns development; knowledge owns reusable technical references. Read the [map contract](references/map-contract.md) when initializing or changing metadata.
+Own the target project's `.agentix/` map and Phase 3 local automation engine. The core workflow owns development; `agentix-knowledge` owns reusable technical references. Read the [map contract](references/map-contract.md), [automation contract](references/automation-contract.md), and [static analysis limitations](references/static-analysis-limitations.md) before changing metadata or relying on static inference.
 
-1. At session start, read `.agentix/INDEX.md`, then the relevant context, state, handoff and feature flow. Select files through the map before opening broad source trees.
-2. Compare the recorded Git baseline with committed, staged, unstaged and untracked changes. A missing baseline or unborn repository means freshness is unverified. Inspect relevant sources before trusting their mapping; never claim automatic synchronization.
-3. If no map exists, inspect the project, copy and adapt the [templates](templates/INDEX.md), and replace empty metadata with observed facts. Preserve existing maps. Include only real project-relative paths; do not invent modules, completed features or commit hashes.
-4. At feature checkpoints, inspect affected sources and update corresponding diagrams and file relationships. Capture consequential decisions with rationale and status. Source code remains authoritative when map and implementation disagree.
-5. Before commit, check mapped paths, diagram relationships and JSON; update implemented/planned state and a handoff with concrete next tasks, evidence and limitations. Do this explicitly under the core workflow; no independent background execution is available.
+## Automated CLI checkpoints (read-only by default)
 
-Phase 1 provides instructions and templates. Git-based change detection, automatic diagram generation and incremental synchronization scripts are planned. A static scaffold check is not proof of freshness.
+Run via `python3 skills/agentix-flowmap/scripts/flowmap.py`:
+
+1. **Session start:** `status` (check `fresh`, `stale`, `partially-stale`, `missing-map`, `incompatible-map`, or `unknown`), then `context --task "..." --budget 4096` for bounded provenance-tagged context. Do not read broad source trees when the map suffices.
+2. **During development:** `changes` (NUL-delimited Git + fingerprint diff), `symbols --file <path>` (Python AST / lexical adapters), `dependencies --file <path>`, and `impact` (evidence-backed affected modules and advisory candidate tests).
+3. **Before review:** `sync --dry-run` and `drift` to review proposed generated updates and human-vs-observed architecture drift without overwriting human-authored maps.
+4. **Approved synchronization:** `sync --apply` (or `sync --full --apply`) and `handoff --apply` write strictly inside `.agentix/snapshots/` and `.agentix/generated/` using temp-file replacement and a recovery marker. Human-authored `.agentix/{INDEX,PROJECT_CONTEXT,ARCHITECTURE,FILE_MAP,STATE,DECISIONS,HANDOFF}` are never overwritten.
+5. **Integrity validation:** `validate` verifies snapshot schema, artifact SHA-256 digests, Mermaid `flowchart TD` headers, and absence of `file:///` links.
+
+Pure Python 3.13 standard library plus Git CLI (`shell=False`, bounded timeouts). No database, GPU, LLM API, daemon, or automatic Git hook is used. Static analysis never executes repository code and cannot capture dynamic imports, reflection, or full runtime behavior. Source files remain authoritative when map and code disagree.

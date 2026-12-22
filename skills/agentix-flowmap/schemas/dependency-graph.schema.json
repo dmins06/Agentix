@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agentix FlowMap Dependency Graph v1",
+  "type": "object",
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "generator_version": { "type": "string", "minLength": 1 },
+    "source_snapshot_id": { "type": ["string", "null"] },
+    "nodes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "kind": { "type": "string", "enum": ["file", "module", "symbol", "test", "config", "doc", "flowmap"] },
+          "path": { "type": ["string", "null"] },
+          "label": { "type": "string", "minLength": 1 },
+          "metadata": { "type": "object" }
+        },
+        "required": ["id", "kind", "path", "label"],
+        "additionalProperties": true
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": { "type": "string", "minLength": 1 },
+          "target": { "type": "string", "minLength": 1 },
+          "relation": { "type": "string", "enum": ["imports", "defines", "contains", "references", "tests", "configures", "documents"] },
+          "evidence": { "type": "string", "minLength": 1 },
+          "confidence": { "type": "string", "enum": ["confirmed", "likely", "possible", "unresolved"] },
+          "location": { "type": ["string", "null"] }
+        },
+        "required": ["source", "target", "relation", "evidence", "confidence", "location"],
+        "additionalProperties": false
+      }
+    },
+    "cycles": { "type": "array", "items": { "type": "array", "items": { "type": "string" } } },
+    "unresolved_dependencies": { "type": "array", "items": { "type": "object" } },
+    "stats": { "type": "object" }
+  },
+  "required": ["schema_version", "generator_version", "nodes", "edges", "cycles", "unresolved_dependencies", "stats"],
+  "additionalProperties": false
+}

@@ -1,0 +1,93 @@
+{
+  "baselines": {
+    "automated_reduction_vs_broad_pct": 99.92,
+    "automated_vs_targeted_ratio": 0.17,
+    "avg_automated_context_bytes": 4053.7,
+    "avg_targeted_explicit_file_bytes": 23391.3,
+    "broad_scan_approx_tokens": 1220759,
+    "broad_scan_bytes": 4883035,
+    "broad_scan_text_files": 404,
+    "manual_flowmap_4files_bytes": 36197,
+    "manual_flowmap_reduction_vs_broad_pct": 99.26
+  },
+  "executed_at": "2026-12-22",
+  "handoff_recovery": {
+    "generated_handoff_approx_tokens": 2508,
+    "generated_handoff_bytes": 10029,
+    "manual_handoff_bytes": 1345,
+    "reduction_vs_broad_scan_pct": 99.79
+  },
+  "tasks": [
+    {
+      "automated_approx_tokens": 1018,
+      "automated_context_bytes": 4071,
+      "automated_status": "ok",
+      "items_returned": 6,
+      "required_retained": true,
+      "selection_latency_ms": 507.55,
+      "targeted_file_bytes": 11987,
+      "task": "Fix a retrieval regression"
+    },
+    {
+      "automated_approx_tokens": 1014,
+      "automated_context_bytes": 4053,
+      "automated_status": "ok",
+      "items_returned": 5,
+      "required_retained": true,
+      "selection_latency_ms": 505.54,
+      "targeted_file_bytes": 1374,
+      "task": "Modify catalog validation"
+    },
+    {
+      "automated_approx_tokens": 1020,
+      "automated_context_bytes": 4080,
+      "automated_status": "ok",
+      "items_returned": 5,
+      "required_retained": true,
+      "selection_latency_ms": 512.41,
+      "targeted_file_bytes": 27571,
+      "task": "Update freshness checking"
+    },
+    {
+      "automated_approx_tokens": 1023,
+      "automated_context_bytes": 4092,
+      "automated_status": "ok",
+      "items_returned": 6,
+      "required_retained": true,
+      "selection_latency_ms": 503.8,
+      "targeted_file_bytes": 36249,
+      "task": "Inspect dependency graph cycle detection"
+    },
+    {
+      "automated_approx_tokens": 992,
+      "automated_context_bytes": 3967,
+      "automated_status": "ok",
+      "items_returned": 6,
+      "required_retained": true,
+      "selection_latency_ms": 533.62,
+      "targeted_file_bytes": 40845,
+      "task": "Update context budget allocator"
+    },
+    {
+      "automated_approx_tokens": 1012,
+      "automated_context_bytes": 4048,
+      "automated_status": "ok",
+      "items_returned": 5,
+      "required_retained": true,
+      "selection_latency_ms": 500.35,
+      "targeted_file_bytes": 42020,
+      "task": "Diagnose incremental sync equivalence"
+    },
+    {
+      "automated_approx_tokens": 1017,
+      "automated_context_bytes": 4065,
+      "automated_status": "ok",
+      "items_returned": 6,
+      "required_retained": true,
+      "selection_latency_ms": 558.96,
+      "targeted_file_bytes": 3693,
+      "task": "Resume interrupted work"
+    }
+  ],
+  "token_estimation_note": "Approximate tokens = ceil(UTF-8 bytes / 4). Not end-to-end LLM token savings."
+}

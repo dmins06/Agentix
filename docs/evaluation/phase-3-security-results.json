@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "id": "path-traversal",
+      "passed": true
+    },
+    {
+      "id": "unauthorized-write-block",
+      "passed": true
+    },
+    {
+      "hits": [],
+      "id": "generated-artifacts-secret-scan",
+      "passed": true
+    },
+    {
+      "hits": [],
+      "id": "no-shell-true-eval-exec",
+      "passed": true
+    }
+  ],
+  "executed_at": "2026-12-22",
+  "failed": 0,
+  "passed": 4,
+  "scope_note": "Targeted static/unit checks; full test suite lives in tests/flowmap/test_security.py.",
+  "total_checks": 4
+}

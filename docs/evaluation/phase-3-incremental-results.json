@@ -1,0 +1,82 @@
+{
+  "equivalence_vs_full_rebuild": {
+    "all_equivalent": true,
+    "delete": true,
+    "rename": true,
+    "single_file_modify": true
+  },
+  "executed_at": "2026-12-22",
+  "fixture_files": 60,
+  "operations": {
+    "delete_incremental": {
+      "bytes_read": 0,
+      "files_enumerated": 59,
+      "files_parsed": 0,
+      "files_reused": 59,
+      "latency_ms": 696.27,
+      "peak_memory_kb": 1362.4,
+      "status": "synced",
+      "sync_mode": "incremental"
+    },
+    "full_initial": {
+      "bytes_read": 4180,
+      "files_enumerated": 60,
+      "files_parsed": 60,
+      "files_reused": 0,
+      "latency_ms": 573.77,
+      "peak_memory_kb": 1216.1,
+      "status": "synced",
+      "sync_mode": "full"
+    },
+    "multi_file_3_incremental": {
+      "bytes_read": 126,
+      "files_enumerated": 60,
+      "files_parsed": 3,
+      "files_reused": 57,
+      "latency_ms": 777.69,
+      "peak_memory_kb": 1386.2,
+      "status": "synced",
+      "sync_mode": "incremental"
+    },
+    "noop_incremental": {
+      "bytes_read": 0,
+      "files_enumerated": 60,
+      "files_parsed": 0,
+      "files_reused": 60,
+      "latency_ms": 134.58,
+      "peak_memory_kb": 451.5,
+      "status": "up-to-date",
+      "sync_mode": "incremental"
+    },
+    "rename_incremental": {
+      "bytes_read": 152,
+      "files_enumerated": 60,
+      "files_parsed": 2,
+      "files_reused": 58,
+      "latency_ms": 757.98,
+      "peak_memory_kb": 1365.9,
+      "status": "synced",
+      "sync_mode": "incremental"
+    },
+    "single_file_full_rebuild": {
+      "bytes_read": 4191,
+      "files_enumerated": 60,
+      "files_parsed": 60,
+      "files_reused": 0,
+      "latency_ms": 570.5,
+      "peak_memory_kb": 1463.3,
+      "status": "synced",
+      "sync_mode": "full"
+    },
+    "single_file_incremental": {
+      "bytes_read": 89,
+      "files_enumerated": 60,
+      "files_parsed": 1,
+      "files_reused": 59,
+      "latency_ms": 851.2,
+      "peak_memory_kb": 1377.6,
+      "status": "synced",
+      "sync_mode": "incremental"
+    }
+  }
+}

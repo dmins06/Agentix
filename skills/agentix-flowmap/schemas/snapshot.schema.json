@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agentix FlowMap Snapshot v1",
+  "type": "object",
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "generator_version": { "type": "string", "minLength": 1 },
+    "repository_id": { "type": "string", "minLength": 1 },
+    "source_snapshot_id": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "generated_at": { "type": "string", "minLength": 1 },
+    "generation_status": { "type": "string", "enum": ["complete", "partial", "failed"] },
+    "sync_mode": { "type": "string", "enum": ["full", "incremental"] },
+    "git": {
+      "type": "object",
+      "properties": {
+        "is_git_repo": { "type": "boolean" },
+        "head": { "type": ["string", "null"] },
+        "branch": { "type": ["string", "null"] },
+        "detached": { "type": "boolean" },
+        "unborn": { "type": "boolean" },
+        "dirty": { "type": "boolean" }
+      },
+      "required": ["is_git_repo", "head", "branch", "detached", "unborn", "dirty"],
+      "additionalProperties": false
+    },
+    "file_fingerprints": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "path": { "type": "string", "minLength": 1 },
+          "size": { "type": "integer", "minimum": 0 },
+          "sha256": { "type": ["string", "null"] },
+          "file_type": { "type": "string", "enum": ["text", "binary", "symlink", "unreadable", "oversized"] },
+          "language": { "type": "string", "minLength": 1 },
+          "mtime_ns": { "type": "integer", "minimum": 0 }
+        },
+        "required": ["path", "size", "sha256", "file_type", "language"],
+        "additionalProperties": true
+      }
+    },
+    "excluded_summary": {
+      "type": "object",
+      "additionalProperties": { "type": "integer", "minimum": 0 }
+    },
+    "artifacts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "path": { "type": "string", "minLength": 1 },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "bytes": { "type": "integer", "minimum": 0 }
+        },
+        "required": ["path", "sha256", "bytes"],
+        "additionalProperties": false
+      }
+    },
+    "capabilities": { "type": "array", "items": { "type": "string" } },
+    "limitations": { "type": "array", "items": { "type": "string" } },
+    "stats": { "type": "object" }
+  },
+  "required": [
+    "schema_version",
+    "generator_version",
+    "repository_id",
+    "source_snapshot_id",
+    "generated_at",
+    "generation_status",
+    "sync_mode",
+    "git",
+    "file_fingerprints",
+    "artifacts",
+    "capabilities",
+    "limitations"
+  ],
+  "additionalProperties": false
+}

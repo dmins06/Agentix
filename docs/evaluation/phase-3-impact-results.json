@@ -1,0 +1,45 @@
+{
+  "candidate_tests": {
+    "false_positives": 0,
+    "ground_truth": [
+      "tests/test_core.py",
+      "tests/test_top.py"
+    ],
+    "precision": 1.0,
+    "predicted": [
+      "tests/test_core.py",
+      "tests/test_top.py"
+    ],
+    "recall": 1.0
+  },
+  "direct_impact": {
+    "false_positives": 0,
+    "ground_truth": [
+      "mid.py",
+      "tests/test_core.py"
+    ],
+    "precision": 1.0,
+    "predicted": [
+      "mid.py",
+      "tests/test_core.py"
+    ],
+    "recall": 1.0
+  },
+  "executed_at": "2026-12-22",
+  "note": "Controlled static fixture; dynamic runtime dependencies excluded from ground truth.",
+  "signature_changes_detected": 1,
+  "transitive_impact": {
+    "false_positives": 0,
+    "ground_truth": [
+      "tests/test_top.py",
+      "top.py"
+    ],
+    "precision": 1.0,
+    "predicted": [
+      "tests/test_top.py",
+      "top.py"
+    ],
+    "recall": 1.0
+  },
+  "unresolved_relationships": 0
+}

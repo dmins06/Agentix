@@ -1,0 +1,41 @@
+{
+  "benchmarks": {
+    "agentix_real_repo": {
+      "bytes_read": 4881690,
+      "files_parsed": 404,
+      "files_reused": 0,
+      "median_full_dry_run_ms": 3179.54,
+      "p95_full_dry_run_ms": 4364.17,
+      "synthetic": false
+    },
+    "synthetic_1000_files": {
+      "full_files_parsed": 1000,
+      "full_ms": 10926.68,
+      "inc_1file_ms": 1099.55,
+      "inc_files_parsed": 1,
+      "peak_memory_kb": 19237.9,
+      "speedup_inc_vs_full": 9.94,
+      "synthetic": true
+    },
+    "synthetic_100_files": {
+      "full_files_parsed": 100,
+      "full_ms": 741.04,
+      "inc_1file_ms": 120.71,
+      "inc_files_parsed": 1,
+      "peak_memory_kb": 1926.8,
+      "speedup_inc_vs_full": 6.14,
+      "synthetic": true
+    },
+    "synthetic_500_files": {
+      "full_files_parsed": 500,
+      "full_ms": 4031.46,
+      "inc_1file_ms": 483.73,
+      "inc_files_parsed": 1,
+      "peak_memory_kb": 10473.0,
+      "speedup_inc_vs_full": 8.33,
+      "synthetic": true
+    }
+  },
+  "executed_at": "2026-12-22",
+  "python": "3.13.15"
+}

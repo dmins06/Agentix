@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-22",
+  "phase": "pre-3-baseline",
+  "git_head": "ab8bdaaf1cc9c8131c5b904f7306d039fb5f14f5",
+  "git_branch": "main",
+  "origin_main_matches_head": true,
+  "uncommitted_files": 0,
+  "note_vs_phase_2_report": "Phase 2 completion report recorded pre-push HEAD 2863ca3 with 128 uncommitted files; actual workspace is clean at ab8bdaa (all Phase 2.7-2.10 commits and Diminn AI_USAGE approval pushed).",
+  "runtime": {
+    "python": "3.13.15",
+    "git": "2.55.0",
+    "gpu_required_for_flowmap": false
+  },
+  "preserved_invariants": {
+    "workflow_sha256": "f7331279c307cf865fd09336281c46a40cb381607e0bb62eac2c1aae5d324105",
+    "workflow_global_matches_repo": true,
+    "knowledge_entries_verified": 187,
+    "knowledge_entries_draft": 0,
+    "catalog_sha256": "378143592dca734e7dd7cda9df45cd3579dc00a53d98ef66fb61af3ff633e012",
+    "taxonomy_domains": 44,
+    "populated_domains": 37,
+    "baseline_cpu_tests_reported": 258,
+    "baseline_cuda_executions_reported": 35
+  }
+}

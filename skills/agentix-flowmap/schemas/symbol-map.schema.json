@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agentix FlowMap Symbol Map v1",
+  "type": "object",
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "generator_version": { "type": "string", "minLength": 1 },
+    "source_snapshot_id": { "type": ["string", "null"] },
+    "analysis_mode": { "type": "string", "enum": ["full", "incremental"] },
+    "files": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "path": { "type": "string", "minLength": 1 },
+          "language": { "type": "string", "minLength": 1 },
+          "adapter": { "type": "string", "minLength": 1 },
+          "analysis_depth": { "type": "string", "enum": ["python-ast", "lightweight-lexical", "metadata-only", "unsupported"] },
+          "module_name": { "type": ["string", "null"] },
+          "file_sha256": { "type": ["string", "null"] },
+          "symbols": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "symbol_id": { "type": "string", "minLength": 1 },
+                "qualified_name": { "type": "string", "minLength": 1 },
+                "name": { "type": "string", "minLength": 1 },
+                "kind": {
+                  "type": "string",
+                  "enum": ["module", "class", "function", "async-function", "method", "async-method", "constant", "assignment", "heading", "diagram-node", "config-key", "table-ref"]
+                },
+                "path": { "type": "string", "minLength": 1 },
+                "parent": { "type": ["string", "null"] },
+                "start_line": { "type": "integer", "minimum": 1 },
+                "end_line": { "type": "integer", "minimum": 1 },
+                "signature": { "type": "string" },
+                "decorators": { "type": "array", "items": { "type": "string" } },
+                "bases": { "type": "array", "items": { "type": "string" } },
+                "visibility": { "type": "string", "enum": ["public", "protected", "private", "dunder"] },
+                "source_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+              },
+              "required": ["symbol_id", "qualified_name", "name", "kind", "path", "parent", "start_line", "end_line", "signature", "decorators", "visibility", "source_sha256"],
+              "additionalProperties": true
+            }
+          },
+          "imports": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "raw": { "type": "string" },
+                "module": { "type": ["string", "null"] },
+                "names": { "type": "array", "items": { "type": "string" } },
+                "level": { "type": "integer", "minimum": 0 },
+                "line": { "type": "integer", "minimum": 1 },
+                "resolution": { "type": "string", "enum": ["resolved-local", "external", "ambiguous", "unresolved"] },
+                "targets": { "type": "array", "items": { "type": "string" } }
+              },
+              "required": ["raw", "module", "names", "level", "line", "resolution", "targets"],
+              "additionalProperties": true
+            }
+          },
+          "exports": { "type": "array", "items": { "type": "string" } },
+          "references": { "type": "array", "items": { "type": "object" } },
+          "errors": { "type": "array", "items": { "type": "string" } }
+        },
+        "required": ["path", "language", "adapter", "analysis_depth", "symbols", "imports", "exports", "errors"],
+        "additionalProperties": true
+      }
+    },
+    "parse_errors": { "type": "array", "items": { "type": "object" } },
+    "stats": { "type": "object" },
+    "limitations": { "type": "array", "items": { "type": "string" } }
+  },
+  "required": ["schema_version", "generator_version", "analysis_mode", "files", "parse_errors", "stats", "limitations"],
+  "additionalProperties": false
+}
