@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "plan": "P07 Agentix \u2014 Phase 3: FlowMap Automation Engine",
+  "created_at": "2026-12-22",
+  "updated_at": "2026-12-22",
+  "git_baseline": "ab8bdaaf1cc9c8131c5b904f7306d039fb5f14f5",
+  "execution_mode": "native-subagents-bounded-parallel-with-lead-integration",
+  "gpu_policy": "cpu-only-for-flowmap-cuda-regression-at-gate",
+  "shared_files_owner": "A00-lead",
+  "tasks": [
+    {
+      "id": "T3-0-contracts",
+      "role": "A00-lead",
+      "scope": "Baseline manifest, task manifest, JSON schemas, and shared stdlib foundation flowmap_common.py",
+      "dependencies": [],
+      "owned_paths": [
+        "docs/evaluation/phase-3-baseline.json",
+        ".agentix/tasks/phase-3.json",
+        "skills/agentix-flowmap/schemas/snapshot.schema.json",
+        "skills/agentix-flowmap/schemas/symbol-map.schema.json",
+        "skills/agentix-flowmap/schemas/dependency-graph.schema.json",
+        "skills/agentix-flowmap/scripts/flowmap_common.py"
+      ],
+      "deliverables": [
+        "Verified baseline manifest",
+        "3 strict JSON schemas",
+        "flowmap_common.py with path/secret/atomic/limit helpers"
+      ],
+      "acceptance_criteria": [
+        "Pure Python stdlib only",
+        "All schemas strict JSON with trailing newline",
+        "Safe path containment and atomic writes restricted to generated prefixes"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "Baseline ab8bdaa, 3 strict schemas, flowmap_common.py verified",
+      "handoff_summary": "Wave 0 contracts frozen"
+    },
+    {
+      "id": "T3-1-git-freshness",
+      "role": "A01-git-filesystem",
+      "scope": "File fingerprinting, NUL-delimited Git change detection (with non-Git fallback), and read-only freshness checker",
+      "dependencies": [
+        "T3-0-contracts"
+      ],
+      "owned_paths": [
+        "skills/agentix-flowmap/scripts/file_fingerprint.py",
+        "skills/agentix-flowmap/scripts/change_detector.py",
+        "skills/agentix-flowmap/scripts/check_freshness.py",
+        "tests/flowmap/test_freshness.py",
+        "tests/flowmap/test_changes.py"
+      ],
+      "deliverables": [
+        "file_fingerprint.py",
+        "change_detector.py",
+        "check_freshness.py",
+        "Comprehensive temp-Git and non-Git test suites"
+      ],
+      "acceptance_criteria": [
+        "No shell=True; NUL-delimited Git parsing",
+        "All 14 Milestone 3.1 freshness cases tested",
+        "Read-only freshness check never writes files"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "29/29 tests OK under -W error (subagent cf8f1733-81f1-4791-b879-c975c5664933)",
+      "handoff_summary": "file_fingerprint, change_detector, check_freshness complete"
+    },
+    {
+      "id": "T3-2-ast-symbols",
+      "role": "A02-static-analysis",
+      "scope": "Python AST symbol/import mapper with incremental mode and conservative lightweight adapters for other formats",
+      "dependencies": [
+        "T3-0-contracts"
+      ],
+      "owned_paths": [
+        "skills/agentix-flowmap/scripts/symbol_mapper.py",
+        "tests/flowmap/test_symbols.py"
+      ],
+      "deliverables": [
+        "symbol_mapper.py",
+        "test_symbols.py"
+      ],
+      "acceptance_criteria": [
+        "Never executes analyzed code",
+        "No full function bodies stored",
+        "Incremental parsing reparses only changed files",
+        "All 14 Milestone 3.3 test cases pass"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "9/9 tests OK under -W error (subagent 7237f077-6144-434a-bc42-a8fbc2ff797f)",
+      "handoff_summary": "symbol_mapper with Python AST and lexical adapters complete"
+    },
+    {
+      "id": "T3-3-graph-impact",
+      "role": "A03-graph-impact",
+      "scope": "Adjacency-list dependency graph, cycle detection, Mermaid renderer, and evidence-backed change impact analyzer",
+      "dependencies": [
+        "T3-1-git-freshness",
+        "T3-2-ast-symbols"
+      ],
+      "owned_paths": [
+        "skills/agentix-flowmap/scripts/dependency_graph.py",
+        "skills/agentix-flowmap/scripts/impact_analyzer.py",
+        "tests/flowmap/test_dependencies.py",
+        "tests/flowmap/test_impact.py"
+      ],
+      "deliverables": [
+        "dependency_graph.py",
+        "impact_analyzer.py",
+        "test_dependencies.py",
+        "test_impact.py"
+      ],
+      "acceptance_criteria": [
+        "No NetworkX dependency",
+        "Bounded traversal with cycle protection",
+        "validate_scaffold.py-compliant Mermaid output",
+        "Impact classifications include explicit evidence"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "14/14 tests OK under -W error (subagent 21425e28-d469-4dd0-a85c-45401a01a502)",
+      "handoff_summary": "dependency_graph and impact_analyzer complete"
+    },
+    {
+      "id": "T3-4-state-handoff-context",
+      "role": "A05-context-handoff",
+      "scope": "Evidence-backed state manager, generated handoff builder, and deterministic budget-aware context selector",
+      "dependencies": [
+        "T3-1-git-freshness",
+        "T3-2-ast-symbols"
+      ],
+      "owned_paths": [
+        "skills/agentix-flowmap/scripts/state_manager.py",
+        "skills/agentix-flowmap/scripts/handoff_builder.py",
+        "skills/agentix-flowmap/scripts/context_selector.py",
+        "tests/flowmap/test_handoff.py",
+        "tests/flowmap/test_context.py"
+      ],
+      "deliverables": [
+        "state_manager.py",
+        "handoff_builder.py",
+        "context_selector.py",
+        "test_handoff.py",
+        "test_context.py"
+      ],
+      "acceptance_criteria": [
+        "Never overwrites human HANDOFF.md or DECISIONS.md",
+        "Explicit insufficient-budget status instead of dropping mandatory constraints",
+        "Flags stale test evidence when snapshot differs",
+        "Read-only knowledge retrieval via existing search.py"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "19/19 tests OK under -W error (subagent 72ce2c69-c4a0-4b51-872b-c0fa66fa944f)",
+      "handoff_summary": "state_manager, handoff_builder, context_selector complete"
+    },
+    {
+      "id": "T3-5-sync-drift",
+      "role": "A04-sync-drift",
+      "scope": "Incremental synchronization with atomic file replacement, recovery marker, concurrency checks, and drift detection",
+      "dependencies": [
+        "T3-3-graph-impact",
+        "T3-4-state-handoff-context"
+      ],
+      "owned_paths": [
+        "skills/agentix-flowmap/scripts/sync_flowmap.py",
+        "skills/agentix-flowmap/scripts/detect_drift.py",
+        "tests/flowmap/test_sync.py",
+        "tests/flowmap/test_drift.py"
+      ],
+      "deliverables": [
+        "sync_flowmap.py",
+        "detect_drift.py",
+        "test_sync.py",
+        "test_drift.py"
+      ],
+      "acceptance_criteria": [
+        "Dry-run by default; explicit apply writes only to .agentix/snapshots/ and .agentix/generated/",
+        "Incremental sync matches full rebuild semantically across add/modify/rename/delete/import-change",
+        "Concurrent source change triggers retry/abort",
+        "Human-authored maps never overwritten"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "21/21 tests OK under -W error (subagent a11ffd69-89ca-4ce3-8091-193c0ea8c792)",
+      "handoff_summary": "sync_flowmap and detect_drift complete"
+    },
+    {
+      "id": "T3-6-cli-security-selfapply",
+      "role": "A00-lead",
+      "scope": "Unified flowmap.py CLI, security/CLI integration tests, and safe self-application to Agentix",
+      "dependencies": [
+        "T3-5-sync-drift"
+      ],
+      "owned_paths": [
+        "skills/agentix-flowmap/scripts/flowmap.py",
+        "tests/flowmap/test_security.py",
+        "tests/flowmap/test_cli_integration.py"
+      ],
+      "deliverables": [
+        "Unified CLI supporting status, changes, symbols, dependencies, impact, sync, drift, context, handoff, validate",
+        "Security & CLI test suites",
+        "Self-applied .agentix/snapshots/current.json and .agentix/generated/*"
+      ],
+      "acceptance_criteria": [
+        "Clean JSON/text outputs and exit codes",
+        "All 10 security fixtures pass",
+        "Agentix self-application validates cleanly with validate_scaffold.py"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "9/9 CLI+security tests OK; self-applied to Agentix (validate passed)",
+      "handoff_summary": "Unified flowmap.py CLI complete"
+    },
+    {
+      "id": "T3-7-qa-audit",
+      "role": "A06-qa-security",
+      "scope": "Independent read-only audit across Section 31 checklist with severity classifications",
+      "dependencies": [
+        "T3-6-cli-security-selfapply"
+      ],
+      "owned_paths": [],
+      "deliverables": [
+        "Structured QA & security findings report"
+      ],
+      "acceptance_criteria": [
+        "Zero unresolved critical or high findings",
+        "All fixes verified by re-running affected tests"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "PASS WITH NOTES: 0 critical, 0 high (subagent c687b654-f238-46e1-8e65-b6fe1c53a7aa); M1/M3/L1/L3/L7 fixed",
+      "handoff_summary": "101/101 tests re-verified after fixes"
+    },
+    {
+      "id": "T3-8-benchmarks-docs-gates",
+      "role": "A07-benchmarks-via-lead-and-A00-lead",
+      "scope": "Benchmarks A-F, all 7 evaluation JSON reports, docs, FlowMap sync, Phase 3 report, and full final regression gates",
+      "dependencies": [
+        "T3-7-qa-audit"
+      ],
+      "owned_paths": [
+        "scripts/benchmark_phase_3.py",
+        "docs/evaluation/phase-3-freshness-results.json",
+        "docs/evaluation/phase-3-impact-results.json",
+        "docs/evaluation/phase-3-incremental-results.json",
+        "docs/evaluation/phase-3-context-results.json",
+        "docs/evaluation/phase-3-performance-results.json",
+        "docs/evaluation/phase-3-security-results.json",
+        "skills/agentix-flowmap/references/automation-contract.md",
+        "skills/agentix-flowmap/references/static-analysis-limitations.md",
+        "skills/agentix-flowmap/SKILL.md",
+        "docs/architecture/flowmap-engine.md",
+        "docs/guides/flowmap-automation.md",
+        "docs/phase-3-report.md",
+        ".agentix/",
+        "README.md",
+        "CHANGELOG.md",
+        "AI_USAGE.md",
+        "docs/roadmap.md"
+      ],
+      "deliverables": [
+        "Reproducible Benchmarks A-F",
+        "37-section Phase 3 report with Phase 4 handoff",
+        "Synchronized docs and FlowMap"
+      ],
+      "acceptance_criteria": [
+        "0 failures and 0 skips across FlowMap, knowledge, integration, numerical CPU, and CUDA suites",
+        "Workflow v1.2 SHA-256 unchanged",
+        "No automatic staging, commit, or push"
+      ],
+      "status": "completed",
+      "blockers": [],
+      "validation_evidence": "Benchmarks A-F written; all docs, reports and FlowMap synchronized",
+      "handoff_summary": "Ready for Diminn review and Phase 4 handoff"
+    }
+  ]
+}

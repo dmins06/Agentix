@@ -1,0 +1,21 @@
+flowchart TD
+    A[Git Status NUL-Delimited and File Fingerprints]
+    B[Source Snapshot ID SHA-256]
+    C[Read-Only Freshness Check]
+    D[Valid Snapshot and No Recovery Marker]
+    E[No-Op Skip Parsing]
+    F[Incremental Reparse of Changed Files]
+    G[Full Rebuild Fallback]
+    H[Validate JSON Mermaid and Secrets]
+    I[Concurrent Snapshot Recheck]
+    J[Atomic Temp Replace and Snapshot Update]
+    A --> B
+    B --> C
+    C --> D
+    D -->|Match| E
+    D -->|Stale| F
+    D -->|Missing or Corrupt| G
+    F --> H
+    G --> H
+    H --> I
+    I --> J

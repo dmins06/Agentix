@@ -1,0 +1,21 @@
+flowchart TD
+    A[Previous and Current FlowMap Snapshots]
+    B[Changed Deleted and Renamed Files]
+    C[Selective Memory Invalidation]
+    D[Unrelated Records Stay Current]
+    E[Affected Records Marked Stale]
+    F[Symbol Map Source Range Recovery]
+    G[7-State Test Freshness Classifier]
+    H[11-Category Conflict Detector]
+    I[Auto-Reconcile Safe Duplicates Only]
+    J[Defer Ambiguous Conflicts for Review]
+    A --> B
+    B --> C
+    C --> D
+    C --> E
+    E --> F
+    B --> G
+    E --> H
+    G --> H
+    H --> I
+    H --> J

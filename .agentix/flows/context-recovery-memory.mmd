@@ -1,0 +1,17 @@
+flowchart TD
+    A[Structured Session Memory Records]
+    B[Forbidden Keys and Secret Sanitizer]
+    C[Persistent Checkpoint Chain with Checksum]
+    D[Write-in-Progress Recovery Marker]
+    E[Corrupt or Incompatible Fallback]
+    F[Deterministic Structured Compaction]
+    G[12 Mandatory Fields Preserved]
+    H[Budget-Bounded Recovery Package]
+    A --> B
+    B --> C
+    C --> D
+    C -->|Corruption Detected| E
+    E --> C
+    C --> F
+    F --> G
+    G --> H

@@ -2,6 +2,27 @@
 
 ## Unreleased
 
+### Phase 5 — Context Recovery Engine
+
+- Implemented pure-stdlib `integration/recovery/` (`version 0.5.0`, 10 modules): contracts, hardened security/atomic I/O (including dict-keyed secret redaction, `APPROVAL_FLAG_KEYS`, non-empty `scope`+`provenance` enforcement, fd-leak guard), session memory, `fcntl.flock`-guarded chained checkpoints with hybrid ordering and read-time poisoning checks, zero-LLM compaction (12 mandatory fields; contradictory test evidence neutralized), snapshot-aware selective invalidation (5 memory states / 7 test freshness states), 11-category conflict detection, portable cross-agent handoffs, and a strictly read-only 15-step recovery planner.
+- Extended `python3 -m integration.cli` with `memory`, `recovery`, and `handoff` subcommands (read-only/dry-run default, derived `project_id`, mutually exclusive `--dry-run`/`--apply`, accurate `--format text` summaries, full 11-category `recovery conflicts`).
+- Completed independent QA audit (`A06`; resolved 3 high, 5 medium, and 6 low findings), `tests/recovery/` (`98/98` passing under `-W error`), Benchmarks A–H (`docs/evaluation/phase-5-*.json`, including native subagent handoff `1,485 B` accurate with `fresh_authorization_granted: false`), docs, 3 Mermaid diagrams, and `docs/phase-5-report.md`.
+- Excluded private local runtime memory/lock files in `.gitignore` and preserved all 187 verified knowledge entries, Phase 3 FlowMap Engine, Phase 4 integration contracts, and `diminn-workflow` v1.2 unchanged byte for byte.
+
+### Phase 4 — Workflow Integration
+
+- Implemented pure-stdlib `integration/` coordination layer (`version 0.4.0`, 13 modules + unified `python3 -m integration.cli`) connecting `diminn-workflow` v1.2 (unchanged), `agentix-knowledge`, and `agentix-flowmap`.
+- Added deny-all `ApprovalPolicy`, cached `AgentixAdapter` (`0.828 ms` cached in-process), EN/VI 19-category `knowledge_router`, dynamic `bytes`/`tokens` `context_budget` + Priority `0..4` `context_assembler`, exact workflow `lifecycle` + 9 idempotent `checkpoints`, lightweight multi-agent `coordination` contracts, platform adapters (Antigravity live probe + Codex/Claude/Gemini unverified descriptors), and an optional 9-tool read-only MCP `stdlib-stdio-prototype`.
+- Completed independent QA audit (`A06`; resolved H1 item-schema normalization, M2 `errors>0` L2 guard, M5 missing-`knowledge_root` leak, M6 CLI exit codes, L10 dead shim, L11 error redaction) and Benchmarks A–G (`docs/evaluation/phase-4-*.json`).
+- Preserved all 187 verified knowledge entries, Phase 3 FlowMap Engine, and `diminn-workflow` v1.2 unchanged byte for byte.
+
+### Phase 3 — FlowMap Automation Engine
+
+- Implemented pure-stdlib FlowMap Automation Engine (`version 0.3.0`): 13 modules in `skills/agentix-flowmap/scripts/`, 3 strict JSON schemas (`snapshot`, `symbol-map`, `dependency-graph`), unified read-only-by-default CLI `flowmap.py`, and 2 contract references.
+- Added Git freshness & NUL-delimited change detection (with non-Git fallback), non-executing Python AST + lightweight lexical adapters, pure-Python adjacency-list dependency graph & bounded cycle detection, change impact analyzer, incremental-vs-full-equivalent synchronization (atomic per-file replacement, recovery marker, concurrent-modification abort/retry), human-preserving drift detector, evidence-gated state/handoff builder, and 9-tier byte-budgeted context selector.
+- Added `tests/flowmap/` (`101` tests passing under `-W error`, 0 warnings), independent read-only QA audit (`PASS WITH NOTES`: 0 critical, 0 high; M1/M3/L1/L3/L7 fixed), Benchmarks A–F (`docs/evaluation/phase-3-*.json`: `all_equivalent: True`, `6.14×`–`9.94×` synthetic scaling, `99.92%` context read reduction vs broad scan), and self-applied artifacts in `.agentix/snapshots/` and `.agentix/generated/`.
+- Preserved all 187 verified knowledge entries, `search.py`, and `diminn-workflow` v1.2 unchanged byte for byte.
+
 ### Phase 2.8–2.10 (Phase 2 Completion)
 
 - **Phase 2.8 (+18 verified entries):** Added MLOps & LLMOps (`mlops/`, 8), Model Optimization (`model-optimization/`, 5), and High Performance Computing (`high-performance-computing/`, 5), with real FastAPI 0.165.0 validation, CPU/CUDA test suite (`18 CPU + 6 CUDA`), and RTX 3050 benchmarks (`docs/evaluation/phase-2.8-performance-results.json`: dense vs 70% masked pruning, INT8 per-channel vs per-tensor RMSE, distillation, FP32 vs FP16 AMP `2.10×`, NumPy `48.6×`).

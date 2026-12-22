@@ -1,0 +1,16 @@
+flowchart TD
+    A[Untrusted Tool Request JSON-RPC]
+    B[Strict 9-Tool Read-Only Allowlist]
+    C[Blocked Error for Write Shell or Git Tools]
+    D[Schema Argument and Path Validation]
+    E[Safe Repo Boundary and Symlink Check]
+    F[Knowledge and FlowMap Read-Only Engines]
+    G[Secret Redaction and Output Size Cap]
+    H[Reference Data Tagged Response]
+    A --> B
+    B -->|Denied| C
+    B -->|Allowed| D
+    D --> E
+    E --> F
+    F --> G
+    G --> H

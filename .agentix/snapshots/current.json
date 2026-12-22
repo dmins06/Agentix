@@ -1,0 +1,4014 @@
+{
+  "artifacts": {
+    "dependency_graph": {
+      "bytes": 4479127,
+      "path": ".agentix/generated/DEPENDENCY_GRAPH.json",
+      "sha256": "430ffcadd1037009b5517d4b9d003b5c3fe7b32c1ae1a40289857f06e485f672"
+    },
+    "generated_handoff": {
+      "bytes": 15228,
+      "path": ".agentix/generated/GENERATED_HANDOFF.md",
+      "sha256": "ef46e9790f250aeb2af16dcb0a851fc7be41977e4fb9252be5f8194fcdacdf51"
+    },
+    "observed_architecture": {
+      "bytes": 3324,
+      "path": ".agentix/generated/OBSERVED_ARCHITECTURE.mmd",
+      "sha256": "d43547fc7372f66e62c041cd1f0564273717e1e17c6f05a0ec594e5400b5d93f"
+    },
+    "symbol_map": {
+      "bytes": 4145673,
+      "path": ".agentix/generated/SYMBOL_MAP.json",
+      "sha256": "30360162a01a35c5750d8445c4139c17a8373fe92fd31fd7bf24e125abb29fee"
+    }
+  },
+  "capabilities": [
+    "atomic-artifact-write",
+    "dependency-graph",
+    "fingerprint-sha256",
+    "git-change-detection",
+    "impact-analysis",
+    "incremental-sync",
+    "mermaid-export",
+    "recovery-marker",
+    "secret-scan",
+    "symbol-mapping"
+  ],
+  "excluded_summary": {
+    "excluded-dir": 14,
+    "generated-artifact": 2
+  },
+  "file_fingerprints": {
+    ".agentix/ARCHITECTURE.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797960622053964931,
+      "path": ".agentix/ARCHITECTURE.mmd",
+      "sha256": "b16f7606050428d827ea9bbcea1b4e27c290b4820bfacda477b426f4d229fe77",
+      "size": 651
+    },
+    ".agentix/DECISIONS.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797960622120964404,
+      "path": ".agentix/DECISIONS.md",
+      "sha256": "28be0a18374cc1f9cc250f8b4afd21d824aeffafe2d59326535d76da84ac8408",
+      "size": 5764
+    },
+    ".agentix/FILE_MAP.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797960639547828058,
+      "path": ".agentix/FILE_MAP.json",
+      "sha256": "8b2cc0b54f6a8279fa42a55bd2bb271ee388583f15d0c6b3489e753db7c60c30",
+      "size": 37236
+    },
+    ".agentix/HANDOFF.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797960622091964632,
+      "path": ".agentix/HANDOFF.md",
+      "sha256": "b77c833dbf7af9d99a6f489968f699abcecf9ee3a5df8c7da03b72613a121a05",
+      "size": 1373
+    },
+    ".agentix/INDEX.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797960621928965915,
+      "path": ".agentix/INDEX.md",
+      "sha256": "4d669a319b33e60df9d309513c916212e8186aab74d74964ed3ae759a1deed1a",
+      "size": 2394
+    },
+    ".agentix/PROJECT_CONTEXT.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797960621991965419,
+      "path": ".agentix/PROJECT_CONTEXT.md",
+      "sha256": "3440c50465dc792e290832c6cd89eb1566bd658481010426526221687f794211",
+      "size": 1554
+    },
+    ".agentix/STATE.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797960621877966316,
+      "path": ".agentix/STATE.json",
+      "sha256": "feffb79b5acc28cc1ae132291066f927789c6750350710edcbe333466e59ec2d",
+      "size": 3380
+    },
+    ".agentix/flows/catalog-generation.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797782422559588412,
+      "path": ".agentix/flows/catalog-generation.mmd",
+      "sha256": "8efbf164cadf594a964e6d4bd8b8a3de6d76e2c656ef0798075fd2f53ababbee",
+      "size": 362
+    },
+    ".agentix/flows/context-recovery-memory.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797959882353310856,
+      "path": ".agentix/flows/context-recovery-memory.mmd",
+      "sha256": "f822419adebe186ea292bc66b04a7ffa7350167f8a78252ff65f80d81bd38598",
+      "size": 463
+    },
+    ".agentix/flows/context-recovery.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797782422560671306,
+      "path": ".agentix/flows/context-recovery.mmd",
+      "sha256": "b849d3c6f5fd1b5fabffb9b14207e7ec8edb1ce94d13d77039de4fdf494eaad8",
+      "size": 346
+    },
+    ".agentix/flows/cross-agent-handoff-security.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797959882541307704,
+      "path": ".agentix/flows/cross-agent-handoff-security.mmd",
+      "sha256": "d4f3473a1854b787a8e3ebb3686775c180d730a20fc67cda3b5e6cb23d53cd9e",
+      "size": 492
+    },
+    ".agentix/flows/data-infra-validation.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797827785506834557,
+      "path": ".agentix/flows/data-infra-validation.mmd",
+      "sha256": "05bacb161eb7b45de121df466e4be264eaef2b911878977047e2bc55782ecd18",
+      "size": 673
+    },
+    ".agentix/flows/flowmap-ast-impact.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797956997964463557,
+      "path": ".agentix/flows/flowmap-ast-impact.mmd",
+      "sha256": "136ae9bb9eedd75e29be03beec7f2803a871a48d5bf207541b4a22e789cc85c3",
+      "size": 396
+    },
+    ".agentix/flows/flowmap-context-handoff.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797956998023468356,
+      "path": ".agentix/flows/flowmap-context-handoff.mmd",
+      "sha256": "20e8e6ab612ce2f926efb4594a992bc51b5bbbf708ec75d2420bf65e6707984a",
+      "size": 498
+    },
+    ".agentix/flows/flowmap-freshness-sync.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797956997899458290,
+      "path": ".agentix/flows/flowmap-freshness-sync.mmd",
+      "sha256": "b299bfe93ea4a955bd63000bb537207982225274a1af6d105a20b8a7032d2731",
+      "size": 555
+    },
+    ".agentix/flows/foundation-validation.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797784831667526616,
+      "path": ".agentix/flows/foundation-validation.mmd",
+      "sha256": "3b3df4f23cb6c4f36c85fc413806856cbae9b6fac0358ad78fc5645b3562f5f4",
+      "size": 491
+    },
+    ".agentix/flows/genai-agents-lifecycle.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797919700963592332,
+      "path": ".agentix/flows/genai-agents-lifecycle.mmd",
+      "sha256": "b6f8c6bddc2814d27535e997e3defae0c7e496d265ea5ea5299f20e7fa292cae",
+      "size": 575
+    },
+    ".agentix/flows/knowledge-ingestion.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797784709582947522,
+      "path": ".agentix/flows/knowledge-ingestion.mmd",
+      "sha256": "261079a479aae2ceca10b3ce8e8a9afed67c0c679aeb41ed8b81f4db65ef7a30",
+      "size": 491
+    },
+    ".agentix/flows/knowledge-retrieval.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797782422554517751,
+      "path": ".agentix/flows/knowledge-retrieval.mmd",
+      "sha256": "33ec43961b726539132e902ea2c874e49bd91b8a399af89a5ae6ed97868ae49a",
+      "size": 444
+    },
+    ".agentix/flows/knowledge-routing-context.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797958265735968427,
+      "path": ".agentix/flows/knowledge-routing-context.mmd",
+      "sha256": "87f71a0f09be178991e35afb7a9a147331daaef5b07ae3c6593fc399e0426d13",
+      "size": 593
+    },
+    ".agentix/flows/mcp-trust-boundaries.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797958265822967492,
+      "path": ".agentix/flows/mcp-trust-boundaries.mmd",
+      "sha256": "fa0e8114b1392ca34b044ce6cda77d9f128063fbba7bd7b913fc16901c3ca944",
+      "size": 460
+    },
+    ".agentix/flows/ml-dl-validation.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797825028125492525,
+      "path": ".agentix/flows/ml-dl-validation.mmd",
+      "sha256": "58e04e42ce8375ab55f60279a1269804a33ee7830f1ec745efeefc8ba1f8a3b1",
+      "size": 543
+    },
+    ".agentix/flows/phase-2-completion-audit.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797921640706217485,
+      "path": ".agentix/flows/phase-2-completion-audit.mmd",
+      "sha256": "a8a842fc82eff9d719038ecd169de17716eaa10e4d26f34671937f8b96aff5d2",
+      "size": 430
+    },
+    ".agentix/flows/production-ai-hpc-validation.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797921640673216493,
+      "path": ".agentix/flows/production-ai-hpc-validation.mmd",
+      "sha256": "4a10d1e83fa558261d298bcb5b767020e2d7d55d3a6efeb90f22154ba874bcee",
+      "size": 415
+    },
+    ".agentix/flows/search-engine.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797784709573947478,
+      "path": ".agentix/flows/search-engine.mmd",
+      "sha256": "0a12a547dcb67c29f238f9d8a2d83caea59ac98b2b6b7df4e7aade0311932a55",
+      "size": 590
+    },
+    ".agentix/flows/session-lifecycle.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797781074117741430,
+      "path": ".agentix/flows/session-lifecycle.mmd",
+      "sha256": "6be0ba2afde53bdf73a8c6d38aa8819b737c0758a5b5cd550fa40ad0562926b6",
+      "size": 643
+    },
+    ".agentix/flows/snapshot-invalidation-conflicts.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797959882453309179,
+      "path": ".agentix/flows/snapshot-invalidation-conflicts.mmd",
+      "sha256": "951f1db0fdcd21999bfe2c085d8c064c4517efb65417eba0a1f4709d01a4be3a",
+      "size": 537
+    },
+    ".agentix/flows/source-verification.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797784709578947503,
+      "path": ".agentix/flows/source-verification.mmd",
+      "sha256": "f5c38a812f8b7bb5992fcdcde19e921734d1e6d92e5c554d8048b3478dd1e0ee",
+      "size": 474
+    },
+    ".agentix/flows/specialized-ai-validation.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797826577709153477,
+      "path": ".agentix/flows/specialized-ai-validation.mmd",
+      "sha256": "aa9a3b0f1383722baf378a5c0a492cc9d72b82c366a547efa127991e460add4e",
+      "size": 652
+    },
+    ".agentix/flows/workflow-integration-lifecycle.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797958265631969545,
+      "path": ".agentix/flows/workflow-integration-lifecycle.mmd",
+      "sha256": "81924ff00550717db9a5c4c16b38c592822d641c371e69fd0832f411ab059375",
+      "size": 526
+    },
+    ".agentix/tasks/phase-2-completion.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797921850984483619,
+      "path": ".agentix/tasks/phase-2-completion.json",
+      "sha256": "4597be63eb135c25e945a41c5e13bcd4d4183fc561d664065fe28dc2d66e4936",
+      "size": 11905
+    },
+    ".agentix/tasks/phase-3.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797957578035522666,
+      "path": ".agentix/tasks/phase-3.json",
+      "sha256": "cadca0f88b7ebd6a310bb3aa6538bac2585346d818aca4d53f2cbeb9ec86558c",
+      "size": 11149
+    },
+    ".agentix/tasks/phase-4.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797958841949889484,
+      "path": ".agentix/tasks/phase-4.json",
+      "sha256": "84c39cc6ba3523b6c4bf0fd9738a0844c01617406495552740f4f5390b964b32",
+      "size": 9341
+    },
+    ".agentix/tasks/phase-5.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797960621825966726,
+      "path": ".agentix/tasks/phase-5.json",
+      "sha256": "97080115aed1ea2c255418a9ea0ac5a7597e7302cb07a438f9a7b38df8f90f37",
+      "size": 8541
+    },
+    ".gitignore": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797960485599093519,
+      "path": ".gitignore",
+      "sha256": "190b36c656cceadada281a1119b1b4b9c99dd8bde01cfbf08a997ecd75e8ae66",
+      "size": 539
+    },
+    "AI_USAGE.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797960635585858915,
+      "path": "AI_USAGE.md",
+      "sha256": "b1bb3bd704fe99c4e724b1b7bc10f3954bf107538a12541917850b1c6d6c4b5b",
+      "size": 14850
+    },
+    "CHANGELOG.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797960635552859173,
+      "path": "CHANGELOG.md",
+      "sha256": "8132ccfe715d2ed49299d163b06b5719168bbbf13e5cf78f8bf3c95931b92fb7",
+      "size": 11122
+    },
+    "CONTRIBUTING.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797782422181521041,
+      "path": "CONTRIBUTING.md",
+      "sha256": "5df6b87a778b599cfadc1e5ed118255b44621df0638def2158a77c1ea5dc5072",
+      "size": 1880
+    },
+    "README.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797960635501859571,
+      "path": "README.md",
+      "sha256": "42bce31bdd699af522aa0994349976586cf45946c62639f0d189ac13ddf79375",
+      "size": 7974
+    },
+    "docs/architecture/agentix-evolution-proposals.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797919609270947019,
+      "path": "docs/architecture/agentix-evolution-proposals.md",
+      "sha256": "340794405a9d0161f13d1999effc8a58298af8108130bf13dc606a9241adada1",
+      "size": 4687
+    },
+    "docs/architecture/agentix.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797782422562104477,
+      "path": "docs/architecture/agentix.mmd",
+      "sha256": "70886de208001121facd7f39524e5f57a47dd306a24d789559424c86bb92dee4",
+      "size": 610
+    },
+    "docs/architecture/context-recovery.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797960077910416174,
+      "path": "docs/architecture/context-recovery.md",
+      "sha256": "853c2f3c84f70df39feb1adf788bd8f83508eada78f098f319a12dd4e09e4628",
+      "size": 2833
+    },
+    "docs/architecture/flowmap-engine.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797957535026745106,
+      "path": "docs/architecture/flowmap-engine.md",
+      "sha256": "d923add95a4a18a51d9b524758b124b7958ab5aaa66922bd2121ea554bc3f8c3",
+      "size": 2241
+    },
+    "docs/architecture/knowledge-library.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825028126811729,
+      "path": "docs/architecture/knowledge-library.md",
+      "sha256": "1a65bb845626f736bc164a772d9b0d74a0f431e48101826529e4309eac2ce2fa",
+      "size": 5483
+    },
+    "docs/architecture/lifecycle.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797780978192761801,
+      "path": "docs/architecture/lifecycle.md",
+      "sha256": "32a82a671db980bf158289db4f3ed56bb44b966b52819e3333ae9917083f9046",
+      "size": 2817
+    },
+    "docs/architecture/overview.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797782422172521121,
+      "path": "docs/architecture/overview.md",
+      "sha256": "0404585039876dd4044437a8c0fe19159921bb44170cf418d8cc78604eef1bb9",
+      "size": 1889
+    },
+    "docs/architecture/workflow-import.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797781074509525973,
+      "path": "docs/architecture/workflow-import.md",
+      "sha256": "0d3b0c4078f6ce1817d9116bdf7c9a68ec7c4388c26c66edbf416cd4a3be3bdb",
+      "size": 891
+    },
+    "docs/architecture/workflow-integration.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797958462448727783,
+      "path": "docs/architecture/workflow-integration.md",
+      "sha256": "848296927d5db416d2f1728b4cc2b9cef96c2669c3a28cd0d819f93edba8f722",
+      "size": 3240
+    },
+    "docs/evaluation/final-context-efficiency-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797921738630200928,
+      "path": "docs/evaluation/final-context-efficiency-results.json",
+      "sha256": "b907eb27cda4a8314aab15bd22e5a74fedbc4850ccfd5d7cab5a2e417d1a7123",
+      "size": 1240
+    },
+    "docs/evaluation/final-coverage-report.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921809838851637,
+      "path": "docs/evaluation/final-coverage-report.md",
+      "sha256": "9ecd3709297f3291cd1f559b5b15d121860d154e4b8eeb8f1d876b894926bf8a",
+      "size": 3036
+    },
+    "docs/evaluation/final-performance-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797921741157054946,
+      "path": "docs/evaluation/final-performance-results.json",
+      "sha256": "104230fd0952b253d668ea85ddda29df17989f19c571b3d0f2a0320853d12e9f",
+      "size": 364
+    },
+    "docs/evaluation/final-retrieval-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797921734655011787,
+      "path": "docs/evaluation/final-retrieval-results.json",
+      "sha256": "61f1d00f0c2ef834053f5f7fdfb20521380a73d8545942513d98c69c71dec32e",
+      "size": 48026
+    },
+    "docs/evaluation/final-safety-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797921741322131227,
+      "path": "docs/evaluation/final-safety-results.json",
+      "sha256": "d2403d68212a3872f39e119bbb8fbacd52219f34944dd771c7c56b887fc8aa57",
+      "size": 1364
+    },
+    "docs/evaluation/foundation-source-review.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797784780795291149,
+      "path": "docs/evaluation/foundation-source-review.json",
+      "sha256": "74c0e077ce0e0c374ee977bdb299bc627bda85c12121196c82083b4446ae0fab",
+      "size": 37247
+    },
+    "docs/evaluation/knowledge-quality-audit.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921809795849279,
+      "path": "docs/evaluation/knowledge-quality-audit.md",
+      "sha256": "1255b105344a67d520bdd4a15c21bb5043338da4558444af0d31366b03e77381",
+      "size": 4339
+    },
+    "docs/evaluation/knowledge-retrieval.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797782575180113852,
+      "path": "docs/evaluation/knowledge-retrieval.md",
+      "sha256": "76351fbdba78945a244ebeeda97be448ac79ff47828a6e1aa0b95e301635cfa3",
+      "size": 3528
+    },
+    "docs/evaluation/phase-2.3-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797784784345419834,
+      "path": "docs/evaluation/phase-2.3-results.json",
+      "sha256": "63977fe3e39ee374bfce63e1cad799dde5ff1c64f77fe7934b2e7b0c948f4a86",
+      "size": 83325
+    },
+    "docs/evaluation/phase-2.3-retrieval.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784940029980900,
+      "path": "docs/evaluation/phase-2.3-retrieval.md",
+      "sha256": "6c9ea803bdaef3b44d38c7398722e9ff8817dd7feee5bfdafb3162eaec3c55fc",
+      "size": 6540
+    },
+    "docs/evaluation/phase-2.3-validation.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797823367421152225,
+      "path": "docs/evaluation/phase-2.3-validation.json",
+      "sha256": "f7c16fff6c5ca26c5e8b955498ed21889e3e39729796b5bc3c9fd3a4c2ac6a1f",
+      "size": 11836
+    },
+    "docs/evaluation/phase-2.4-baseline.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797825219678591361,
+      "path": "docs/evaluation/phase-2.4-baseline.json",
+      "sha256": "7b076b7988e4c11ca7f8a01abe96df3e47f3669ddf99748f0719f373c1abac54",
+      "size": 26456
+    },
+    "docs/evaluation/phase-2.4-batches.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797824850897363452,
+      "path": "docs/evaluation/phase-2.4-batches.json",
+      "sha256": "5ea9d10708b470d293ce458b8cb3b453bd8a47190efc08281e4422b44805db40",
+      "size": 79388
+    },
+    "docs/evaluation/phase-2.4-device-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797824803947432409,
+      "path": "docs/evaluation/phase-2.4-device-results.json",
+      "sha256": "1bdc86ecf0ede9c2fed295931c67dfb1f2c610106fc52ebbc7700e7584fe393f",
+      "size": 1799
+    },
+    "docs/evaluation/phase-2.4-gpu-validation.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797824862979256899,
+      "path": "docs/evaluation/phase-2.4-gpu-validation.json",
+      "sha256": "d3625fc6ae31168bdd082b84a036411a3ac206b1b178dc108151205e25e0450f",
+      "size": 1586
+    },
+    "docs/evaluation/phase-2.4-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797825058753238838,
+      "path": "docs/evaluation/phase-2.4-results.json",
+      "sha256": "4ea8048e67524f4e7ff7b9c1acdb24dd7737652048e185209230c6428e6c306c",
+      "size": 193805
+    },
+    "docs/evaluation/phase-2.4-retrieval.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825175554775498,
+      "path": "docs/evaluation/phase-2.4-retrieval.md",
+      "sha256": "734e5653233f52e2672387d4af5b2d25e63d8253044016ee0645c6a958efbcad",
+      "size": 7184
+    },
+    "docs/evaluation/phase-2.4-runtime.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797824816517756437,
+      "path": "docs/evaluation/phase-2.4-runtime.json",
+      "sha256": "e008364c42a3cb5467b9973b2014bed0d8b35462fcfefd32db77ff5dd89ff6cf",
+      "size": 4766
+    },
+    "docs/evaluation/phase-2.4-sources.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797824879695886078,
+      "path": "docs/evaluation/phase-2.4-sources.json",
+      "sha256": "7be305af9ecdd64f3707da624bcfb5ccf34b2b47f96f5d092e8657bc0004668b",
+      "size": 37598
+    },
+    "docs/evaluation/phase-2.4-validation.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797825236704425964,
+      "path": "docs/evaluation/phase-2.4-validation.json",
+      "sha256": "aec9a73729d7e086e0ce3ff1da341e4b2b8d503a9b55f190cc84e485ddc02e4c",
+      "size": 14837
+    },
+    "docs/evaluation/phase-2.5-baseline.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797825674593373434,
+      "path": "docs/evaluation/phase-2.5-baseline.json",
+      "sha256": "e51bb690f18742a5f18d7a0def775850e5308c4105c8d03767c667facdc24130",
+      "size": 11942
+    },
+    "docs/evaluation/phase-2.5-gpu-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797826558533929910,
+      "path": "docs/evaluation/phase-2.5-gpu-results.json",
+      "sha256": "5b13acff0a50ee80dd36e9dbfb3450174d89606325b78d774822533a4e199365",
+      "size": 2930
+    },
+    "docs/evaluation/phase-2.5-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797826746947305576,
+      "path": "docs/evaluation/phase-2.5-results.json",
+      "sha256": "e2a9031b1dd9523d54bc978a83239c610adec96c27937925d6580807c1d404d6",
+      "size": 301684
+    },
+    "docs/evaluation/phase-2.5-sources.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797826559628057335,
+      "path": "docs/evaluation/phase-2.5-sources.json",
+      "sha256": "048007d515404c33f89499628a1a50fa2a8262043dee2bcba9e8bafd756da943",
+      "size": 46507
+    },
+    "docs/evaluation/phase-2.6-baseline.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797827054350155455,
+      "path": "docs/evaluation/phase-2.6-baseline.json",
+      "sha256": "d0d4e1495c33a998aab8e9459dbf578c899ce823902ca4364303a1abdfe52d30",
+      "size": 18664
+    },
+    "docs/evaluation/phase-2.6-perf-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797827696265286764,
+      "path": "docs/evaluation/phase-2.6-perf-results.json",
+      "sha256": "797d90f50c3c656bff2b77ab4c2263d590e0cda49a99fa266ca73235c39a851a",
+      "size": 2408
+    },
+    "docs/evaluation/phase-2.6-retrieval-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797827772319292531,
+      "path": "docs/evaluation/phase-2.6-retrieval-results.json",
+      "sha256": "1b1640ba412b3d708d4097829ddbecad5e4bc04a1eec2433d9f6983eaf7af012",
+      "size": 179009
+    },
+    "docs/evaluation/phase-2.6-sources.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797827696462215723,
+      "path": "docs/evaluation/phase-2.6-sources.json",
+      "sha256": "f0b0bbb820800d2507d72700ab8e3f08b57e4ecd1928b157100687f7929477b6",
+      "size": 36471
+    },
+    "docs/evaluation/phase-2.7-agent-safety-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797919641588956127,
+      "path": "docs/evaluation/phase-2.7-agent-safety-results.json",
+      "sha256": "d0b73909f21fa0e1d5e9defccebe7a68020af0f35968971bcfd970bb951eb925",
+      "size": 406
+    },
+    "docs/evaluation/phase-2.7-baseline.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797874796436468896,
+      "path": "docs/evaluation/phase-2.7-baseline.json",
+      "sha256": "e9634daa7acaec8d8a33d40f8eb5b624a18546da192f1344fe6aaed54ea29660",
+      "size": 24735
+    },
+    "docs/evaluation/phase-2.7-context-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797919641284856433,
+      "path": "docs/evaluation/phase-2.7-context-results.json",
+      "sha256": "dcc06cba1277ecb0c760e45c0cf6ffb8f930478230809254f75b10491e1858ff",
+      "size": 2739
+    },
+    "docs/evaluation/phase-2.7-retrieval-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797919674417716732,
+      "path": "docs/evaluation/phase-2.7-retrieval-results.json",
+      "sha256": "c8120a159a421a433eb1db7246dffce6cd0865e2f0fe32e9fc4dd12eb07989e8",
+      "size": 117119
+    },
+    "docs/evaluation/phase-2.7-sources.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797919641711437078,
+      "path": "docs/evaluation/phase-2.7-sources.json",
+      "sha256": "89b0f6a5e7ff704097508e1f124eccba16e86247b519108f2efbf001a8fa6b5e",
+      "size": 31776
+    },
+    "docs/evaluation/phase-2.8-baseline.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797921039168836748,
+      "path": "docs/evaluation/phase-2.8-baseline.json",
+      "sha256": "3c52e5f124ade75fa643337e8d20da176709bd9a92808454112e2f819de14a16",
+      "size": 1339
+    },
+    "docs/evaluation/phase-2.8-performance-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797921510629905247,
+      "path": "docs/evaluation/phase-2.8-performance-results.json",
+      "sha256": "1b2ba38da8415e6ef93896c8c97b0dd794e4764a575190646ce79cb24b080f80",
+      "size": 1943
+    },
+    "docs/evaluation/phase-2.8-sources.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797921719697187067,
+      "path": "docs/evaluation/phase-2.8-sources.json",
+      "sha256": "d0503013b463a5406ca3deb55cb8afcaa64d644ddebc02f251abb3e33e8862c4",
+      "size": 32342
+    },
+    "docs/evaluation/phase-2.9-sources.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797921719698054519,
+      "path": "docs/evaluation/phase-2.9-sources.json",
+      "sha256": "885e7d37f4ffd20d25f4db4cb015bd30df290cec0dc9a3a82bb19c06b81e2c67",
+      "size": 30519
+    },
+    "docs/evaluation/phase-3-baseline.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797956566046520047,
+      "path": "docs/evaluation/phase-3-baseline.json",
+      "sha256": "8b54bd97e5dcff403f82c68bb5ea929daec5163911cba0f85c0665cb255b74a3",
+      "size": 1025
+    },
+    "docs/evaluation/phase-3-context-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797957424894107660,
+      "path": "docs/evaluation/phase-3-context-results.json",
+      "sha256": "e475dd110ff72d7a3922fe0b430798ac9440155b3d9605ca3b6fcdd5538abd45",
+      "size": 2870
+    },
+    "docs/evaluation/phase-3-freshness-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797957424893505844,
+      "path": "docs/evaluation/phase-3-freshness-results.json",
+      "sha256": "6b75fe9028fc11b9f0b5652da2058b1120920a847c02dda81e35ee1d54702bf9",
+      "size": 249
+    },
+    "docs/evaluation/phase-3-impact-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797957424893918412,
+      "path": "docs/evaluation/phase-3-impact-results.json",
+      "sha256": "d06309af8ffca8bd232e73ac2d9c7ab9392c33081899b6d63dba0d1ffbc15323",
+      "size": 924
+    },
+    "docs/evaluation/phase-3-incremental-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797957424893770103,
+      "path": "docs/evaluation/phase-3-incremental-results.json",
+      "sha256": "bdd8c9b9b34beae27b0d9fc13792a98c8575fc6cfae8ad2c9ccefb21a1e6ebee",
+      "size": 2031
+    },
+    "docs/evaluation/phase-3-performance-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797957424894228598,
+      "path": "docs/evaluation/phase-3-performance-results.json",
+      "sha256": "c26f27e42e03429c794fd477427b664e386d6664f7e4da346ee08f006467c25d",
+      "size": 1035
+    },
+    "docs/evaluation/phase-3-security-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797957424894350970,
+      "path": "docs/evaluation/phase-3-security-results.json",
+      "sha256": "e293655a82a5bdcacad3aac7bb037284105769f23df6fbad80e7f7e7b9bbeed5",
+      "size": 536
+    },
+    "docs/evaluation/phase-4-baseline.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797958232044364122,
+      "path": "docs/evaluation/phase-4-baseline.json",
+      "sha256": "95149f582f934eb3d7459b9dda2049387ea4e8cba82a058f54bc737bb437f338",
+      "size": 1299
+    },
+    "docs/evaluation/phase-4-budget-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797958742376205071,
+      "path": "docs/evaluation/phase-4-budget-results.json",
+      "sha256": "4debb758ff1f0274d777aa315165b1f9bb24c909bfbfa033e597755c0c0a3590",
+      "size": 1439
+    },
+    "docs/evaluation/phase-4-context-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797958742375925501,
+      "path": "docs/evaluation/phase-4-context-results.json",
+      "sha256": "651853b461e6dd2b0bdfecd810536bd3153acfc892e20457e9511a9472497744",
+      "size": 246
+    },
+    "docs/evaluation/phase-4-integration-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797958742376432114,
+      "path": "docs/evaluation/phase-4-integration-results.json",
+      "sha256": "7cfd24f8175b5c43ecbb279633103546478c41e9845770100afc9f8579fd09d0",
+      "size": 591
+    },
+    "docs/evaluation/phase-4-mcp-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797958742376644603,
+      "path": "docs/evaluation/phase-4-mcp-results.json",
+      "sha256": "f309933d591877d69dafc356bc6ae65db990b09bd6e700fb85ca737946188e44",
+      "size": 283
+    },
+    "docs/evaluation/phase-4-performance-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797958742375064841,
+      "path": "docs/evaluation/phase-4-performance-results.json",
+      "sha256": "d232444d29f568ba859130478ebb42c9d532eea6b741e8e56632469c92fc4b8b",
+      "size": 359
+    },
+    "docs/evaluation/phase-4-routing-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797958742375661462,
+      "path": "docs/evaluation/phase-4-routing-results.json",
+      "sha256": "74c44b32147c8ead095963e8c03218cab41e9e5e5e214b797d48c74a9b651623",
+      "size": 2315
+    },
+    "docs/evaluation/phase-4-security-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797958742376844583,
+      "path": "docs/evaluation/phase-4-security-results.json",
+      "sha256": "18994dd25b610f91edf8e83390ce729738b0ff6e8ddbd2dd7239c6ebab992ba9",
+      "size": 395
+    },
+    "docs/evaluation/phase-5-baseline.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797959849014882828,
+      "path": "docs/evaluation/phase-5-baseline.json",
+      "sha256": "359bf38f40846e07b58229fbbd67c79973951c7d2533650a4e3fb9d9819cbb83",
+      "size": 1285
+    },
+    "docs/evaluation/phase-5-compaction-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797960571818844113,
+      "path": "docs/evaluation/phase-5-compaction-results.json",
+      "sha256": "d804f59dfd14d7a90d6e8a9e4ca5ef3ad7a157803683254a276fbf6a354bd236",
+      "size": 534
+    },
+    "docs/evaluation/phase-5-conflict-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797960571819285870,
+      "path": "docs/evaluation/phase-5-conflict-results.json",
+      "sha256": "096427b7aeeb15c85d8ca40ce49c388940da35c61c71aa376b3fa8f2098bba5a",
+      "size": 251
+    },
+    "docs/evaluation/phase-5-handoff-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797960571819398733,
+      "path": "docs/evaluation/phase-5-handoff-results.json",
+      "sha256": "4aa74cade91923be6ee76c9577d2e3e558dd0f1eefd0b5bfba4f75a72d9b4b42",
+      "size": 165
+    },
+    "docs/evaluation/phase-5-interruption-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797960571819019452,
+      "path": "docs/evaluation/phase-5-interruption-results.json",
+      "sha256": "762e79ae1a79098c7473fc582a50bdc7a3d025870e13dcb6f4b6e6379858de56",
+      "size": 1396
+    },
+    "docs/evaluation/phase-5-live-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797960355423291784,
+      "path": "docs/evaluation/phase-5-live-results.json",
+      "sha256": "e021c2de5c3185939ddfc7dc16188dc020a98db4c78e519278cbb36af25ebfd9",
+      "size": 1053
+    },
+    "docs/evaluation/phase-5-performance-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797960571819517977,
+      "path": "docs/evaluation/phase-5-performance-results.json",
+      "sha256": "a1bc4b9bf9a154268d0470b5a17202d47053b1fd569d6d8d2d885fe77b44f92b",
+      "size": 297
+    },
+    "docs/evaluation/phase-5-recovery-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797960571818367293,
+      "path": "docs/evaluation/phase-5-recovery-results.json",
+      "sha256": "311c64dc0877757f12f68b68051fbcbf05e5ae857d55e47eeb74dd414afcabbd",
+      "size": 378
+    },
+    "docs/evaluation/phase-5-security-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797960571819656831,
+      "path": "docs/evaluation/phase-5-security-results.json",
+      "sha256": "75054fd57561a6c8b15085426dac88ebb16171b4a7b20409bcdccc82518b39e2",
+      "size": 322
+    },
+    "docs/evaluation/phase-5-snapshot-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797960571819169028,
+      "path": "docs/evaluation/phase-5-snapshot-results.json",
+      "sha256": "ed20c7798f04c1587eb0e599668905628474b851d591d40c7709c2c9692d6a9c",
+      "size": 350
+    },
+    "docs/evaluation/retrieval-results.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797782574941119949,
+      "path": "docs/evaluation/retrieval-results.json",
+      "sha256": "2e977c66e5e5f02e571ab272d809016229eea161dc8da25ca1d43316a118e038",
+      "size": 8528
+    },
+    "docs/guides/antigravity-integration.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797958462617727297,
+      "path": "docs/guides/antigravity-integration.md",
+      "sha256": "e0c488e495551f5ae8eb36ca0867ad042bde823f4849c1774f1e40350ccc7a25",
+      "size": 2656
+    },
+    "docs/guides/context-recovery.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797960078006414918,
+      "path": "docs/guides/context-recovery.md",
+      "sha256": "47d57a6948b0607199264da14d477ee151d662bab565c6f29ef360930fa81104",
+      "size": 2163
+    },
+    "docs/guides/data-infrastructure.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827785579940464,
+      "path": "docs/guides/data-infrastructure.md",
+      "sha256": "801c4feb18beeb1507ab074d5d2e5c9038ae0e977302ca7cbdd932e08195afb6",
+      "size": 5005
+    },
+    "docs/guides/flowmap-automation.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797957535098751933,
+      "path": "docs/guides/flowmap-automation.md",
+      "sha256": "3e53b02d1b35399156d05b852e9c21a9e296728d8852d41d44337b20b28e76f1",
+      "size": 2750
+    },
+    "docs/guides/generative-ai-agents.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797919609384991671,
+      "path": "docs/guides/generative-ai-agents.md",
+      "sha256": "a70bb4fe4c9044390d005a485d06ab48bc8ac1498734bd05491a930b98c980e5",
+      "size": 4198
+    },
+    "docs/guides/installation.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797782422179521059,
+      "path": "docs/guides/installation.md",
+      "sha256": "59d790f5affb27b14f34f2cdb8213ae38583f3f27cbd1abc7f9834d265b1d8a0",
+      "size": 2099
+    },
+    "docs/guides/knowledge-search.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784709547947349,
+      "path": "docs/guides/knowledge-search.md",
+      "sha256": "46510b8948b6914d418769cadf8808aa9be6f05f464b448bb7970343d34193e7",
+      "size": 5246
+    },
+    "docs/guides/machine-learning-deep-learning.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825028123976016,
+      "path": "docs/guides/machine-learning-deep-learning.md",
+      "sha256": "b591d362e7bd4f42909baa368d1bf20be48a369b8c6ea2f56347889362cae1d8",
+      "size": 8864
+    },
+    "docs/guides/mathematics-statistics.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797783738453532320,
+      "path": "docs/guides/mathematics-statistics.md",
+      "sha256": "208709c19648df2ff09f18ed87c91d5ab47696cbafa8ed032972026b4f038dd4",
+      "size": 4660
+    },
+    "docs/guides/production-ai.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921640587213908,
+      "path": "docs/guides/production-ai.md",
+      "sha256": "cc20756f7c32abfab43489e784f3bea84ff8ff1c98725f53642ba5c857e69a5b",
+      "size": 4954
+    },
+    "docs/guides/research-advanced-data-science.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921640633215291,
+      "path": "docs/guides/research-advanced-data-science.md",
+      "sha256": "c0a6b00920ed083b4c3959d4ada09f39a93b6e242bfa831ab86979d5e22290bf",
+      "size": 4700
+    },
+    "docs/guides/session-handoff.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797960078117413469,
+      "path": "docs/guides/session-handoff.md",
+      "sha256": "0f180f21bbb42988deb6e1baf8eaf531d67942758755a9512d220c39d7ef78be",
+      "size": 1875
+    },
+    "docs/guides/specialized-ai.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826577771153809,
+      "path": "docs/guides/specialized-ai.md",
+      "sha256": "c500982a58b02a6ae8a1042c85f44db2b2179ee1cb586c4e463ae1037e1db5ec",
+      "size": 5133
+    },
+    "docs/guides/usage.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797782422176521086,
+      "path": "docs/guides/usage.md",
+      "sha256": "2ee2701ed0346c329180821abfea38947fff5061870ee5ea7a980806dead48aa",
+      "size": 2039
+    },
+    "docs/guides/validation.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825028126933059,
+      "path": "docs/guides/validation.md",
+      "sha256": "3a66c46a70438d0ed385545ff7817aa53321004810266986dd47af67a7b519b8",
+      "size": 5533
+    },
+    "docs/guides/workflow-integration.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797958462526727559,
+      "path": "docs/guides/workflow-integration.md",
+      "sha256": "5d423e3d6a6415683be3fd36aad7a8875746ec05202972c1fd99b8f54e45d506",
+      "size": 2622
+    },
+    "docs/phase-2-completion-report.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797922016138176875,
+      "path": "docs/phase-2-completion-report.md",
+      "sha256": "06c130a4ac18ba70a97840d293f4fb3d1e3d0e00ea87ec54630d6c5854cd0e66",
+      "size": 5991
+    },
+    "docs/phase-2-report.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797782767646211839,
+      "path": "docs/phase-2-report.md",
+      "sha256": "c3e8785905e464ffd4515443e2501ee7e3d62f42e0393f4930b45c9287f2304a",
+      "size": 16334
+    },
+    "docs/phase-2.10-report.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921809969858819,
+      "path": "docs/phase-2.10-report.md",
+      "sha256": "eb610a2af32cc7110f1248dfa8f56f511efca1cfa506532647d448b2b703c82e",
+      "size": 3233
+    },
+    "docs/phase-2.3-report.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797823318095250828,
+      "path": "docs/phase-2.3-report.md",
+      "sha256": "089afba8b60c44e165ebea5d104f3c7d17bf87ea63a399a041172b5917c3b6a4",
+      "size": 13839
+    },
+    "docs/phase-2.4-report.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825175594882176,
+      "path": "docs/phase-2.4-report.md",
+      "sha256": "d41ce71e161e0367e616b09cfafe9b5befae658f9fd7ec894619b9a79387ff5a",
+      "size": 15661
+    },
+    "docs/phase-2.5-report.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826791443392751,
+      "path": "docs/phase-2.5-report.md",
+      "sha256": "4857dc14bc5cb069fa8b883ac99c80f34f770a89ddff83ed9b35ef5a2a2503ee",
+      "size": 17946
+    },
+    "docs/phase-2.6-report.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827869630085882,
+      "path": "docs/phase-2.6-report.md",
+      "sha256": "87065b2a9a47c15892167ce563225b581e895b83e0dd3799ab30b32ec39d6578",
+      "size": 17802
+    },
+    "docs/phase-2.7-report.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797919740832844635,
+      "path": "docs/phase-2.7-report.md",
+      "sha256": "c1cc9ad35091593c73f93ee20307494178d0a4065d42b7fbd41e67a154eacdaa",
+      "size": 15910
+    },
+    "docs/phase-2.8-report.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921809883854104,
+      "path": "docs/phase-2.8-report.md",
+      "sha256": "8ed3740f2c4900afd341f01993e3302894a70630f392f8021e5a802f1674d7a8",
+      "size": 3428
+    },
+    "docs/phase-2.9-report.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921809926856461,
+      "path": "docs/phase-2.9-report.md",
+      "sha256": "2538f1d6ca06a2ae8103a6d810beab57a6ffbde510443778fc741ccc16e231b9",
+      "size": 2813
+    },
+    "docs/phase-3-report.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797957756056994859,
+      "path": "docs/phase-3-report.md",
+      "sha256": "62f0dfd6cd522dfe1d7fa366656c30e9cb2d26748a1c6f64f154a4562c1e66d9",
+      "size": 12658
+    },
+    "docs/phase-4-report.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797959098569239416,
+      "path": "docs/phase-4-report.md",
+      "sha256": "af1fcbed7a715e2f6de33d95caf61aef43d8da9f48a25fc33404486e06b6626f",
+      "size": 11211
+    },
+    "docs/phase-5-report.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797960711142283850,
+      "path": "docs/phase-5-report.md",
+      "sha256": "d29ab18cfe4d5af3b240c55bf430044d3075fd78d828180f667d6951c053d1ab",
+      "size": 15421
+    },
+    "docs/roadmap.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797960635620858642,
+      "path": "docs/roadmap.md",
+      "sha256": "99662f5222100ad2de8462164a96f25783f79cd8ac9f8efa066a24b98e03592f",
+      "size": 5394
+    },
+    "integration/__init__.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958232217361912,
+      "path": "integration/__init__.py",
+      "sha256": "0a21aea58bb8a3b12cbb2fc34337378eeb084dc2e4cdbf5c77f50548b205858e",
+      "size": 184
+    },
+    "integration/adapter.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958788332270622,
+      "path": "integration/adapter.py",
+      "sha256": "6ed8907839c548f2fc8d14ece0aee5069a8fe42162815e24c5581c99ce17e303",
+      "size": 64217
+    },
+    "integration/checkpoints.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958788399751165,
+      "path": "integration/checkpoints.py",
+      "sha256": "ac9ffab4ceb505a7c6632175ba378afeeb45f7caa8b5ed5606a43bfdec1bc720",
+      "size": 48870
+    },
+    "integration/cli.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960498069985457,
+      "path": "integration/cli.py",
+      "sha256": "bf038d29633dd173fc774858d31e24b2b14d52d7280fa44b6409c2356a661857",
+      "size": 26768
+    },
+    "integration/context_assembler.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958398848969126,
+      "path": "integration/context_assembler.py",
+      "sha256": "462684d9146f8be18d491a06357a59bddbe1cec797f5ef8220f5b681bcb26990",
+      "size": 26931
+    },
+    "integration/context_budget.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958326150416595,
+      "path": "integration/context_budget.py",
+      "sha256": "378cbae0692eb37a40bb2c1ddf385815187a9bd66163a7fc485a13849c65c427",
+      "size": 19366
+    },
+    "integration/contracts.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958232316360648,
+      "path": "integration/contracts.py",
+      "sha256": "115f405363963df7524441eaaccc3773c2271194771ef0ff8cc34bc74b679eed",
+      "size": 9155
+    },
+    "integration/coordination.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958549243567621,
+      "path": "integration/coordination.py",
+      "sha256": "c0382f6a09293733e0c675a5c96a91b15d4bf6ccf5e77e732440cb5383396615",
+      "size": 22949
+    },
+    "integration/knowledge_router.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958422677864300,
+      "path": "integration/knowledge_router.py",
+      "sha256": "80c72bd38e1bc5f8f48a1d122846b12e4645b8e00692dd32facde64ec9635cfc",
+      "size": 64486
+    },
+    "integration/lifecycle.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958549200567661,
+      "path": "integration/lifecycle.py",
+      "sha256": "4297187a6ae94d6bca7d8ad657ca29b88262880630c22c002d293c6a58856d1b",
+      "size": 10769
+    },
+    "integration/mcp/__init__.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958364281156062,
+      "path": "integration/mcp/__init__.py",
+      "sha256": "22fdec01612ace2bc6006096b24e5f21df0b9dd934a26668a68149873809bd1c",
+      "size": 908
+    },
+    "integration/mcp/server.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958364315155856,
+      "path": "integration/mcp/server.py",
+      "sha256": "200b7a4c3154b13bd2d2eda8d3b69987c7faad9a306bfe65e1743f3d3cb9776b",
+      "size": 28280
+    },
+    "integration/mcp/tool_contracts.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958364297155965,
+      "path": "integration/mcp/tool_contracts.py",
+      "sha256": "7a79766ee6353a1d05bc4832aa1cc437aa7491c02aab36a9adf0b3e4897bc760",
+      "size": 22325
+    },
+    "integration/platforms/__init__.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958317918481146,
+      "path": "integration/platforms/__init__.py",
+      "sha256": "266817a30f53584473eac8ccc015b1c2907fa4469a8c3839dcaaac9f920b4871",
+      "size": 684
+    },
+    "integration/platforms/antigravity.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958317943480945,
+      "path": "integration/platforms/antigravity.py",
+      "sha256": "e5af727bc3dfa0f64f0ac17a3fd61aff4e3d1c7e292517610bd7502756b05610",
+      "size": 8127
+    },
+    "integration/platforms/base.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958317930481050,
+      "path": "integration/platforms/base.py",
+      "sha256": "e244e35d3ff8442dd8e9eb2f72b5be2d6b4b9a61f3e289cfe293fc7eae466704",
+      "size": 6789
+    },
+    "integration/recovery/__init__.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797959849328877320,
+      "path": "integration/recovery/__init__.py",
+      "sha256": "9fe4e2c24e682fa1fb1db9e56b55afcbb92ba2eadb4fd876da1ccca9da5ca137",
+      "size": 202
+    },
+    "integration/recovery/checkpoint_store.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960520326795222,
+      "path": "integration/recovery/checkpoint_store.py",
+      "sha256": "09332f2ea706293e67eb858a4b927075c642b9dfc9e5a1ee1c6f6161a8353a2f",
+      "size": 32335
+    },
+    "integration/recovery/compaction.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960485616093371,
+      "path": "integration/recovery/compaction.py",
+      "sha256": "0f5019c24acb6bc1ef81899b5170659247b5e1faad427e08fa2651ccaeeaafa7",
+      "size": 42224
+    },
+    "integration/recovery/conflict_detector.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960010246337754,
+      "path": "integration/recovery/conflict_detector.py",
+      "sha256": "bbc0f70ddccd41fe86d06cee23b2b379a8489a7c60c93c75815cd0a0f32af354",
+      "size": 53924
+    },
+    "integration/recovery/contracts.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797959849442875320,
+      "path": "integration/recovery/contracts.py",
+      "sha256": "bd0402185548318f904f1f2c944581bd0b712acae0a84f59abcb177dbeed64c8",
+      "size": 3763
+    },
+    "integration/recovery/handoff.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960498052985604,
+      "path": "integration/recovery/handoff.py",
+      "sha256": "2b9313096fda49d33ab45e87a7f5e04994dd184e8465a882a7f763a887369e4c",
+      "size": 34713
+    },
+    "integration/recovery/memory_store.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960485633093223,
+      "path": "integration/recovery/memory_store.py",
+      "sha256": "90e5b8065cb0eb9f4840e9738c77eba8184a60f6ead8f81a3b4c1db01a286c44",
+      "size": 50923
+    },
+    "integration/recovery/recovery_engine.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960485651093066,
+      "path": "integration/recovery/recovery_engine.py",
+      "sha256": "dcaf91cd3cd704664a1c9c7db9fc8adf5fb29e08592e1e6cef61b1eb2d5fa43a",
+      "size": 63158
+    },
+    "integration/recovery/security.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960538064645934,
+      "path": "integration/recovery/security.py",
+      "sha256": "ac13f23e4a2407247c9e935fe256b06df5929d33277932426c0d220c916919d7",
+      "size": 12473
+    },
+    "integration/recovery/snapshot_memory.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797959951231207489,
+      "path": "integration/recovery/snapshot_memory.py",
+      "sha256": "cd0c1dbc8b81abeffe9157ebb7311890e9a7ccaa2b57b1afec786f431c1e0db4",
+      "size": 31395
+    },
+    "requirements-ml.txt": {
+      "file_type": "text",
+      "language": "text",
+      "mtime_ns": 1797824685172372988,
+      "path": "requirements-ml.txt",
+      "sha256": "c85ed624cc6b47ec0f436bd3d55a925fc202b177c910bc3c7946d419ec0ab266",
+      "size": 233
+    },
+    "requirements-numerical.txt": {
+      "file_type": "text",
+      "language": "text",
+      "mtime_ns": 1797783660136235791,
+      "path": "requirements-numerical.txt",
+      "sha256": "216fc4a017e9231ca5cc2f8ea7519f834391845a8b256fa028d8b563f301cad3",
+      "size": 188
+    },
+    "scripts/benchmark_context_efficiency.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797919609014846747,
+      "path": "scripts/benchmark_context_efficiency.py",
+      "sha256": "e47d06389cae728a42e147b4dd26a0aeeb6bec094777170f6989376bc8b3947f",
+      "size": 11085
+    },
+    "scripts/benchmark_data_infra.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797827672309227841,
+      "path": "scripts/benchmark_data_infra.py",
+      "sha256": "d92d95a9be0b01e3bb1f8eee23986da6f69ae2cf2688295e0005e803f555bf43",
+      "size": 7025
+    },
+    "scripts/benchmark_devices.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797824652504486807,
+      "path": "scripts/benchmark_devices.py",
+      "sha256": "beceda522a6f9b90c3fed9b330bbdf003340114c6fb4e3a5dc2925bbc78991d6",
+      "size": 3345
+    },
+    "scripts/benchmark_knowledge.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797784566245196799,
+      "path": "scripts/benchmark_knowledge.py",
+      "sha256": "d7473801d466603628cae36a36a32bb082a739afce875f489ae3722ed3dfd242",
+      "size": 7921
+    },
+    "scripts/benchmark_phase_2_8.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797921147582705185,
+      "path": "scripts/benchmark_phase_2_8.py",
+      "sha256": "304bd15d7f5cbd2b7463bd167d8e1b62a51043829fb39850759d3c15faebd3b7",
+      "size": 8572
+    },
+    "scripts/benchmark_phase_3.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797957384069847676,
+      "path": "scripts/benchmark_phase_3.py",
+      "sha256": "39094de850a08a907cda95393b9c00f926af1e4035a5b34becf37e178ba4aa0d",
+      "size": 19992
+    },
+    "scripts/benchmark_phase_4.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958730589648421,
+      "path": "scripts/benchmark_phase_4.py",
+      "sha256": "bf04c677b0b8226bbc8d13cbded31ecd6442b7cc44e2609e216d87a168561d09",
+      "size": 12959
+    },
+    "scripts/benchmark_phase_5.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960348864355899,
+      "path": "scripts/benchmark_phase_5.py",
+      "sha256": "cd056486e4db3178772e268a98068be4ae3b0372204f8eb18ca5c84e33457c48",
+      "size": 14814
+    },
+    "scripts/benchmark_specialized_gpu.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797826360535117431,
+      "path": "scripts/benchmark_specialized_gpu.py",
+      "sha256": "8535c09d5acb58403e155b33aba918e1b58e63fa996bd9c2ca975c2934233522",
+      "size": 5301
+    },
+    "scripts/compare_data_infra.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797827672431222621,
+      "path": "scripts/compare_data_infra.py",
+      "sha256": "bf624cecb82a08acac079f58348d9fa8319061c37aeb5f85fde6a36dbf3afd64",
+      "size": 5164
+    },
+    "scripts/compare_genai_agents.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797919609168907067,
+      "path": "scripts/compare_genai_agents.py",
+      "sha256": "35470e4a78651d510d752a9219d466932ac84320760b6f817cb1db3613115435",
+      "size": 5571
+    },
+    "scripts/compare_ml_dl.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797824571484096145,
+      "path": "scripts/compare_ml_dl.py",
+      "sha256": "3d1eb14d782c249ab253d6774a46db7676c357a6dd63a4079ea6fda83e2740d4",
+      "size": 6099
+    },
+    "scripts/compare_retrieval.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797784606475416408,
+      "path": "scripts/compare_retrieval.py",
+      "sha256": "ce0c21a8789b9c1e8316de90dc02a77e6d755270f4885cb11a14d8d585df00b9",
+      "size": 4107
+    },
+    "scripts/compare_specialized_ai.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797826360496117272,
+      "path": "scripts/compare_specialized_ai.py",
+      "sha256": "0f003e3409d75a2171d747c8eba665b0aa5aebd894e64063c7bcbdbe087dbc09",
+      "size": 5886
+    },
+    "scripts/evaluate_phase_2_10.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797921592621117135,
+      "path": "scripts/evaluate_phase_2_10.py",
+      "sha256": "319b78d58dda7d87d7299e2410e072ee6663f3ac483cf8777122ddae4f140718",
+      "size": 17105
+    },
+    "scripts/ml_python.sh": {
+      "file_type": "text",
+      "language": "shell",
+      "mtime_ns": 1797824607905758574,
+      "path": "scripts/ml_python.sh",
+      "sha256": "50b7d551ba2ab943c42c6f219a9026af5cbdd73aad7becdb3fba8f22eb047c7d",
+      "size": 600
+    },
+    "scripts/validate_scaffold.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797823676548337288,
+      "path": "scripts/validate_scaffold.py",
+      "sha256": "a03214678d4f955dac3e2a3976a21bcc8827bd989a86de46de07f5181807d6c5",
+      "size": 13836
+    },
+    "skills/agentix-flowmap/SKILL.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797957534954738248,
+      "path": "skills/agentix-flowmap/SKILL.md",
+      "sha256": "4eada198a85b03544ebe2ac4b3788b37f7285820ebfbf98b83c1acd2963b1134",
+      "size": 2224
+    },
+    "skills/agentix-flowmap/references/automation-contract.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797956997801450348,
+      "path": "skills/agentix-flowmap/references/automation-contract.md",
+      "sha256": "242ad6cec6b852eef4695d65af7fb653ee42aeed619bf3ac4dbe65990d186c5d",
+      "size": 3111
+    },
+    "skills/agentix-flowmap/references/map-contract.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797781074106741131,
+      "path": "skills/agentix-flowmap/references/map-contract.md",
+      "sha256": "0c2a32aee040ae321cd2cc87f97b94d764531d3d3b409ddb1eabb2eba440e12b",
+      "size": 3044
+    },
+    "skills/agentix-flowmap/references/static-analysis-limitations.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797956997857454886,
+      "path": "skills/agentix-flowmap/references/static-analysis-limitations.md",
+      "sha256": "dd1a527109991c09fc5f138d498ec5d6e1549a89c7a00b4bc8694fa810097827",
+      "size": 2571
+    },
+    "skills/agentix-flowmap/schemas/dependency-graph.schema.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797956566229499768,
+      "path": "skills/agentix-flowmap/schemas/dependency-graph.schema.json",
+      "sha256": "8a38c219e7862c2d538b9813ca512f5688c4488e4313da77e0923374d7f89471",
+      "size": 1988
+    },
+    "skills/agentix-flowmap/schemas/snapshot.schema.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797956566134510295,
+      "path": "skills/agentix-flowmap/schemas/snapshot.schema.json",
+      "sha256": "9b90ecbe9692b29cb2b57b0aab0689b0e5c643b677d64adc40554f296e544f2a",
+      "size": 2769
+    },
+    "skills/agentix-flowmap/schemas/symbol-map.schema.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797956566183504865,
+      "path": "skills/agentix-flowmap/schemas/symbol-map.schema.json",
+      "sha256": "a87c34543c48d66257473765e6c4412c3aa575dd8e2bbee4b3adfe2e2c1d3e4d",
+      "size": 4008
+    },
+    "skills/agentix-flowmap/scripts/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781074507850722,
+      "path": "skills/agentix-flowmap/scripts/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-flowmap/scripts/change_detector.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797956683409381969,
+      "path": "skills/agentix-flowmap/scripts/change_detector.py",
+      "sha256": "d26150c22da97799adc25c843693c818ce78269f825e2d1788a9c46eca43f908",
+      "size": 22512
+    },
+    "skills/agentix-flowmap/scripts/check_freshness.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797956711671363509,
+      "path": "skills/agentix-flowmap/scripts/check_freshness.py",
+      "sha256": "d72de90deac7abfca52fed4493995fb45be0ca6f03f72408f0544022bee5060d",
+      "size": 27571
+    },
+    "skills/agentix-flowmap/scripts/context_selector.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797957510967252525,
+      "path": "skills/agentix-flowmap/scripts/context_selector.py",
+      "sha256": "f114189aa9de037834ad424b96557d45b66afecfa8bc98ef88dc829cf007ecfa",
+      "size": 40827
+    },
+    "skills/agentix-flowmap/scripts/dependency_graph.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797956872332953137,
+      "path": "skills/agentix-flowmap/scripts/dependency_graph.py",
+      "sha256": "648b9feaa653c4d5cc43948582878b1c87672309102df812933779b4d8bc6465",
+      "size": 36249
+    },
+    "skills/agentix-flowmap/scripts/detect_drift.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797957171616351157,
+      "path": "skills/agentix-flowmap/scripts/detect_drift.py",
+      "sha256": "53d3f7eb89f77012cdd4277b6594813796bfe9d24404bc436d0693d3492538f3",
+      "size": 37903
+    },
+    "skills/agentix-flowmap/scripts/file_fingerprint.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797957511152273310,
+      "path": "skills/agentix-flowmap/scripts/file_fingerprint.py",
+      "sha256": "308108d7356cd3ab8c0db2558505167b1ab081a3985d6e1df40e8b0a11e3149f",
+      "size": 17241
+    },
+    "skills/agentix-flowmap/scripts/flowmap.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797957510885243258,
+      "path": "skills/agentix-flowmap/scripts/flowmap.py",
+      "sha256": "47e6d722faec224eba9ed756b4592abebfc9ee91f9884edb16dbad4280007a4a",
+      "size": 17419
+    },
+    "skills/agentix-flowmap/scripts/flowmap_common.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960711079284319,
+      "path": "skills/agentix-flowmap/scripts/flowmap_common.py",
+      "sha256": "03951eabd7a881d64bdb6ece19a2e49f6f35dace1800269e25a16d1bdbc5419e",
+      "size": 11554
+    },
+    "skills/agentix-flowmap/scripts/handoff_builder.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797956914357005497,
+      "path": "skills/agentix-flowmap/scripts/handoff_builder.py",
+      "sha256": "860cda2d19adfac676c81495578ab486e42ea9d0786cda28de9e7b8ea0d7e869",
+      "size": 15529
+    },
+    "skills/agentix-flowmap/scripts/impact_analyzer.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797956907921393026,
+      "path": "skills/agentix-flowmap/scripts/impact_analyzer.py",
+      "sha256": "f17ec853a026e6aa45546aa8cca4f63c6896bbac619111f72dd33846fbf832c5",
+      "size": 33339
+    },
+    "skills/agentix-flowmap/scripts/state_manager.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797956914336006555,
+      "path": "skills/agentix-flowmap/scripts/state_manager.py",
+      "sha256": "2b3c8722beb437144cfb1b9445e82e8db876ad772acb78d2178369e1df515863",
+      "size": 25809
+    },
+    "skills/agentix-flowmap/scripts/symbol_mapper.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797957511048261640,
+      "path": "skills/agentix-flowmap/scripts/symbol_mapper.py",
+      "sha256": "ecd20046a4123d7cbb5ca259bc16c23660364f5f5f707127dfb275d42de5ba84",
+      "size": 69288
+    },
+    "skills/agentix-flowmap/scripts/sync_flowmap.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797957107576162393,
+      "path": "skills/agentix-flowmap/scripts/sync_flowmap.py",
+      "sha256": "6683ebb82c1446f2b7460f5387a9a9efe60fcc23d3e7d7bb8bf603bf70851099",
+      "size": 42020
+    },
+    "skills/agentix-flowmap/templates/ARCHITECTURE.mmd": {
+      "file_type": "text",
+      "language": "mermaid",
+      "mtime_ns": 1797781074109741213,
+      "path": "skills/agentix-flowmap/templates/ARCHITECTURE.mmd",
+      "sha256": "d7cfa8716adcd804fa9a08f3960d52a0ce5dd300c170e3541270ff0dfed3e50b",
+      "size": 160
+    },
+    "skills/agentix-flowmap/templates/DECISIONS.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797781074111741267,
+      "path": "skills/agentix-flowmap/templates/DECISIONS.md",
+      "sha256": "e0225526aca9260db728b29e021fe3c10ef12bb4a40aea272a9e813100c6f1e2",
+      "size": 245
+    },
+    "skills/agentix-flowmap/templates/FILE_MAP.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797781074109741213,
+      "path": "skills/agentix-flowmap/templates/FILE_MAP.json",
+      "sha256": "06a11601241810979f1a76b9c08fc43c68c1610f689472fbca0d25e9ffd10633",
+      "size": 77
+    },
+    "skills/agentix-flowmap/templates/HANDOFF.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797781074112741294,
+      "path": "skills/agentix-flowmap/templates/HANDOFF.md",
+      "sha256": "9e866ff8c8111fa29325b9a7acdcf65d0997867b8a64f8f63fbe3072a5764be7",
+      "size": 571
+    },
+    "skills/agentix-flowmap/templates/INDEX.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797781074107741158,
+      "path": "skills/agentix-flowmap/templates/INDEX.md",
+      "sha256": "06d6af0600775e3f3e77080a14e2c52f3a93a40d096068bca401517d1f2dbb22",
+      "size": 656
+    },
+    "skills/agentix-flowmap/templates/PROJECT_CONTEXT.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797781074108741185,
+      "path": "skills/agentix-flowmap/templates/PROJECT_CONTEXT.md",
+      "sha256": "460fbe99e0e6f4a0d08471ac93f48556695ee80288781db986a8dac14eef704c",
+      "size": 349
+    },
+    "skills/agentix-flowmap/templates/STATE.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797781074110741240,
+      "path": "skills/agentix-flowmap/templates/STATE.json",
+      "sha256": "010772dc99ba88fdfd29b117593702f6d409dc412acee63827a3bd32a4c1e739",
+      "size": 334
+    },
+    "skills/agentix-flowmap/templates/flows/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781074508077233,
+      "path": "skills/agentix-flowmap/templates/flows/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/COVERAGE.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921481030793234,
+      "path": "skills/agentix-knowledge/COVERAGE.md",
+      "sha256": "f7bbfa4e52292974a4a367d8710f6401b50b3c0bd8269988ed05aa91fa1cc4bc",
+      "size": 9338
+    },
+    "skills/agentix-knowledge/INDEX.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921481030509307,
+      "path": "skills/agentix-knowledge/INDEX.md",
+      "sha256": "d9fded69b7e3ea413b936330b480cab28f64012f94eeeecee6316895ab66cb0e",
+      "size": 35720
+    },
+    "skills/agentix-knowledge/SKILL.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797782422170521139,
+      "path": "skills/agentix-knowledge/SKILL.md",
+      "sha256": "d572b260b7f64346f2fc5dcae17cbaa6f841ff0ee9cf732d6f2853a002c4aa14",
+      "size": 2420
+    },
+    "skills/agentix-knowledge/catalog.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797921719623269874,
+      "path": "skills/agentix-knowledge/catalog.json",
+      "sha256": "ca2009f0b8dc3003e8637f33fd024367dfd01926ce7461919a5382e869df6087",
+      "size": 680553
+    },
+    "skills/agentix-knowledge/references/README.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797781976539714011,
+      "path": "skills/agentix-knowledge/references/README.md",
+      "sha256": "06c06fcf2662472df5f17e2c72756abe978fcdea334107919d5a68040dde3e74",
+      "size": 4016
+    },
+    "skills/agentix-knowledge/references/ai-ml/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781074504751940,
+      "path": "skills/agentix-knowledge/references/ai-ml/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/anomaly-detection/anomaly-detection-advanced.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921447263160655,
+      "path": "skills/agentix-knowledge/references/anomaly-detection/anomaly-detection-advanced.md",
+      "sha256": "1e06a5533867fde58823a46e275d7e693b6a82898583515b614a8d7f5104f714",
+      "size": 11743
+    },
+    "skills/agentix-knowledge/references/architecture/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781074503751913,
+      "path": "skills/agentix-knowledge/references/architecture/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/backend/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781074506515196,
+      "path": "skills/agentix-knowledge/references/backend/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/big-data/bd-apache-kafka.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827426197479896,
+      "path": "skills/agentix-knowledge/references/big-data/bd-apache-kafka.md",
+      "sha256": "ed0e7572e13a10d0836d5fab0c8e9d837243ee3fafe91fc692192d088d8c6ce4",
+      "size": 6689
+    },
+    "skills/agentix-knowledge/references/big-data/bd-apache-spark.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827426147483235,
+      "path": "skills/agentix-knowledge/references/big-data/bd-apache-spark.md",
+      "sha256": "21c2073415a6952e4d7f8f49532dc52526cc3b0818fd94123a850390be097967",
+      "size": 7156
+    },
+    "skills/agentix-knowledge/references/big-data/bd-foundations-hadoop.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827426098486506,
+      "path": "skills/agentix-knowledge/references/big-data/bd-foundations-hadoop.md",
+      "sha256": "fd830adb7a440209c6ca33663c44adc5fbc8a9ab6949185ccd0f074d08b1f1a7",
+      "size": 5524
+    },
+    "skills/agentix-knowledge/references/big-data/bd-stream-processing-flink.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827426225478027,
+      "path": "skills/agentix-knowledge/references/big-data/bd-stream-processing-flink.md",
+      "sha256": "99ed6b057d05c33b2f9dee7a1dee6bc2f2c7e8f9b45ba3296d05c2e5f4451d85",
+      "size": 6040
+    },
+    "skills/agentix-knowledge/references/big-data/ds-coordination-consensus.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827493482251422,
+      "path": "skills/agentix-knowledge/references/big-data/ds-coordination-consensus.md",
+      "sha256": "7479d73d15548a9c1fe361ca37a7d40d8d8e34795cc4398c4d4b7fb6e1a26ab5",
+      "size": 5577
+    },
+    "skills/agentix-knowledge/references/big-data/ds-distributed-transactions.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827493548247524,
+      "path": "skills/agentix-knowledge/references/big-data/ds-distributed-transactions.md",
+      "sha256": "255606174fecc74f6ba11411ef190e25f5bbca5899ff4a3a5ea18bc3b59dab55",
+      "size": 6632
+    },
+    "skills/agentix-knowledge/references/big-data/ds-event-driven-architecture.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827493598244572,
+      "path": "skills/agentix-knowledge/references/big-data/ds-event-driven-architecture.md",
+      "sha256": "42322e121826c8216869289f0ed6d90a44732e29b3240c467d5d04ba748b311f",
+      "size": 5462
+    },
+    "skills/agentix-knowledge/references/big-data/ds-foundations-consistency.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827493429254551,
+      "path": "skills/agentix-knowledge/references/big-data/ds-foundations-consistency.md",
+      "sha256": "76fe52e47eb37d0cdd4ede2bfa3584918431469995ae88d96362e51f74dc1bb3",
+      "size": 6243
+    },
+    "skills/agentix-knowledge/references/big-data/ds-resilience-patterns.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827493666240556,
+      "path": "skills/agentix-knowledge/references/big-data/ds-resilience-patterns.md",
+      "sha256": "010c31add7ab0ab1ca0fa5d994f9bbf5b0e9f09a8d0c7f95c136304374d16b95",
+      "size": 6325
+    },
+    "skills/agentix-knowledge/references/bioinformatics/bioinformatics-omics-ml.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921354308396848,
+      "path": "skills/agentix-knowledge/references/bioinformatics/bioinformatics-omics-ml.md",
+      "sha256": "d2c1cdd3d412cef6569500ab90dd455b4d16b54e2807cc7fd4caa3a39f65191c",
+      "size": 13383
+    },
+    "skills/agentix-knowledge/references/causal-inference/causal-inference-methods.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921712140932346,
+      "path": "skills/agentix-knowledge/references/causal-inference/causal-inference-methods.md",
+      "sha256": "8b344bc7df7ee24251abecbbec79730d6d570793f553fbd4f98d715efb47aefb",
+      "size": 11968
+    },
+    "skills/agentix-knowledge/references/cloud-computing/cloud-architecture-review.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797782199562598196,
+      "path": "skills/agentix-knowledge/references/cloud-computing/cloud-architecture-review.md",
+      "sha256": "6b4d3f927fc6536989461e72a31f6cae6a19f2268fceea946d237b653a69aaf2",
+      "size": 2864
+    },
+    "skills/agentix-knowledge/references/cloud-computing/cloud-aws-data-engineering.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827559058600575,
+      "path": "skills/agentix-knowledge/references/cloud-computing/cloud-aws-data-engineering.md",
+      "sha256": "2f43a14dc50d97640ab9064de3a5b6498cd20b152a14923fe4b9f4e7001e1dc5",
+      "size": 6007
+    },
+    "skills/agentix-knowledge/references/cloud-computing/cloud-containers-kubernetes.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827559010603090,
+      "path": "skills/agentix-knowledge/references/cloud-computing/cloud-containers-kubernetes.md",
+      "sha256": "29cf3594d04ec0550a248c1c62a7a6a82aa0671104d87cac59d0f27b33a19313",
+      "size": 7340
+    },
+    "skills/agentix-knowledge/references/cloud-computing/cloud-cross-cloud-patterns.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827954914672672,
+      "path": "skills/agentix-knowledge/references/cloud-computing/cloud-cross-cloud-patterns.md",
+      "sha256": "8ec1b5939e0a0a3cb0af04270212f285ed14d4da3e8f9be6c96962e42f7ab232",
+      "size": 8578
+    },
+    "skills/agentix-knowledge/references/cloud-computing/cloud-fundamentals-networking.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827558942606658,
+      "path": "skills/agentix-knowledge/references/cloud-computing/cloud-fundamentals-networking.md",
+      "sha256": "cc61dc6acf97e372a5ce7d00c0b1fd6c0ae9ab17de8a028d03e0ed9338441e8a",
+      "size": 5742
+    },
+    "skills/agentix-knowledge/references/cloud-computing/cloud-gcp-azure-data.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827559115597590,
+      "path": "skills/agentix-knowledge/references/cloud-computing/cloud-gcp-azure-data.md",
+      "sha256": "92b0bab8e8a89fb5a73524e72d13148300bbac9a4c0e0d6f1537da11b0bacf8d",
+      "size": 8349
+    },
+    "skills/agentix-knowledge/references/cloud-computing/cloud-iac-terraform.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827605609259522,
+      "path": "skills/agentix-knowledge/references/cloud-computing/cloud-iac-terraform.md",
+      "sha256": "6a1fc501f8fcba200f1489e0d7c795847451a72f8a5cf577ed36683e707748a7",
+      "size": 6034
+    },
+    "skills/agentix-knowledge/references/cloud-computing/cloud-security-finops.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827605712254555,
+      "path": "skills/agentix-knowledge/references/cloud-computing/cloud-security-finops.md",
+      "sha256": "d8dcafeec39a421e0a285c6fa98583405a0238255fd45ac8e55e6216f5081455",
+      "size": 7278
+    },
+    "skills/agentix-knowledge/references/computer-vision/cv-augmentation-geometry.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825762137641887,
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-augmentation-geometry.md",
+      "sha256": "56bbd3a7b538d040fb51e917fc8e6e57e647adf4fd44f29622fb954799087c67",
+      "size": 7385
+    },
+    "skills/agentix-knowledge/references/computer-vision/cv-classification-architectures.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825762163641782,
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-classification-architectures.md",
+      "sha256": "7bc695245a8ffd9a78a92ec6d688e4e580fe4635455228f22ef6d22c501952cf",
+      "size": 10410
+    },
+    "skills/agentix-knowledge/references/computer-vision/cv-coco-metrics.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797782199561661385,
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-coco-metrics.md",
+      "sha256": "c71a78284863c0e97002f0b692f07bdcd2dc49842013053eee9cc6e9865ef59b",
+      "size": 3045
+    },
+    "skills/agentix-knowledge/references/computer-vision/cv-detection-architectures.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825848921372193,
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-detection-architectures.md",
+      "sha256": "136941117b51b5e91983a5c6dd4ee7b49c2b9f11ff1f2ef7ab3077f313fee697",
+      "size": 9257
+    },
+    "skills/agentix-knowledge/references/computer-vision/cv-detection-foundations.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825848896372248,
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-detection-foundations.md",
+      "sha256": "c9e73ff9e3265f0f31ef0e03f2f04ec77db0aa44887b8e90d7397408b41d6c35",
+      "size": 8369
+    },
+    "skills/agentix-knowledge/references/computer-vision/cv-filtering-morphology.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825762114641981,
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-filtering-morphology.md",
+      "sha256": "850223a91c8970f2eb24b26077a45b95ad34b11315038b0872f9068ad6879fd4",
+      "size": 7015
+    },
+    "skills/agentix-knowledge/references/computer-vision/cv-image-foundations.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825762086642094,
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-image-foundations.md",
+      "sha256": "5950e8e84b3b9fa68e1ba1615927e80f189bbd4a4b93ca3d23b4ff0328813537",
+      "size": 8123
+    },
+    "skills/agentix-knowledge/references/computer-vision/cv-segmentation-architectures.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825848946372137,
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-segmentation-architectures.md",
+      "sha256": "85f6d714dbfc1963c4d3c79bccdbdf72fa7fcda142eae16f91ec47623053de07",
+      "size": 8588
+    },
+    "skills/agentix-knowledge/references/computer-vision/cv-segmentation-metrics.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825848983372055,
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-segmentation-metrics.md",
+      "sha256": "f27ecf575173205a75fe9750faa7dd16a8a2ebebec73c08889f23232be0e4a84",
+      "size": 7545
+    },
+    "skills/agentix-knowledge/references/computer-vision/cv-tracking-video-multimodal.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825849010371995,
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-tracking-video-multimodal.md",
+      "sha256": "539b8bfed5a5d172ce5dada90ef98db9ccf472982913b511fdf940e9c165c5aa",
+      "size": 7980
+    },
+    "skills/agentix-knowledge/references/computer-vision/cv-transfer-learning.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825762190641673,
+      "path": "skills/agentix-knowledge/references/computer-vision/cv-transfer-learning.md",
+      "sha256": "f9fcb332d00f7467142a479bd3742c77c89bb2d72f6eee0a712dc6977a2ef6dc",
+      "size": 7720
+    },
+    "skills/agentix-knowledge/references/data-engineering/de-case-studies-pipelines.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827234901814517,
+      "path": "skills/agentix-knowledge/references/data-engineering/de-case-studies-pipelines.md",
+      "sha256": "226da5f24bd782c2b8a4bb529b02937b482948f75123a9d3cf2a7785dfa0b9d1",
+      "size": 8874
+    },
+    "skills/agentix-knowledge/references/data-engineering/de-dimensional-modeling.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827172430924419,
+      "path": "skills/agentix-knowledge/references/data-engineering/de-dimensional-modeling.md",
+      "sha256": "9bdb8a887474625b8bf897c56182889c353a34bd3988e4f222845bd2f32ba8ae",
+      "size": 6784
+    },
+    "skills/agentix-knowledge/references/data-engineering/de-foundations-architecture.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827172225922982,
+      "path": "skills/agentix-knowledge/references/data-engineering/de-foundations-architecture.md",
+      "sha256": "8a986b9fdf80b89bbc55e7c86e9c3d596bb2f02e79328e94a45c34c551c3cae0",
+      "size": 7467
+    },
+    "skills/agentix-knowledge/references/data-engineering/de-idempotent-etl.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797782199562298754,
+      "path": "skills/agentix-knowledge/references/data-engineering/de-idempotent-etl.md",
+      "sha256": "1e464f1f4ce8259b814266cbed267b300fc7b91dc70ecf10cd0a167edfcb5087",
+      "size": 2847
+    },
+    "skills/agentix-knowledge/references/data-engineering/de-ingestion-reliability.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827172286923410,
+      "path": "skills/agentix-knowledge/references/data-engineering/de-ingestion-reliability.md",
+      "sha256": "3b9e97bb23a329ba8d1fdfe591c087f0cd266a3f63a3ddccac25f577681ff259",
+      "size": 8169
+    },
+    "skills/agentix-knowledge/references/data-engineering/de-lakehouse-formats.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827234717832062,
+      "path": "skills/agentix-knowledge/references/data-engineering/de-lakehouse-formats.md",
+      "sha256": "c2126409df87aefd86759fee2269332dae0d51615406bba53a43b9d705fd78fc",
+      "size": 7769
+    },
+    "skills/agentix-knowledge/references/data-engineering/de-orchestration-dags.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827234759828057,
+      "path": "skills/agentix-knowledge/references/data-engineering/de-orchestration-dags.md",
+      "sha256": "3f12275a02911b88a5d5796d6d7deffbad3b3e05255e394068a93393634cda5b",
+      "size": 7337
+    },
+    "skills/agentix-knowledge/references/data-engineering/de-quality-governance.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827234796824529,
+      "path": "skills/agentix-knowledge/references/data-engineering/de-quality-governance.md",
+      "sha256": "77ee8359c491c17ec1d1f13f4d507cfddc9b7e92e7de34c2c0bbd4b4bc97f2e1",
+      "size": 6864
+    },
+    "skills/agentix-knowledge/references/data-engineering/de-transformation-scd.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827172358923914,
+      "path": "skills/agentix-knowledge/references/data-engineering/de-transformation-scd.md",
+      "sha256": "303052e40fc4c898f0106fc49c0525d291e954f847c1228e6f60ad47f7604166",
+      "size": 7452
+    },
+    "skills/agentix-knowledge/references/data-science/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781678414101377,
+      "path": "skills/agentix-knowledge/references/data-science/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/data-science/ds-business-analytics-uplift.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921354316397468,
+      "path": "skills/agentix-knowledge/references/data-science/ds-business-analytics-uplift.md",
+      "sha256": "97c9bca8a970dfd38c1386be2ce387711ee07839b5c8cbca80d7a15ffd453144",
+      "size": 12023
+    },
+    "skills/agentix-knowledge/references/data-science/ml-feature-engineering.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797823856971737191,
+      "path": "skills/agentix-knowledge/references/data-science/ml-feature-engineering.md",
+      "sha256": "2a25880d6fb017b4a5a3bac8330a89642325ca762d9ddc85efa0cd935015b017",
+      "size": 4966
+    },
+    "skills/agentix-knowledge/references/data-science/ml-leakage-pipelines.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797823856987987517,
+      "path": "skills/agentix-knowledge/references/data-science/ml-leakage-pipelines.md",
+      "sha256": "effd1ae6866692489ed5082961b2b244bab6c3fdbbac560ad130c77478eb2b42",
+      "size": 5101
+    },
+    "skills/agentix-knowledge/references/data-science/ml-preprocessing-missing.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797823856956922620,
+      "path": "skills/agentix-knowledge/references/data-science/ml-preprocessing-missing.md",
+      "sha256": "28f33d8a9dfc570b467b4fafc11e8e1ef892509bfc791ee3786ff0681e3244f4",
+      "size": 4952
+    },
+    "skills/agentix-knowledge/references/data-visualization/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781678417731531,
+      "path": "skills/agentix-knowledge/references/data-visualization/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/data-visualization/viz-principles-chart-selection.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921266103650960,
+      "path": "skills/agentix-knowledge/references/data-visualization/viz-principles-chart-selection.md",
+      "sha256": "5ac68c144423e38ef810254a17278402fd8cfeec16d2c796e3e0ff8ac7a88480",
+      "size": 13562
+    },
+    "skills/agentix-knowledge/references/data-visualization/viz-python-matplotlib-dashboards.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921266120651741,
+      "path": "skills/agentix-knowledge/references/data-visualization/viz-python-matplotlib-dashboards.md",
+      "sha256": "e3d625d53371504d6f7cb7b5208cdb70cca597c0c2a80453277b0cadf9f6e906",
+      "size": 13742
+    },
+    "skills/agentix-knowledge/references/database/db-advanced-sql.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827328617622164,
+      "path": "skills/agentix-knowledge/references/database/db-advanced-sql.md",
+      "sha256": "2dc5697cfc4df1e2dde16301745ee7e619e217f64f60c4c0ac285c3f291a5da7",
+      "size": 8552
+    },
+    "skills/agentix-knowledge/references/database/db-engine-selection.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827328740612322,
+      "path": "skills/agentix-knowledge/references/database/db-engine-selection.md",
+      "sha256": "c950dbd273a03a80c7b3cd65422daa4115eb7dfe28cc2d1959d43628e867abf7",
+      "size": 6643
+    },
+    "skills/agentix-knowledge/references/database/db-operations-security.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827328828605281,
+      "path": "skills/agentix-knowledge/references/database/db-operations-security.md",
+      "sha256": "9153e0895b47b186f853b00ef6f7492ccfd8bf48b02b48e301b4941cd4281633",
+      "size": 6688
+    },
+    "skills/agentix-knowledge/references/database/db-query-optimization.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827367942587952,
+      "path": "skills/agentix-knowledge/references/database/db-query-optimization.md",
+      "sha256": "f0e81f33ba267eea784bea5b91f1d308b208cf8abcc39e52b0bfc2829b880880",
+      "size": 6884
+    },
+    "skills/agentix-knowledge/references/database/db-relational-foundations.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827328587624565,
+      "path": "skills/agentix-knowledge/references/database/db-relational-foundations.md",
+      "sha256": "163ac878912519e4b3459de1209b5c19cdba12e086cf41fe5191cd0846e3dca0",
+      "size": 6824
+    },
+    "skills/agentix-knowledge/references/database/db-transactions-concurrency.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797827328689616403,
+      "path": "skills/agentix-knowledge/references/database/db-transactions-concurrency.md",
+      "sha256": "a365fc49a0563ad6d6532540533954eaf412d0d1e86d86cdf5a87ab6f8d93113",
+      "size": 7112
+    },
+    "skills/agentix-knowledge/references/deep-learning/dl-attention.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824889524552199,
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-attention.md",
+      "sha256": "023b14f68864c7a790ff1b13c810657a732e86cb92d90feaafd7cea7c0cf080b",
+      "size": 5250
+    },
+    "skills/agentix-knowledge/references/deep-learning/dl-autoencoders.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824889526705644,
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-autoencoders.md",
+      "sha256": "e515d3c176ae4dce899802a7bcc48747e2f1447cc5b2051ce8f51c4867b3bc07",
+      "size": 6057
+    },
+    "skills/agentix-knowledge/references/deep-learning/dl-checkpoints-inference.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824889528146194,
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-checkpoints-inference.md",
+      "sha256": "7a40fd0d6be2512611f893af1f06517d6b478626d1bd2e9a66c5b0863d99cb15",
+      "size": 7108
+    },
+    "skills/agentix-knowledge/references/deep-learning/dl-convolution.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824889523348780,
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-convolution.md",
+      "sha256": "dea628456e82d4c5962df2cec653e68792d7a159f6a929036fbe433d522f4655",
+      "size": 5591
+    },
+    "skills/agentix-knowledge/references/deep-learning/dl-initialization-regularization.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824889527651494,
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-initialization-regularization.md",
+      "sha256": "9465f4ea929d043c8fe694988951815f868008dfced51ee5b45b684512e4cdee",
+      "size": 6483
+    },
+    "skills/agentix-knowledge/references/deep-learning/dl-mlp-backprop.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824889522894397,
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-mlp-backprop.md",
+      "sha256": "d39669cce6f84540c8000e90699d91d7a58cd7f855c6ede4cb6192910da0cf73",
+      "size": 5749
+    },
+    "skills/agentix-knowledge/references/deep-learning/dl-pytorch-cnn.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797782199560683016,
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-pytorch-cnn.md",
+      "sha256": "3305152732b6435386449b7a1ba21bd8edc5fd2cddb3673fcb40314a13d54d0d",
+      "size": 5156
+    },
+    "skills/agentix-knowledge/references/deep-learning/dl-recurrent-networks.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824889524240394,
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-recurrent-networks.md",
+      "sha256": "84a6796986ab70545d22a6ea1176bc1d8cca9fe7e610c905501156601f58c6ea",
+      "size": 6145
+    },
+    "skills/agentix-knowledge/references/deep-learning/dl-tensors-autograd.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824889527103260,
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-tensors-autograd.md",
+      "sha256": "297b8ae959ab065a5db884c4a9ee1e1c9d040a6d1eca6e81068cca660939642a",
+      "size": 5723
+    },
+    "skills/agentix-knowledge/references/deep-learning/dl-training-diagnostics.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824889527884778,
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-training-diagnostics.md",
+      "sha256": "f3f101763ee8c48e186f72d2aed3898045eb7dcfa90099951854ffb3a416b9dd",
+      "size": 5922
+    },
+    "skills/agentix-knowledge/references/deep-learning/dl-training-loops.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824889527381974,
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-training-loops.md",
+      "sha256": "df249fcea2fe1b458355aa014d30f97e80a2c646efa4f59464bb9e76f46c0c3e",
+      "size": 5996
+    },
+    "skills/agentix-knowledge/references/deep-learning/dl-transformer.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824889524800239,
+      "path": "skills/agentix-knowledge/references/deep-learning/dl-transformer.md",
+      "sha256": "82dc5b6746d7eb56770676d81b6305619df0ae37a23e2d3251a7ffad42098d17",
+      "size": 5258
+    },
+    "skills/agentix-knowledge/references/devops/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781074506754471,
+      "path": "skills/agentix-knowledge/references/devops/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/devops/se-git-cicd-reproducible-builds.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921394230597938,
+      "path": "skills/agentix-knowledge/references/devops/se-git-cicd-reproducible-builds.md",
+      "sha256": "ee84f1d9c054aef6b2e3844262b2964d55bb3ba9960c1a7c2245b372e8dd8a3a",
+      "size": 10198
+    },
+    "skills/agentix-knowledge/references/edge-computing/edge-computing-federated-iot.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921354301396305,
+      "path": "skills/agentix-knowledge/references/edge-computing/edge-computing-federated-iot.md",
+      "sha256": "6ebb68b998d59dd011e6945aa049110f12e50824d343f792059be3803a3c6331",
+      "size": 12304
+    },
+    "skills/agentix-knowledge/references/frontend/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781074505751967,
+      "path": "skills/agentix-knowledge/references/frontend/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/generative-ai/genai-diffusion.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797874884187772773,
+      "path": "skills/agentix-knowledge/references/generative-ai/genai-diffusion.md",
+      "sha256": "e7e81d9b3d7ef370bb0ca248c578cf447a78f8b0e37e98f35cd9dbbbefb3894e",
+      "size": 8034
+    },
+    "skills/agentix-knowledge/references/generative-ai/genai-foundations-vae.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797874884090772965,
+      "path": "skills/agentix-knowledge/references/generative-ai/genai-foundations-vae.md",
+      "sha256": "57709c17f005baa51fcddeb08960d7bbb88b1c77d3deb566ab2bf9443baa5515",
+      "size": 6599
+    },
+    "skills/agentix-knowledge/references/generative-ai/genai-gans.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797874884140772866,
+      "path": "skills/agentix-knowledge/references/generative-ai/genai-gans.md",
+      "sha256": "88310d87765079fc9ba52ce788455f5148c930ee77cf6704a2b3c4a418d26303",
+      "size": 6449
+    },
+    "skills/agentix-knowledge/references/generative-ai/genai-multimodal.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797874884273772603,
+      "path": "skills/agentix-knowledge/references/generative-ai/genai-multimodal.md",
+      "sha256": "a58a9a0f50d5cc5ecfd15a736dd8e857da2b81f5f632033e19ee8bbb2d326185",
+      "size": 5833
+    },
+    "skills/agentix-knowledge/references/geospatial-data-science/geospatial-crs-spatial-analysis.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921295997272912,
+      "path": "skills/agentix-knowledge/references/geospatial-data-science/geospatial-crs-spatial-analysis.md",
+      "sha256": "32e398ff1122c1fd5fa179968dd251026ac1f97f4295f76018715baeaabce39a",
+      "size": 11977
+    },
+    "skills/agentix-knowledge/references/graph-machine-learning/graph-ml-foundations.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921447201166201,
+      "path": "skills/agentix-knowledge/references/graph-machine-learning/graph-ml-foundations.md",
+      "sha256": "14eab5fa8731492fd4ffa69eee72d58657c866d2a8d169dd81ed1a3b6385c82b",
+      "size": 14612
+    },
+    "skills/agentix-knowledge/references/graph-neural-networks/gnn-message-passing.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921447242162533,
+      "path": "skills/agentix-knowledge/references/graph-neural-networks/gnn-message-passing.md",
+      "sha256": "02e27fd06751bd10fd704623b531de20ddb5b5ece583cf8768077fac349afa1f",
+      "size": 14374
+    },
+    "skills/agentix-knowledge/references/high-performance-computing/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781678417908018,
+      "path": "skills/agentix-knowledge/references/high-performance-computing/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/high-performance-computing/hpc-cpu-gpu-architecture.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921330654617368,
+      "path": "skills/agentix-knowledge/references/high-performance-computing/hpc-cpu-gpu-architecture.md",
+      "sha256": "5854a35854e85c875c4ae60f579c845dce321d1dca1f61ff20349674e7e92c47",
+      "size": 12769
+    },
+    "skills/agentix-knowledge/references/high-performance-computing/hpc-cuda-execution-memory.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921330660617804,
+      "path": "skills/agentix-knowledge/references/high-performance-computing/hpc-cuda-execution-memory.md",
+      "sha256": "bb8c76380e44c34f4758904c7bd988bc984707d08f49e1d45e16a47f55655de9",
+      "size": 13629
+    },
+    "skills/agentix-knowledge/references/high-performance-computing/hpc-distributed-training.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921712015926770,
+      "path": "skills/agentix-knowledge/references/high-performance-computing/hpc-distributed-training.md",
+      "sha256": "c6ef7bb85759e7d9f2e22b8b1d4fa6c59f6d7a786e300acb2b971c1e2e2180cf",
+      "size": 14280
+    },
+    "skills/agentix-knowledge/references/high-performance-computing/hpc-gpu-memory-profiling.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921330665618167,
+      "path": "skills/agentix-knowledge/references/high-performance-computing/hpc-gpu-memory-profiling.md",
+      "sha256": "777af0defce6f4daa142dc47d8c09dd61b4e8c9395a797d9f76005dffb3e442d",
+      "size": 12630
+    },
+    "skills/agentix-knowledge/references/high-performance-computing/hpc-python-parallelism.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921330670618530,
+      "path": "skills/agentix-knowledge/references/high-performance-computing/hpc-python-parallelism.md",
+      "sha256": "8340822b6d87dfe42473835d8613a4436112428fac47667630cc06f87b251e79",
+      "size": 10923
+    },
+    "skills/agentix-knowledge/references/llm-agents/agent-foundations-patterns.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797875181462940037,
+      "path": "skills/agentix-knowledge/references/llm-agents/agent-foundations-patterns.md",
+      "sha256": "f1eb7f8bac5e61618bc1b4afb762661bc664a692ce910b2cefd6bc07ab40970c",
+      "size": 6323
+    },
+    "skills/agentix-knowledge/references/llm-agents/agent-memory-architectures.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797919407823844590,
+      "path": "skills/agentix-knowledge/references/llm-agents/agent-memory-architectures.md",
+      "sha256": "0cec000daec72b15c991aee1d8f29605d80e933104acb9922c838d20f2958bac",
+      "size": 6702
+    },
+    "skills/agentix-knowledge/references/llm-agents/agent-multi-agent-frameworks.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797875181498939956,
+      "path": "skills/agentix-knowledge/references/llm-agents/agent-multi-agent-frameworks.md",
+      "sha256": "02baff6d64349566e9002da1501d7f7c5371bf1ab491ebbe3d7959636fcfb5b2",
+      "size": 6624
+    },
+    "skills/agentix-knowledge/references/llm-agents/agent-reliability-controls.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797875181602939720,
+      "path": "skills/agentix-knowledge/references/llm-agents/agent-reliability-controls.md",
+      "sha256": "8364add7dd449ef098ce98b114f39ec826ad7837cc7bc47648248370c06d1137",
+      "size": 6011
+    },
+    "skills/agentix-knowledge/references/llm-agents/context-compression-recovery.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797919407769871589,
+      "path": "skills/agentix-knowledge/references/llm-agents/context-compression-recovery.md",
+      "sha256": "a28a0faad7d324e06ebd305c15a1f9f654223fabf40c0de7f855f5b8e0704829",
+      "size": 5926
+    },
+    "skills/agentix-knowledge/references/llm-agents/context-engineering-assembly.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797919407719896588,
+      "path": "skills/agentix-knowledge/references/llm-agents/context-engineering-assembly.md",
+      "sha256": "7a28e0bde0bb36fa53bafbf33888d1c43136d1cede63873b7195dcf309e81c68",
+      "size": 6408
+    },
+    "skills/agentix-knowledge/references/llm-agents/llm-architecture-scaling.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797874962369612212,
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-architecture-scaling.md",
+      "sha256": "9b281193ee19fde46e0f788250f28c3352104608a80d4101924d17ff269dcffd",
+      "size": 6911
+    },
+    "skills/agentix-knowledge/references/llm-agents/llm-embeddings-ann.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797875038438953225,
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-embeddings-ann.md",
+      "sha256": "beea93052e1390cab1a876ec0c4322530ed11c432380b4a830906143a15c81ca",
+      "size": 6303
+    },
+    "skills/agentix-knowledge/references/llm-agents/llm-inference-selection.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797875178159947508,
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-inference-selection.md",
+      "sha256": "4e31d08724b63dd5ca2858c063c8e6e45e960a6f98aeb77c983ebb74219c5e64",
+      "size": 7166
+    },
+    "skills/agentix-knowledge/references/llm-agents/llm-lexical-hybrid-retrieval.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797875038549952982,
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-lexical-hybrid-retrieval.md",
+      "sha256": "2eb9c10bd823e8cfee92e2eb973f8195c8c2e1c72832e4596af25ea0c08c6380",
+      "size": 6268
+    },
+    "skills/agentix-knowledge/references/llm-agents/llm-peft-lora.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797875181292940422,
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-peft-lora.md",
+      "sha256": "2fa6c7b0b77e97afe96e4b5daac50bd4cf43f683ef7ab40995bf60fe979b0512",
+      "size": 7406
+    },
+    "skills/agentix-knowledge/references/llm-agents/llm-quantization-memory.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797919740605890588,
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-quantization-memory.md",
+      "sha256": "50db5cb80db6d481dda349756622646ed04e3770f23000daf8ef20c6979ea3b1",
+      "size": 6073
+    },
+    "skills/agentix-knowledge/references/llm-agents/llm-tokenization.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797874962455612028,
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-tokenization.md",
+      "sha256": "635bcb0edc9b1c5bce41277bb3960990c174d684fd1041b0b979084762a4b47f",
+      "size": 6446
+    },
+    "skills/agentix-knowledge/references/llm-agents/llm-training-alignment.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797875178074947700,
+      "path": "skills/agentix-knowledge/references/llm-agents/llm-training-alignment.md",
+      "sha256": "46ab43d32fd0670bd6c00d79e4528f51683a4d8a58022362ee18ccb774cb09ec",
+      "size": 5784
+    },
+    "skills/agentix-knowledge/references/llm-agents/mcp-integration-security.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797919407653929588,
+      "path": "skills/agentix-knowledge/references/llm-agents/mcp-integration-security.md",
+      "sha256": "9f6d68164287a2a7672fe52e5b718123faa8105baeb85b61e6d1d085ef5291d9",
+      "size": 6813
+    },
+    "skills/agentix-knowledge/references/llm-agents/mcp-tool-calling-protocol.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797919407603954587,
+      "path": "skills/agentix-knowledge/references/llm-agents/mcp-tool-calling-protocol.md",
+      "sha256": "afb30edc7211923f11669643adf3406d83057a1fa1d014a2969c8edec8c7c1e3",
+      "size": 6691
+    },
+    "skills/agentix-knowledge/references/llm-agents/rag-advanced-vectordb.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797875038727952593,
+      "path": "skills/agentix-knowledge/references/llm-agents/rag-advanced-vectordb.md",
+      "sha256": "d80028e2f3b6891b5636bc1f322106c758d657ac06edd6db5418b49498c4fcfd",
+      "size": 6481
+    },
+    "skills/agentix-knowledge/references/llm-agents/rag-architecture-chunking.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797875038626952814,
+      "path": "skills/agentix-knowledge/references/llm-agents/rag-architecture-chunking.md",
+      "sha256": "7bcef6b028f45672b2dd49c0a704c97bd83caadac515770a8e7d366e3275328e",
+      "size": 5941
+    },
+    "skills/agentix-knowledge/references/llm-agents/rag-evaluation-grounding.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797919490099512772,
+      "path": "skills/agentix-knowledge/references/llm-agents/rag-evaluation-grounding.md",
+      "sha256": "f0dad071b01a39d84c7068c02d48925db62aa955e7e56cea3f0f9be9e047f4c4",
+      "size": 6799
+    },
+    "skills/agentix-knowledge/references/machine-learning/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781678414363758,
+      "path": "skills/agentix-knowledge/references/machine-learning/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-anomaly-detection.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824711371117733,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-anomaly-detection.md",
+      "sha256": "3dc783cae0ac20c33452422aea839ea73f6612b1d58d891aedb3aeab0f8687d2",
+      "size": 4708
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-bagging.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824075162033180,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-bagging.md",
+      "sha256": "c21b474a8823db0bea4df124fc92f7fd0b8d13199566a51b0d931176edf0291e",
+      "size": 4849
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-classification-metrics.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824256107669519,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-classification-metrics.md",
+      "sha256": "97ebdedec20c4c3ec514a5937b94862a028b3cbdac22f3a52e8091828f9eecc3",
+      "size": 4777
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-clustering.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824171363380762,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-clustering.md",
+      "sha256": "9eaa234e4afd87ec48f8ae3efccc8f51c6faf0b135bfc7bac8aa60a24b49567a",
+      "size": 4900
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-cross-validation.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824256427738639,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-cross-validation.md",
+      "sha256": "555dfc07b53c29db1c97e24067a24d9999191c7752d5710e5b6936eb909ed632",
+      "size": 5822
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-decision-trees.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824074894398485,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-decision-trees.md",
+      "sha256": "026cf7f166984c9b9db32aa83b26672f77d5794c12b2a0c5c70c7110eab24c30",
+      "size": 4553
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-gradient-boosting.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824711370938923,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-gradient-boosting.md",
+      "sha256": "cdebfa138a2caed255d1e90cb54b25a47a7556965691dac188e769bea7eb7864",
+      "size": 5647
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-imbalance-calibration.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824711370548025,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-imbalance-calibration.md",
+      "sha256": "669ff401fa2ad92b626c5658a9038518ac08763cafd8c56d9f9a0037d92b646d",
+      "size": 6738
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-learning-foundations.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824711369949643,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-learning-foundations.md",
+      "sha256": "148b42d65d2af27abe1d19ee9ee2892b64b94a4f10cdb84773dd4f51a62d4a44",
+      "size": 6075
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-linear-logistic.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797823985462739288,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-linear-logistic.md",
+      "sha256": "50ea2769826f1a86f5cdaec7d93cabbceaf79e2623844e378a8b249dc68efe27",
+      "size": 4908
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-naive-bayes.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797823985612876045,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-naive-bayes.md",
+      "sha256": "40a98824131afd5bb0560844359c0aae0386482f527597fde6c2788c50dfa519",
+      "size": 4754
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-nearest-neighbors.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797823985578137407,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-nearest-neighbors.md",
+      "sha256": "66fb4698d6011bfa1f0bdd70e454f636ec21ab344a19e0bf30c5dfd57261c59d",
+      "size": 4689
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-pca-workflow.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824171379452286,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-pca-workflow.md",
+      "sha256": "b9c4288e9275016b3d15038f08421cceee99b64532484d5534c2e9bdd5670832",
+      "size": 4796
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-random-forest.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824075133359649,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-random-forest.md",
+      "sha256": "3b9395d6eda829566f8366ccb40db0d22f1c80a10ecd5e16b655a21cc066ff7d",
+      "size": 4919
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-regression-metrics.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797824256143324050,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-regression-metrics.md",
+      "sha256": "26acd388252b31c6098afd827129e0f82e60fe806b15a1b1d82ec5dc797daae7",
+      "size": 4810
+    },
+    "skills/agentix-knowledge/references/machine-learning/ml-svm-kernels.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797823985473030244,
+      "path": "skills/agentix-knowledge/references/machine-learning/ml-svm-kernels.md",
+      "sha256": "e6daec58d77f28c2c537d6225083b5f614126ecd650a0751fe7df51b0b569be5",
+      "size": 4613
+    },
+    "skills/agentix-knowledge/references/mathematics/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781678413132360,
+      "path": "skills/agentix-knowledge/references/mathematics/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/mathematics/math-calculus-backprop.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742828065519,
+      "path": "skills/agentix-knowledge/references/mathematics/math-calculus-backprop.md",
+      "sha256": "c2b9bf9ae5091b49df37c8b8017d824d7ab2e3a0823584e0cfc505f805d25854",
+      "size": 8200
+    },
+    "skills/agentix-knowledge/references/mathematics/math-constrained-optimization.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742826907247,
+      "path": "skills/agentix-knowledge/references/mathematics/math-constrained-optimization.md",
+      "sha256": "d4fa47053ba25ea93d51a257a9d972c1021d909e26f0240c7e8e5888aed0e5f4",
+      "size": 6794
+    },
+    "skills/agentix-knowledge/references/mathematics/math-factorization-conditioning.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742826407643,
+      "path": "skills/agentix-knowledge/references/mathematics/math-factorization-conditioning.md",
+      "sha256": "5b2948e0d19b324f914f17936f32589e996225dd9ef4592c26569cf2c813474d",
+      "size": 6255
+    },
+    "skills/agentix-knowledge/references/mathematics/math-gradient-optimizers.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742824516786,
+      "path": "skills/agentix-knowledge/references/mathematics/math-gradient-optimizers.md",
+      "sha256": "e608d09897dc3d8c147b80faf9e73d39c5dbb7bca07927cb395aa1fbb1147a3e",
+      "size": 6856
+    },
+    "skills/agentix-knowledge/references/mathematics/math-graphs.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742825501280,
+      "path": "skills/agentix-knowledge/references/mathematics/math-graphs.md",
+      "sha256": "c3f4e1b1cd3de4783bfb67792580af68ff3fdf880b2a115abf7d756b738ba571",
+      "size": 8000
+    },
+    "skills/agentix-knowledge/references/mathematics/math-information-theory.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742823803312,
+      "path": "skills/agentix-knowledge/references/mathematics/math-information-theory.md",
+      "sha256": "1f859bf247acc5e4e5db2efdf9d02a942c3fd91601d33b375962a2b5a82cde53",
+      "size": 6105
+    },
+    "skills/agentix-knowledge/references/mathematics/math-linear-maps.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742827715745,
+      "path": "skills/agentix-knowledge/references/mathematics/math-linear-maps.md",
+      "sha256": "148172065be1bdbf9c0e35baaecaa1edda3565cfeb51ed24c1f82dc830b65242",
+      "size": 6379
+    },
+    "skills/agentix-knowledge/references/mathematics/math-projections.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742825960944,
+      "path": "skills/agentix-knowledge/references/mathematics/math-projections.md",
+      "sha256": "d4107798606b4af97fff7ba82de853eb75e2479a79ed17163bd7063a956dd8ed",
+      "size": 6169
+    },
+    "skills/agentix-knowledge/references/mathematics/math-stable-numerics.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742827384141,
+      "path": "skills/agentix-knowledge/references/mathematics/math-stable-numerics.md",
+      "sha256": "cbac3c2b432dc183590ac48ec8ccca55c208868f012981db9ab0806071ee5a3a",
+      "size": 7980
+    },
+    "skills/agentix-knowledge/references/mathematics/math-svd-pca.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742828425976,
+      "path": "skills/agentix-knowledge/references/mathematics/math-svd-pca.md",
+      "sha256": "a421ffec7f305935b4e4683e3f2eb305254f2954b5361f71cae42b266b450a67",
+      "size": 6396
+    },
+    "skills/agentix-knowledge/references/mlops/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781678417303704,
+      "path": "skills/agentix-knowledge/references/mlops/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/mlops/llmops-observability-routing.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921345765741438,
+      "path": "skills/agentix-knowledge/references/mlops/llmops-observability-routing.md",
+      "sha256": "0e3787baa96141777fdc612a4f34bcd360ff0e07d93df21f5562999e5da02ca7",
+      "size": 19195
+    },
+    "skills/agentix-knowledge/references/mlops/mlops-deployment-strategies.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921296447300720,
+      "path": "skills/agentix-knowledge/references/mlops/mlops-deployment-strategies.md",
+      "sha256": "0027ccb14b8e57f405ef45f76c4d5b8db239ff12dffb99672be36ba45d17f437",
+      "size": 16662
+    },
+    "skills/agentix-knowledge/references/mlops/mlops-drift-monitoring.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921712092930205,
+      "path": "skills/agentix-knowledge/references/mlops/mlops-drift-monitoring.md",
+      "sha256": "26ebb0066a182eec279cfe5406d53e92e9ec5c8e50c5aac5d91da4b951de0fd2",
+      "size": 16497
+    },
+    "skills/agentix-knowledge/references/mlops/mlops-experiment-versioning.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921215775471064,
+      "path": "skills/agentix-knowledge/references/mlops/mlops-experiment-versioning.md",
+      "sha256": "dc489324e580e5d2db105ebb8afddd18b9c70ebebc1f9ccb29e366c28805fe9f",
+      "size": 16723
+    },
+    "skills/agentix-knowledge/references/mlops/mlops-feature-stores.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921215790470975,
+      "path": "skills/agentix-knowledge/references/mlops/mlops-feature-stores.md",
+      "sha256": "93c613d3c1636b159087532c625fe6064d7c7e50552e65753f28a606aabc18a1",
+      "size": 16065
+    },
+    "skills/agentix-knowledge/references/mlops/mlops-lifecycle-governance.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921299260476089,
+      "path": "skills/agentix-knowledge/references/mlops/mlops-lifecycle-governance.md",
+      "sha256": "4b7a09aaae9b50300975f84bd3af2dd00ce5787fa013f3699a85218b774e9f92",
+      "size": 18475
+    },
+    "skills/agentix-knowledge/references/mlops/mlops-model-serving.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921345744739844,
+      "path": "skills/agentix-knowledge/references/mlops/mlops-model-serving.md",
+      "sha256": "0d0e90f11fcd189583facd31aac1e619dbd12bcc2abf966b69ae55825777bb04",
+      "size": 16784
+    },
+    "skills/agentix-knowledge/references/mlops/mlops-production-reliability.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921296501304056,
+      "path": "skills/agentix-knowledge/references/mlops/mlops-production-reliability.md",
+      "sha256": "15789d28013a9c7da88fd25b9ae59b1ed134237dde8542a1f853d10c92438391",
+      "size": 16244
+    },
+    "skills/agentix-knowledge/references/model-optimization/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781678417549491,
+      "path": "skills/agentix-knowledge/references/model-optimization/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/model-optimization/opt-compression-pruning.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921255324199512,
+      "path": "skills/agentix-knowledge/references/model-optimization/opt-compression-pruning.md",
+      "sha256": "913da12e4b7c2659906d0d07609548e244bab53f8f88f811c66ba11520ba9054",
+      "size": 15999
+    },
+    "skills/agentix-knowledge/references/model-optimization/opt-edge-ai-deployment.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921255384201792,
+      "path": "skills/agentix-knowledge/references/model-optimization/opt-edge-ai-deployment.md",
+      "sha256": "294da6747a9c0dfae2eff6e05979fb6740c8d2ebd0d8eec10ca0f75d32d05bfa",
+      "size": 13931
+    },
+    "skills/agentix-knowledge/references/model-optimization/opt-inference-compilation.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921255369201222,
+      "path": "skills/agentix-knowledge/references/model-optimization/opt-inference-compilation.md",
+      "sha256": "3a12a6d631311c9344b83752bfa8a2cf4de27efb6d7e7a7ca963f596420f2875",
+      "size": 15698
+    },
+    "skills/agentix-knowledge/references/model-optimization/opt-knowledge-distillation.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921255354200652,
+      "path": "skills/agentix-knowledge/references/model-optimization/opt-knowledge-distillation.md",
+      "sha256": "1347006bb5ff2f003d430a661102bbb9e1844d68895aa4035b5f96707004fe8c",
+      "size": 12558
+    },
+    "skills/agentix-knowledge/references/model-optimization/opt-quantization-calibration.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921719087245414,
+      "path": "skills/agentix-knowledge/references/model-optimization/opt-quantization-calibration.md",
+      "sha256": "244eda57e4c23200e6fd1349cca4072d7c9bef2dda87c242d98b487384873193",
+      "size": 15401
+    },
+    "skills/agentix-knowledge/references/multimodal-ai/multimodal-alignment-fusion.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921296059276742,
+      "path": "skills/agentix-knowledge/references/multimodal-ai/multimodal-alignment-fusion.md",
+      "sha256": "d81c1fc2a5d679e2fbad80340d9b48f1b80c9348bdab9f1466e77b4660dd7744",
+      "size": 11992
+    },
+    "skills/agentix-knowledge/references/nlp/nlp-classification-ner.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825999931240088,
+      "path": "skills/agentix-knowledge/references/nlp/nlp-classification-ner.md",
+      "sha256": "2f723b246483f256c7e9e53a69233e5c54692410c4b21f794aeaaf9c1ae9c299",
+      "size": 7782
+    },
+    "skills/agentix-knowledge/references/nlp/nlp-embeddings-similarity.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825930899253007,
+      "path": "skills/agentix-knowledge/references/nlp/nlp-embeddings-similarity.md",
+      "sha256": "b8ae3452efd77773b29b8e246a7104886e2470193ce2777f0a741d1c3583df93",
+      "size": 8054
+    },
+    "skills/agentix-knowledge/references/nlp/nlp-evaluation-leakage.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825999991240108,
+      "path": "skills/agentix-knowledge/references/nlp/nlp-evaluation-leakage.md",
+      "sha256": "71109cd2e05faf1840d75ef7f68bfe6d5437fda142cdffa0ca49544813c8489b",
+      "size": 8621
+    },
+    "skills/agentix-knowledge/references/nlp/nlp-generation-retrieval.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825999961240098,
+      "path": "skills/agentix-knowledge/references/nlp/nlp-generation-retrieval.md",
+      "sha256": "e19ea4343a8d29675ee2f538749110e87f9c00ae9cac5dab2487d123273649f1",
+      "size": 7888
+    },
+    "skills/agentix-knowledge/references/nlp/nlp-pretrained-transformers.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825999904240079,
+      "path": "skills/agentix-knowledge/references/nlp/nlp-pretrained-transformers.md",
+      "sha256": "b08d2937b5ab3bfa355b425c0b2dba1f5cbd1bd74405cc3d936aa96a17664d75",
+      "size": 8718
+    },
+    "skills/agentix-knowledge/references/nlp/nlp-sequence-modeling.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826419919372567,
+      "path": "skills/agentix-knowledge/references/nlp/nlp-sequence-modeling.md",
+      "sha256": "a1e159b2efd994c134241b38d17711806d791144c06bac24a0fa4e73a4d2e0c5",
+      "size": 7835
+    },
+    "skills/agentix-knowledge/references/nlp/nlp-text-foundations.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825930849253044,
+      "path": "skills/agentix-knowledge/references/nlp/nlp-text-foundations.md",
+      "sha256": "06fbad573c4ac4f66b7eb827db85899226c404616dc6e40aa9617f03a92de2ce",
+      "size": 7418
+    },
+    "skills/agentix-knowledge/references/nlp/nlp-vietnamese-processing.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797825930873253027,
+      "path": "skills/agentix-knowledge/references/nlp/nlp-vietnamese-processing.md",
+      "sha256": "ea63ed718969f0c129e3b6e4e93ac92c4a9ee63ec9f87e30a313e9c6304f93b1",
+      "size": 7841
+    },
+    "skills/agentix-knowledge/references/operations-research/or-linear-integer-routing.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921296013273900,
+      "path": "skills/agentix-knowledge/references/operations-research/or-linear-integer-routing.md",
+      "sha256": "fc0ee99eef8c33cc9bbf264dee61034ea8e02885a3de748a7da86cc21822ca08",
+      "size": 12226
+    },
+    "skills/agentix-knowledge/references/probability-statistics/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781678413820792,
+      "path": "skills/agentix-knowledge/references/probability-statistics/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/probability-statistics/stats-bayesian.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742831688800,
+      "path": "skills/agentix-knowledge/references/probability-statistics/stats-bayesian.md",
+      "sha256": "7cfcc6672d0130fa529abd4e649f3a82ccd5205c16a41fcbb7c31b42b5665944",
+      "size": 7411
+    },
+    "skills/agentix-knowledge/references/probability-statistics/stats-continuous-distributions.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742830850658,
+      "path": "skills/agentix-knowledge/references/probability-statistics/stats-continuous-distributions.md",
+      "sha256": "43b9ec80789036a6517ffbbe6700f6d3fc9a0efe876bc67f56b04bada83fe80a",
+      "size": 11764
+    },
+    "skills/agentix-knowledge/references/probability-statistics/stats-descriptive.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742829561850,
+      "path": "skills/agentix-knowledge/references/probability-statistics/stats-descriptive.md",
+      "sha256": "85cc64c799cb6ea60e364dde0a47f45b52406e598bb65becb4ff534785d6a903",
+      "size": 8466
+    },
+    "skills/agentix-knowledge/references/probability-statistics/stats-discrete-distributions.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742829209491,
+      "path": "skills/agentix-knowledge/references/probability-statistics/stats-discrete-distributions.md",
+      "sha256": "a8604e473828f78cb955cd8c15cac72ce5b5549dd6fb2ad2db8fe540e03a9542",
+      "size": 8088
+    },
+    "skills/agentix-knowledge/references/probability-statistics/stats-estimation.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742832760758,
+      "path": "skills/agentix-knowledge/references/probability-statistics/stats-estimation.md",
+      "sha256": "00f87cc6fa01ca8585303ec23da41e9eabdcb00fa3346ef3a1c43fb18b64b974",
+      "size": 8692
+    },
+    "skills/agentix-knowledge/references/probability-statistics/stats-experiments.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742829871060,
+      "path": "skills/agentix-knowledge/references/probability-statistics/stats-experiments.md",
+      "sha256": "2c9c846b86766011ac180dfbdd3087da4d8c3d15ef0649b8018c846ce503a154",
+      "size": 7814
+    },
+    "skills/agentix-knowledge/references/probability-statistics/stats-hypothesis-tests.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742828832015,
+      "path": "skills/agentix-knowledge/references/probability-statistics/stats-hypothesis-tests.md",
+      "sha256": "067d54bb740820d7d6115eb17cc2dcf8a07d5e96dc4c0480a1e110868df6a88d",
+      "size": 10996
+    },
+    "skills/agentix-knowledge/references/probability-statistics/stats-monte-carlo.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742830110106,
+      "path": "skills/agentix-knowledge/references/probability-statistics/stats-monte-carlo.md",
+      "sha256": "69308fe7fd8d453ba8b7b40e464a868ddf2594a077ebfdde3835f430e0bf5949",
+      "size": 7770
+    },
+    "skills/agentix-knowledge/references/probability-statistics/stats-probability.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742831110111,
+      "path": "skills/agentix-knowledge/references/probability-statistics/stats-probability.md",
+      "sha256": "fbaaffe2bc2f4a629ab35a9a1b1dd7250125150cdd87df3695f031d30589bc52",
+      "size": 7507
+    },
+    "skills/agentix-knowledge/references/probability-statistics/stats-regression.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797784742832423817,
+      "path": "skills/agentix-knowledge/references/probability-statistics/stats-regression.md",
+      "sha256": "46841cc1c865fa16979a745180e410c091c16432786a2e31e95dd8f41a144589",
+      "size": 7427
+    },
+    "skills/agentix-knowledge/references/programming/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781074504751940,
+      "path": "skills/agentix-knowledge/references/programming/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/programming/se-python-ds-packaging.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921354324398088,
+      "path": "skills/agentix-knowledge/references/programming/se-python-ds-packaging.md",
+      "sha256": "1316f167600fbee787dbc0458ca16804cabe82831d69ef1a7ae120792bd75167",
+      "size": 9522
+    },
+    "skills/agentix-knowledge/references/recommender-systems/recsys-collaborative-ranking.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921224537477001,
+      "path": "skills/agentix-knowledge/references/recommender-systems/recsys-collaborative-ranking.md",
+      "sha256": "283f4b5a60cca865bb7b43166abea629425d34745b73784624a6b5de03e67414",
+      "size": 14950
+    },
+    "skills/agentix-knowledge/references/reinforcement-learning/rl-continuous-control.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826149911438972,
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-continuous-control.md",
+      "sha256": "9edd6836450185a181f0ee3bff1c63d3b3b438022c4b6061e023264396dd66b0",
+      "size": 8764
+    },
+    "skills/agentix-knowledge/references/reinforcement-learning/rl-dqn-variants.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826081824313846,
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-dqn-variants.md",
+      "sha256": "d8a8eb7e7d66caa9ed4f94755243e97659b38191924bfdec69158085cf401406",
+      "size": 8365
+    },
+    "skills/agentix-knowledge/references/reinforcement-learning/rl-dynamic-programming-bandits.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826081785313790,
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-dynamic-programming-bandits.md",
+      "sha256": "23b43a4976ba42419b720aa5cb8f279778110b72fee6fa620c636366455509f0",
+      "size": 7107
+    },
+    "skills/agentix-knowledge/references/reinforcement-learning/rl-environments-reproducibility.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826149976439116,
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-environments-reproducibility.md",
+      "sha256": "89c867a7ce81b51f9780d48fe3f98594d6cc5edfffcfeee3fc792d3dc026d724",
+      "size": 8111
+    },
+    "skills/agentix-knowledge/references/reinforcement-learning/rl-mdp-bellman.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826081764313760,
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-mdp-bellman.md",
+      "sha256": "60622ae42e7683d341a1f8097f8c68263987def2c357e45f663a3b44a7840f80",
+      "size": 6512
+    },
+    "skills/agentix-knowledge/references/reinforcement-learning/rl-monte-carlo-td.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826081801313813,
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-monte-carlo-td.md",
+      "sha256": "3b8b415f4262b35c432ed1189650ad030da9a6c7026c3b6e5f34960f4dd4f922",
+      "size": 6870
+    },
+    "skills/agentix-knowledge/references/reinforcement-learning/rl-policy-gradients-ppo.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826488275693993,
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-policy-gradients-ppo.md",
+      "sha256": "197a914834adab72d034ecf690a7b93805e285c1b68531cab8d9057f5b5610e5",
+      "size": 8471
+    },
+    "skills/agentix-knowledge/references/reinforcement-learning/rl-ppo-dqn.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797782199561235851,
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-ppo-dqn.md",
+      "sha256": "eda71145aec59d08230c383ec4df1b519d5d3bef9d4e33df51dd13bbb444b5cc",
+      "size": 3721
+    },
+    "skills/agentix-knowledge/references/reinforcement-learning/rl-reward-advanced.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826149943439043,
+      "path": "skills/agentix-knowledge/references/reinforcement-learning/rl-reward-advanced.md",
+      "sha256": "c13dcf6a9187e86e1b697db3c5cbd9719fa5c7d2ba1ee52552704e899a8e976c",
+      "size": 7876
+    },
+    "skills/agentix-knowledge/references/research/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781678418087414,
+      "path": "skills/agentix-knowledge/references/research/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/research/research-experimental-design.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921212442497750,
+      "path": "skills/agentix-knowledge/references/research/research-experimental-design.md",
+      "sha256": "c16410d3c665732f2c4dfd43badb3e9b9097b323066c7071ca8c2e56eaaa12db",
+      "size": 15084
+    },
+    "skills/agentix-knowledge/references/research/research-methodology-reproducibility.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921266071649489,
+      "path": "skills/agentix-knowledge/references/research/research-methodology-reproducibility.md",
+      "sha256": "2bd1f64ca2fb8c5a3303a5769fb41f235215c2d5672aa894f33428853e38f8bc",
+      "size": 15222
+    },
+    "skills/agentix-knowledge/references/research/research-numerical-integration-odes.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921266086650179,
+      "path": "skills/agentix-knowledge/references/research/research-numerical-integration-odes.md",
+      "sha256": "5ab7dd7316a061e711acc35733d2c6c57df315f9a1da70c7df42cdcecf6a53d1",
+      "size": 12828
+    },
+    "skills/agentix-knowledge/references/research/research-scientific-computing-arrays.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921300068527024,
+      "path": "skills/agentix-knowledge/references/research/research-scientific-computing-arrays.md",
+      "sha256": "dad344478c9eab9d3d329d8c15f84cb4fb0580bf6d2b550a84ac53989a44f56d",
+      "size": 13601
+    },
+    "skills/agentix-knowledge/references/research/research-statistical-evaluation.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921300086528165,
+      "path": "skills/agentix-knowledge/references/research/research-statistical-evaluation.md",
+      "sha256": "f7bb0147f892dfc836553115d52e26b8d08f910daeaaa0a713cf984a43d90c42",
+      "size": 14146
+    },
+    "skills/agentix-knowledge/references/responsible-ai/safety-agent-evaluation.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797919502497219820,
+      "path": "skills/agentix-knowledge/references/responsible-ai/safety-agent-evaluation.md",
+      "sha256": "eebf0122c801706aea9208c1d7b57b38e6820fcd0b6119d1bc6065e47691cec9",
+      "size": 5237
+    },
+    "skills/agentix-knowledge/references/responsible-ai/safety-hallucination-injection.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797919453378132677,
+      "path": "skills/agentix-knowledge/references/responsible-ai/safety-hallucination-injection.md",
+      "sha256": "66d0a1ee4895e0cb26ab11c52cb6e442205f8c4b4d87ba3b249da51353f8b547",
+      "size": 6382
+    },
+    "skills/agentix-knowledge/references/responsible-ai/safety-security-responsible-ai.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797919453478090332,
+      "path": "skills/agentix-knowledge/references/responsible-ai/safety-security-responsible-ai.md",
+      "sha256": "151ebcbfa1ec1e8fe18a5a8054c2001708a80671fe8c01035cf10b0cd4b6a2bc",
+      "size": 6261
+    },
+    "skills/agentix-knowledge/references/robotics/robotics-state-estimation-control.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921712054928510,
+      "path": "skills/agentix-knowledge/references/robotics/robotics-state-estimation-control.md",
+      "sha256": "fa1c45c372b7fb2b0a5d22db7de90300dfbbcf958e99f0f61bc4adf505bf518e",
+      "size": 12081
+    },
+    "skills/agentix-knowledge/references/security/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781074506984307,
+      "path": "skills/agentix-knowledge/references/security/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/survival-analysis/survival-kaplan-meier-cox.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921712184934309,
+      "path": "skills/agentix-knowledge/references/survival-analysis/survival-kaplan-meier-cox.md",
+      "sha256": "d8769221c2b49aa9a813dcf592895dd320e1fe03cd92c12da57181dafa9c869d",
+      "size": 12177
+    },
+    "skills/agentix-knowledge/references/testing/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781074507207959,
+      "path": "skills/agentix-knowledge/references/testing/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/testing/se-testing-data-ml-systems.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921394213596537,
+      "path": "skills/agentix-knowledge/references/testing/se-testing-data-ml-systems.md",
+      "sha256": "bde05bd1e297da9f3e2d5b301a5e7c5cedeacb93f98aec29d5a0328ab046e6af",
+      "size": 10022
+    },
+    "skills/agentix-knowledge/references/time-series/ts-advanced-probabilistic.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826488316694194,
+      "path": "skills/agentix-knowledge/references/time-series/ts-advanced-probabilistic.md",
+      "sha256": "9cd1f490ceff0c0322e52c64225f833a2aecad6d9a01f3d3f939741aeb1db9fb",
+      "size": 8301
+    },
+    "skills/agentix-knowledge/references/time-series/ts-arima-state-space.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826232933658887,
+      "path": "skills/agentix-knowledge/references/time-series/ts-arima-state-space.md",
+      "sha256": "50e5cac8c87f645b23bf8a1584c60311ede5ecfefb8c61cd53210bf755571ed8",
+      "size": 8093
+    },
+    "skills/agentix-knowledge/references/time-series/ts-dl-forecasting.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826488360694410,
+      "path": "skills/agentix-knowledge/references/time-series/ts-dl-forecasting.md",
+      "sha256": "e57eee46782665047bbbe2c1bca09d8b2aa13004e34ef1d1dbe4ca55d5cfd37d",
+      "size": 8863
+    },
+    "skills/agentix-knowledge/references/time-series/ts-exponential-smoothing.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826232904658799,
+      "path": "skills/agentix-knowledge/references/time-series/ts-exponential-smoothing.md",
+      "sha256": "f28fa5ea449852ffe4df7339f49595c62d9345731764d7835cafb3196d601f86",
+      "size": 6741
+    },
+    "skills/agentix-knowledge/references/time-series/ts-forecast-evaluation.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826287004836924,
+      "path": "skills/agentix-knowledge/references/time-series/ts-forecast-evaluation.md",
+      "sha256": "a410ee6fdb717e073820e4b3fb873a4f4454dcceaa76428acb3071db26e373d7",
+      "size": 8378
+    },
+    "skills/agentix-knowledge/references/time-series/ts-foundations-stationarity.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826232883658734,
+      "path": "skills/agentix-knowledge/references/time-series/ts-foundations-stationarity.md",
+      "sha256": "af4641d2b0593d2131288b24250e35009bcc9a03b14b7bf4c0c4db5767f248ab",
+      "size": 8280
+    },
+    "skills/agentix-knowledge/references/time-series/ts-ml-forecasting.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797826488396694587,
+      "path": "skills/agentix-knowledge/references/time-series/ts-ml-forecasting.md",
+      "sha256": "2b71cf497612906c2d962cb03801f20d97a7adc2ee279e5ae7647da7b710ef2f",
+      "size": 8013
+    },
+    "skills/agentix-knowledge/references/time-series/ts-temporal-validation.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797782199561994297,
+      "path": "skills/agentix-knowledge/references/time-series/ts-temporal-validation.md",
+      "sha256": "1b23e3a367d5e1eca769c0ad2d45615bc992c81b84c6d6ae80088c6ce8d17412",
+      "size": 3733
+    },
+    "skills/agentix-knowledge/references/troubleshooting/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781074507207959,
+      "path": "skills/agentix-knowledge/references/troubleshooting/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "skills/agentix-knowledge/references/troubleshooting/se-debugging-ml-data-pipelines.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797921394248599421,
+      "path": "skills/agentix-knowledge/references/troubleshooting/se-debugging-ml-data-pipelines.md",
+      "sha256": "795070105877fe32abb7abb2241b9de2bdd457b64c54cdd8052132e83e0094fd",
+      "size": 10998
+    },
+    "skills/agentix-knowledge/schemas/knowledge.schema.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797781796282546307,
+      "path": "skills/agentix-knowledge/schemas/knowledge.schema.json",
+      "sha256": "59c3993cea2638ebd0830e5f8ce14f87c7f0e5e2123f10de6a6ef9cc2ab17fe1",
+      "size": 4019
+    },
+    "skills/agentix-knowledge/scripts/common.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797782526770570753,
+      "path": "skills/agentix-knowledge/scripts/common.py",
+      "sha256": "095bc98209e7e065dae62045b13b175b2a003ab92a17fbbec603d7fd4540b650",
+      "size": 12438
+    },
+    "skills/agentix-knowledge/scripts/index.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797781796321369007,
+      "path": "skills/agentix-knowledge/scripts/index.py",
+      "sha256": "95bfb3f448b39e27adf3369884477285024e81b00d0b4e2ec41d8bfefd926328",
+      "size": 1817
+    },
+    "skills/agentix-knowledge/scripts/search.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797784528007980826,
+      "path": "skills/agentix-knowledge/scripts/search.py",
+      "sha256": "103c9660993275e6ed590843517cc026b135bddf0b48918324452a536575edf2",
+      "size": 11987
+    },
+    "skills/agentix-knowledge/scripts/validate.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797781796322369004,
+      "path": "skills/agentix-knowledge/scripts/validate.py",
+      "sha256": "2aa6def33acca27c4b189a6ff808934c1cb01e7871fb12dc9fc4c247c87ee897",
+      "size": 1374
+    },
+    "skills/agentix-knowledge/taxonomy.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797781678413132360,
+      "path": "skills/agentix-knowledge/taxonomy.json",
+      "sha256": "fb8586b927d0f39f3092a098e471ddd2c386a72fc4456e3c7fe10d375ee089d9",
+      "size": 16460
+    },
+    "skills/agentix-knowledge/templates/knowledge-entry.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797781796282969651,
+      "path": "skills/agentix-knowledge/templates/knowledge-entry.md",
+      "sha256": "3b07e8f7c7b4e20b223e159f442d12db0ed2ae9cd44a4b8c03b2146ce78755f0",
+      "size": 1093
+    },
+    "skills/diminn-workflow/SKILL.md": {
+      "file_type": "text",
+      "language": "markdown",
+      "mtime_ns": 1797654734970492508,
+      "path": "skills/diminn-workflow/SKILL.md",
+      "sha256": "f7331279c307cf865fd09336281c46a40cb381607e0bb62eac2c1aae5d324105",
+      "size": 7510
+    },
+    "tests/flowmap/.gitkeep": {
+      "file_type": "text",
+      "language": "other",
+      "mtime_ns": 1797781074508668030,
+      "path": "tests/flowmap/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "tests/flowmap/test_changes.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797956750294695614,
+      "path": "tests/flowmap/test_changes.py",
+      "sha256": "33d6f90eb8e40aff18dc71c3ebab4aad316398405d7c5194453ae5a6b759099f",
+      "size": 14428
+    },
+    "tests/flowmap/test_cli_integration.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797957511199382976,
+      "path": "tests/flowmap/test_cli_integration.py",
+      "sha256": "1626c6530bcba2432a34859b60ac772d385c31f5ba198a2da8b168bb713a926b",
+      "size": 4086
+    },
+    "tests/flowmap/test_context.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797956946644625756,
+      "path": "tests/flowmap/test_context.py",
+      "sha256": "b162db5897bd9c47b6c2a15a86ba499f99c35234c264e271f3d450daffa4099b",
+      "size": 15352
+    },
+    "tests/flowmap/test_dependencies.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797956946067613670,
+      "path": "tests/flowmap/test_dependencies.py",
+      "sha256": "ab643d4c70bbdbd31c72b85b49af6a1c0959f1962c7813413c2d4ad2639900c2",
+      "size": 15948
+    },
+    "tests/flowmap/test_drift.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797957212478641468,
+      "path": "tests/flowmap/test_drift.py",
+      "sha256": "17e5d939970e971462ece6677ee56344067701b9754311ee8076f132d91152a6",
+      "size": 12615
+    },
+    "tests/flowmap/test_freshness.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797956734358786829,
+      "path": "tests/flowmap/test_freshness.py",
+      "sha256": "a7776641b5e751e29ecf5d1b03394d1c2dbca527120eaa225bc83614668afb29",
+      "size": 20819
+    },
+    "tests/flowmap/test_handoff.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797956946634625547,
+      "path": "tests/flowmap/test_handoff.py",
+      "sha256": "bdc1f79597bb3dcc04443a0742cab05075b011c0d78c717ae3e3276f04e875bf",
+      "size": 17053
+    },
+    "tests/flowmap/test_impact.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797956946085614047,
+      "path": "tests/flowmap/test_impact.py",
+      "sha256": "d4792bb583e806cc366c449f85e7cd1412db81e72aa6fd65068262f5139699cb",
+      "size": 15587
+    },
+    "tests/flowmap/test_security.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797957328418597573,
+      "path": "tests/flowmap/test_security.py",
+      "sha256": "b281a082f5ce95faaae9379c9d2271cb2e1f335dc80a9b90c58acf6a2a4e48e8",
+      "size": 6797
+    },
+    "tests/flowmap/test_symbols.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797956757928176620,
+      "path": "tests/flowmap/test_symbols.py",
+      "sha256": "a22cbdf8c47cc2880787694c9e5eb39882c0ba3e709a915babfe2e15e40a841a",
+      "size": 29116
+    },
+    "tests/flowmap/test_sync.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797957212452654144,
+      "path": "tests/flowmap/test_sync.py",
+      "sha256": "394342b1b6647dcad02c53ac335f73114877ec1c92affe37d77cf8834d93f1d5",
+      "size": 21020
+    },
+    "tests/integration/test_adapter.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958396608979948,
+      "path": "tests/integration/test_adapter.py",
+      "sha256": "867cedd93b9de69974b9f9d25d109a3a188ea502d4c51fa14a0bb7333897064e",
+      "size": 16668
+    },
+    "tests/integration/test_checkpoints.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958577137548919,
+      "path": "tests/integration/test_checkpoints.py",
+      "sha256": "f3fbf2664ddb5f3b723da72adc3bd35221535369c27e79e54ab8c4f469a2dff6",
+      "size": 21937
+    },
+    "tests/integration/test_cli.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958788484751336,
+      "path": "tests/integration/test_cli.py",
+      "sha256": "da361ec1f64e2ea3a038ae0b2d5ecd4d20e33dc3ecf12f14abb3cad9895d82b5",
+      "size": 3511
+    },
+    "tests/integration/test_context_budget.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958405999935717,
+      "path": "tests/integration/test_context_budget.py",
+      "sha256": "d3aa16d55f1d70e271958bd95bf9733c708fbff133b1957f3c9bc72651a10464",
+      "size": 26159
+    },
+    "tests/integration/test_coordination.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958577155548911,
+      "path": "tests/integration/test_coordination.py",
+      "sha256": "a8bb3892511d5265b3df8cf2c98c596e64610e2bd8eeb887f6752e16e1952d6e",
+      "size": 11335
+    },
+    "tests/integration/test_knowledge_lifecycle.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797782422168521156,
+      "path": "tests/integration/test_knowledge_lifecycle.py",
+      "sha256": "ed36bff1744f6a518c0c11796f32deca4dac5457f538d19dd96eecdb9f45a512",
+      "size": 1663
+    },
+    "tests/integration/test_mcp_readonly.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958389583015011,
+      "path": "tests/integration/test_mcp_readonly.py",
+      "sha256": "d6d6fed4e6a87e37556983b63f6a6eeb77ac81864973f2b4b6a7a6e1244719f1",
+      "size": 15668
+    },
+    "tests/integration/test_platforms.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958389575015052,
+      "path": "tests/integration/test_platforms.py",
+      "sha256": "0ee8aebd80e2f66a0ff8221d19206e9498608b5ae8642236cd9e9cea43d145c4",
+      "size": 8944
+    },
+    "tests/integration/test_routing.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797958402697950933,
+      "path": "tests/integration/test_routing.py",
+      "sha256": "7fda4c6dd6f21e2c3cec2b33731025906dec7c4a1ecd5ab96922086089005bc2",
+      "size": 15953
+    },
+    "tests/integration/test_scaffold.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797823909327481707,
+      "path": "tests/integration/test_scaffold.py",
+      "sha256": "007b33f7210556347618cabd15072d095d15bb7c2300a612ba020d1d8a589880",
+      "size": 4158
+    },
+    "tests/knowledge/scenarios-data-infra.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797827672156234388,
+      "path": "tests/knowledge/scenarios-data-infra.json",
+      "sha256": "50d05fd10d063655c7b3bad6b3c7918e5233b76ba05f26dc41f75a5e8379cbe6",
+      "size": 5118
+    },
+    "tests/knowledge/scenarios-foundation.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797784480835703829,
+      "path": "tests/knowledge/scenarios-foundation.json",
+      "sha256": "8685bbfd9c42787f582de97f77ca9af556853b9c0b2c96aaf5f986fb128e718a",
+      "size": 3294
+    },
+    "tests/knowledge/scenarios-genai-agents.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797919554393260363,
+      "path": "tests/knowledge/scenarios-genai-agents.json",
+      "sha256": "091fab712d1c65765d6d261c9b3d5b625fb857e3a6a4e00733dffeb01328de39",
+      "size": 5236
+    },
+    "tests/knowledge/scenarios-ml-dl.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797824533619575735,
+      "path": "tests/knowledge/scenarios-ml-dl.json",
+      "sha256": "604b2def7d34718ab31e4280d7420b1b07ba93ba4e3c2623866314cc68abf1d4",
+      "size": 5624
+    },
+    "tests/knowledge/scenarios-phase-2-10.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797921147555700017,
+      "path": "tests/knowledge/scenarios-phase-2-10.json",
+      "sha256": "3eaa6d7df1d03768b4aeb08a27922e2bc10e449d9af51e3d5907967ccfe48a22",
+      "size": 11323
+    },
+    "tests/knowledge/scenarios-specialized-ai.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797826330934999523,
+      "path": "tests/knowledge/scenarios-specialized-ai.json",
+      "sha256": "55312e5783a4828fdb23d6f1d3882565dc095ab9a35f4ebd122835c874e1d90d",
+      "size": 5268
+    },
+    "tests/knowledge/scenarios.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797782325841942752,
+      "path": "tests/knowledge/scenarios.json",
+      "sha256": "ec4126bc8be111fe1b428fcfd663cf3a12f4a96b14b8681a4f81f74b7a3b6304",
+      "size": 2431
+    },
+    "tests/knowledge/test_benchmark.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797784606305415496,
+      "path": "tests/knowledge/test_benchmark.py",
+      "sha256": "7bb494fe858ba33b4227825af9d664023663d0fbccc94af6cbc3e038143c82ee",
+      "size": 2465
+    },
+    "tests/knowledge/test_data_infra.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797827672226231393,
+      "path": "tests/knowledge/test_data_infra.py",
+      "sha256": "470eac4a451805ef515c5e0613aed4fcbeb20ff92b1c1a889b2273b18a4f1fa1",
+      "size": 3474
+    },
+    "tests/knowledge/test_genai_agents.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797919554491231106,
+      "path": "tests/knowledge/test_genai_agents.py",
+      "sha256": "f3ba19f3b0e0d47b66a10553b9edc680e5e5e4fa7f5571868c28913bb615e6ec",
+      "size": 2784
+    },
+    "tests/knowledge/test_knowledge.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797782515490675758,
+      "path": "tests/knowledge/test_knowledge.py",
+      "sha256": "8d95315b860e584e286f1cf438ea587b42afc63889a42b9311953e5a7288735c",
+      "size": 13943
+    },
+    "tests/knowledge/test_ml_dl.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797824622706994394,
+      "path": "tests/knowledge/test_ml_dl.py",
+      "sha256": "f53b5889006e493071ac68b8661e892d7cbcd00b6f3083abef6c4f99e9119fb3",
+      "size": 3035
+    },
+    "tests/knowledge/test_phase_2_10.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797921185796415240,
+      "path": "tests/knowledge/test_phase_2_10.py",
+      "sha256": "838a8ca335299f391675bd04bd18aa7c4634ee70f45320e48c2e31eabc1468dd",
+      "size": 2724
+    },
+    "tests/knowledge/test_relevance.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797921611510459998,
+      "path": "tests/knowledge/test_relevance.py",
+      "sha256": "1522afdf20c6e3a1943227bfa6b2db5667b7ea98ab129550220e94fd47593f29",
+      "size": 3995
+    },
+    "tests/knowledge/test_specialized_ai.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797827836964106387,
+      "path": "tests/knowledge/test_specialized_ai.py",
+      "sha256": "06d5ad8ab238da7bad090f1aadb47a507a20183f214de79f221aab160fc8836e",
+      "size": 3880
+    },
+    "tests/numerical/data-infra-examples.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797827672000241064,
+      "path": "tests/numerical/data-infra-examples.json",
+      "sha256": "99d8f2626e2ef8370eec0f0d09668ee7093380304d6327b44d299d211d7529f9",
+      "size": 3977
+    },
+    "tests/numerical/genai-agents-examples.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797919554210314995,
+      "path": "tests/numerical/genai-agents-examples.json",
+      "sha256": "3bbcdaa2d2843afcdbfcd875fd5437be31bd93ba255f20a3530e3cba63367985",
+      "size": 3624
+    },
+    "tests/numerical/ml-dl-examples.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797824832955989600,
+      "path": "tests/numerical/ml-dl-examples.json",
+      "sha256": "18513a9bc32d680f47f628cc24c52b5369f05ec1007c32f1ccb3ad0b1aa0a073",
+      "size": 4850
+    },
+    "tests/numerical/phase-2-8-examples.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797921491764231585,
+      "path": "tests/numerical/phase-2-8-examples.json",
+      "sha256": "b9ba9d21e67c4a31efe3a3d7845bc2391769206ffa571e7070537532839b5598",
+      "size": 2141
+    },
+    "tests/numerical/phase-2-9-examples.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797921491789230466,
+      "path": "tests/numerical/phase-2-9-examples.json",
+      "sha256": "ec28d6f7accf0c8a9f0b658270a43b6a14a994e8c52a695f167bbb848432d530",
+      "size": 2661
+    },
+    "tests/numerical/specialized-ai-examples.json": {
+      "file_type": "text",
+      "language": "json",
+      "mtime_ns": 1797826330864999252,
+      "path": "tests/numerical/specialized-ai-examples.json",
+      "sha256": "e9db292d30e1155d643a6656aee30df4c22346aa14b14097276be40e61f65368",
+      "size": 4639
+    },
+    "tests/numerical/test_data_infra.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797827672077237769,
+      "path": "tests/numerical/test_data_infra.py",
+      "sha256": "227cf7b0985a8f97b406f23b133332567c09588f131cf9ab035194f6084001a2",
+      "size": 3025
+    },
+    "tests/numerical/test_foundation.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797783660131235702,
+      "path": "tests/numerical/test_foundation.py",
+      "sha256": "f22a9b1805585f3bd2d4ca6969599c1b5552843cca6cea53562d7b5da0914115",
+      "size": 1352
+    },
+    "tests/numerical/test_genai_agents.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797919554298288723,
+      "path": "tests/numerical/test_genai_agents.py",
+      "sha256": "344bfb3677e4d2e20e12fb727b0ad28f6ea86fedcf65c892bf33d0235a6a9dec",
+      "size": 3661
+    },
+    "tests/numerical/test_ml_dl.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797823852122472677,
+      "path": "tests/numerical/test_ml_dl.py",
+      "sha256": "fb6f7b8c15ad2e99d3af09a3505686d012c36d522907b31ed06fce85ab38cb46",
+      "size": 830
+    },
+    "tests/numerical/test_phase_2_8.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797921778313160440,
+      "path": "tests/numerical/test_phase_2_8.py",
+      "sha256": "ae07aff5d054939e46ea801f2b125858e2a4eec0c527cbf373a6c491c3b51ba0",
+      "size": 2134
+    },
+    "tests/numerical/test_phase_2_9.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797921147542697529,
+      "path": "tests/numerical/test_phase_2_9.py",
+      "sha256": "971f5caac31a79a38ece001ec3db3080c0d7f6e39b4fc86ac65fb7d2bf00e0bd",
+      "size": 1225
+    },
+    "tests/numerical/test_specialized_ai.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797826330898999384,
+      "path": "tests/numerical/test_specialized_ai.py",
+      "sha256": "6c50bf4f48385275bfe0e68e6d463e09426f6a34a3bdd4a29ca4b337b85ea2c6",
+      "size": 1155
+    },
+    "tests/recovery/test_checkpoints.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960542162611731,
+      "path": "tests/recovery/test_checkpoints.py",
+      "sha256": "a21328f2d8f88b35f413bb51a456c190f81b0c751591f7b982e28f7938faa213",
+      "size": 15131
+    },
+    "tests/recovery/test_compaction.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797959993093583855,
+      "path": "tests/recovery/test_compaction.py",
+      "sha256": "f58cbb51af71cfda78e9dba23d282b229e998188c1d6b276767e9100325ccccb",
+      "size": 17900
+    },
+    "tests/recovery/test_conflicts.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960036958964810,
+      "path": "tests/recovery/test_conflicts.py",
+      "sha256": "261ff97d9152bec38d93f8506b91920358e1ae6e6d4a3b6b8fd4608d0ab99675",
+      "size": 11979
+    },
+    "tests/recovery/test_handoff.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797959997204524389,
+      "path": "tests/recovery/test_handoff.py",
+      "sha256": "a440b270f6b6c6eaea5842f0f3eaa107cbfa35242b737b7d1a19dc65b84cb820",
+      "size": 22018
+    },
+    "tests/recovery/test_integration.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960559559467690,
+      "path": "tests/recovery/test_integration.py",
+      "sha256": "f81af272c356bd20ef263712fc53c50bfd7a7955c2c066f260165884495899b9",
+      "size": 6441
+    },
+    "tests/recovery/test_memory.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960025898117742,
+      "path": "tests/recovery/test_memory.py",
+      "sha256": "d48c0a4b2644d0164c5d9b4160caed96391df7a2eab59a14518a16df4c5a7661",
+      "size": 16496
+    },
+    "tests/recovery/test_recovery.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960180833147875,
+      "path": "tests/recovery/test_recovery.py",
+      "sha256": "4227f01671088eff76e7577adc8d97c52b03920b8d0c548cb56f3f1a1b22c067",
+      "size": 22756
+    },
+    "tests/recovery/test_security.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960538107645575,
+      "path": "tests/recovery/test_security.py",
+      "sha256": "3765f60f9c975c2fc84174093e19ac730636da3ac369886164831ea58e9ab4b6",
+      "size": 10596
+    },
+    "tests/recovery/test_snapshot_memory.py": {
+      "file_type": "text",
+      "language": "python",
+      "mtime_ns": 1797960036938965084,
+      "path": "tests/recovery/test_snapshot_memory.py",
+      "sha256": "981785686384b1de15ef7bcd148ca739d6c3fe8d5f90d43925b462dee050371a",
+      "size": 13982
+    }
+  },
+  "generated_at": "2026-12-22T17:32:00Z",
+  "generation_status": "complete",
+  "generator_version": "0.3.0",
+  "git": {
+    "branch": "main",
+    "detached": false,
+    "dirty": true,
+    "head": "ab8bdaaf1cc9c8131c5b904f7306d039fb5f14f5",
+    "is_git_repo": true,
+    "unborn": false
+  },
+  "limitations": [
+    "Human-authored artifacts (.agentix/{INDEX.md,PROJECT_CONTEXT.md,ARCHITECTURE.mmd,FILE_MAP.json,STATE.json,DECISIONS.md,HANDOFF.md}) are never modified.",
+    "Replacing individual files with os.replace is not a single kernel multi-file transaction; .agentix/snapshots/.sync-in-progress.json detects interrupted updates and triggers full recovery rebuild.",
+    "Static analysis does not execute repository code and cannot capture dynamic imports, reflection, or runtime state."
+  ],
+  "repository_id": "Agentix",
+  "schema_version": 1,
+  "source_snapshot_id": "3d09fdd1086ccaae523a976067ce988a58f787c3319d6c02d081d7b5f813e226",
+  "stats": {
+    "bytes_read": 645777,
+    "cycles_count": 0,
+    "edges_total": 5883,
+    "files_deleted": 0,
+    "files_enumerated": 492,
+    "files_hashed": 492,
+    "files_parsed": 53,
+    "files_reused": 439,
+    "imports_extracted": 931,
+    "nodes_total": 5000,
+    "parse_errors": 0,
+    "symbols_extracted": 4815,
+    "truncated": false,
+    "unresolved_count": 0
+  },
+  "sync_mode": "incremental"
+}

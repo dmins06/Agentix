@@ -1,20 +1,23 @@
 flowchart TD
     W[Preserved workflow v1.2]
-    K[Knowledge schema taxonomy and 187 entries]
-    E[Standard-library validation indexing and lexical search]
-    C[Generated catalog index and coverage]
-    M[Manual maps state handoff and task manifest]
-    T[CPU test suites: knowledge integration numerical and safety]
-    G[Optional RTX 3050 CUDA checks and Phase 2.8 benchmarks]
-    B[Phase 2.10 unified 145-vs-187 retrieval context perf and safety evals]
-    D[Source ledgers QA audit and Phase 2 completion reports]
-    W --> E
-    W --> M
-    K --> E
-    E --> C
+    I[Phase 4 integration layer: 13 stdlib modules and CLI]
+    R[Phase 5 context recovery engine: 10 stdlib modules]
+    K[Knowledge engine and 187 verified entries]
+    F[Phase 3 FlowMap engine: 13 stdlib modules]
+    G[Generated snapshot symbols deps arch and handoff]
+    P[Platform adapters and read-only MCP prototype]
+    M[Human-authored FlowMap maps state and decisions]
+    T[Recovery integration FlowMap knowledge numerical and CUDA tests]
+    W --> I
+    I --> R
+    I --> K
+    I --> F
+    I --> P
+    R --> F
+    R --> K
+    F --> G
+    I --> M
+    T --> R
+    T --> I
     T --> K
-    T --> E
-    G --> K
-    B --> E
-    D --> K
-    D --> M
+    T --> F

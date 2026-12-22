@@ -1,0 +1,20 @@
+flowchart TD
+    A[Task Description Files and Symbols]
+    B[19-Category Multi-Domain Classifier]
+    C[Skip Retrieval for Trivial Tasks]
+    D[Focused EN and VI Knowledge Queries]
+    E[Verified Progressive Retrieval]
+    F[Honest Gap Reporting on No Results]
+    G[Priority 0-4 Assembly and Dedup]
+    H[Dynamic Budget Allocator Bytes or Tokens]
+    I[Insufficient Budget or Stale Rejection]
+    J[Provenance-Tagged Context Pack]
+    A --> B
+    B -->|Trivial| C
+    B -->|Technical| D
+    D --> E
+    E -->|Empty| F
+    E --> G
+    G --> H
+    H -->|Overflow Mandatory| I
+    H -->|Fits| J

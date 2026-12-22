@@ -1,0 +1,18 @@
+flowchart TD
+    A[Task Description and Constraints]
+    B[State Manager and Evidence Freshness]
+    C[Context Selector 9-Tier Priority]
+    D[Optional Read-Only Knowledge Search]
+    E[Deduplication and Secret Redaction]
+    F[Strict Byte Budget Allocation]
+    G[Insufficient Budget or Stale Rejection]
+    H[Provenance-Tagged Context Pack]
+    I[Generated Handoff Markdown]
+    A --> C
+    B --> C
+    D --> C
+    C --> E
+    E --> F
+    F -->|Exceeds Mandatory| G
+    F -->|Fits| H
+    B --> I

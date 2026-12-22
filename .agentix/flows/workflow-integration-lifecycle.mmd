@@ -1,0 +1,19 @@
+flowchart TD
+    A[User Task and Project Root]
+    B[Session Start Freshness Check]
+    C[diminn-workflow v1.2 Unchanged Order]
+    D[Integration Adapter and Approval Gates]
+    E[Knowledge Router and Context Assembler]
+    F[FlowMap Impact and Drift Analysis]
+    G[Idempotent Lifecycle Checkpoints]
+    H[Multi-Agent Ownership and Handoff]
+    I[Explicit Approval Required for Writes and Git]
+    A --> B
+    B --> D
+    C --> G
+    D --> E
+    D --> F
+    E --> G
+    F --> G
+    G --> H
+    G -->|Write or Git Mutation| I

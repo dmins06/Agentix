@@ -24,10 +24,18 @@ The [coverage tracker](../skills/agentix-knowledge/COVERAGE.md) is generated fro
 
 The [Phase 2.10 evaluation](phase-2.10-report.md) completes Phase 2 using repository-authored labels; independent human review and controlled end-to-end agent experiments remain future work.
 
-## Phase 3 — FlowMap automation (recommended next)
+## Phase 3 — FlowMap automation (completed)
 
-Define freshness semantics against real Git baselines, then implement incremental detection for committed, staged, unstaged and untracked additions, modifications, renames and removals. Test unborn repositories, missing baselines and inconsistent mappings. Architectural interpretation still requires review.
+Implemented the lightweight stdlib-only FlowMap Automation Engine (`version 0.3.0`, 13 modules, 3 schemas, unified `flowmap.py` CLI): read-only Git freshness checking (with non-Git fallback), NUL-delimited changed-file detection, Python AST + lexical symbol mapping, pure-Python adjacency-list dependency graph, change impact analysis, incremental-vs-full-equivalent synchronization, human-preserving drift detection, evidence-gated state/handoff generation, and byte-budgeted context selection. See [Phase 3 report](phase-3-report.md) and [FlowMap guide](guides/flowmap-automation.md).
 
-## Phase 4 — Runtime integration (planned)
+## Phase 4 — Workflow & runtime integration (completed)
 
-Verify skill discovery and explicit lifecycle use in Antigravity. Recover real tasks across sessions, test interactions and measure outcomes against a documented baseline before adding further automation or dependencies.
+Implemented the thin stdlib-only `integration/` layer (`version 0.4.0`, 13 modules, unified `python3 -m integration.cli`): skill integration contracts, deny-all `ApprovalPolicy`, cached `AgentixAdapter`, EN/VI 19-category knowledge router, dynamic `bytes`/`tokens` budget allocator + Priority `0..4` context assembler, exact `diminn-workflow` v1.2 lifecycle mapping + 9 idempotent checkpoints, lightweight multi-agent coordination contracts, platform capability adapters (Antigravity live probe + Codex/Claude/Gemini unverified descriptors), and an optional 9-tool read-only MCP `stdlib-stdio-prototype`. See [Phase 4 report](phase-4-report.md) and [workflow integration guide](guides/workflow-integration.md).
+
+## Phase 5 — Context recovery (completed)
+
+Implemented the pure-stdlib `integration/recovery/` Context Recovery Engine (`version 0.5.0`, 10 modules) and extended `python3 -m integration.cli` with `memory`, `recovery`, and `handoff` subcommands: session memory, `fcntl.flock`-guarded chained checkpoints, zero-LLM compaction (12 mandatory fields), snapshot-aware selective invalidation (5 memory / 7 test-freshness states), 11-category conflict detection, portable cross-agent handoffs, and a 15-step strictly read-only recovery planner. See [Phase 5 report](phase-5-report.md), [context recovery guide](guides/context-recovery.md), and [session handoff guide](guides/session-handoff.md).
+
+## Phase 6 — Controlled end-to-end agent evaluation (next)
+
+Run blinded Configurations A–E across held-out coding and interrupted-task scenarios measuring actual LLM token usage, wall-clock time, task pass rate, duplicate work, and approval compliance. (Phase 7: release packaging with PolyForm Noncommercial 1.0.0, concise README, cross-platform installer, cleanup.)

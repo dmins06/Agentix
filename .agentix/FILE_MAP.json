@@ -30,7 +30,25 @@
       "summary": "Manual project-map maintenance contract and reusable templates.",
       "paths": [
         "skills/agentix-flowmap/SKILL.md",
+        "skills/agentix-flowmap/references/automation-contract.md",
         "skills/agentix-flowmap/references/map-contract.md",
+        "skills/agentix-flowmap/references/static-analysis-limitations.md",
+        "skills/agentix-flowmap/schemas/dependency-graph.schema.json",
+        "skills/agentix-flowmap/schemas/snapshot.schema.json",
+        "skills/agentix-flowmap/schemas/symbol-map.schema.json",
+        "skills/agentix-flowmap/scripts/change_detector.py",
+        "skills/agentix-flowmap/scripts/check_freshness.py",
+        "skills/agentix-flowmap/scripts/context_selector.py",
+        "skills/agentix-flowmap/scripts/dependency_graph.py",
+        "skills/agentix-flowmap/scripts/detect_drift.py",
+        "skills/agentix-flowmap/scripts/file_fingerprint.py",
+        "skills/agentix-flowmap/scripts/flowmap.py",
+        "skills/agentix-flowmap/scripts/flowmap_common.py",
+        "skills/agentix-flowmap/scripts/handoff_builder.py",
+        "skills/agentix-flowmap/scripts/impact_analyzer.py",
+        "skills/agentix-flowmap/scripts/state_manager.py",
+        "skills/agentix-flowmap/scripts/symbol_mapper.py",
+        "skills/agentix-flowmap/scripts/sync_flowmap.py",
         "skills/agentix-flowmap/templates/ARCHITECTURE.mmd",
         "skills/agentix-flowmap/templates/DECISIONS.md",
         "skills/agentix-flowmap/templates/FILE_MAP.json",
@@ -52,10 +70,13 @@
         "README.md",
         "docs/architecture/agentix-evolution-proposals.md",
         "docs/architecture/agentix.mmd",
+        "docs/architecture/context-recovery.md",
+        "docs/architecture/flowmap-engine.md",
         "docs/architecture/knowledge-library.md",
         "docs/architecture/lifecycle.md",
         "docs/architecture/overview.md",
         "docs/architecture/workflow-import.md",
+        "docs/architecture/workflow-integration.md",
         "docs/evaluation/final-context-efficiency-results.json",
         "docs/evaluation/final-coverage-report.md",
         "docs/evaluation/final-performance-results.json",
@@ -93,8 +114,36 @@
         "docs/evaluation/phase-2.8-performance-results.json",
         "docs/evaluation/phase-2.8-sources.json",
         "docs/evaluation/phase-2.9-sources.json",
+        "docs/evaluation/phase-3-baseline.json",
+        "docs/evaluation/phase-3-context-results.json",
+        "docs/evaluation/phase-3-freshness-results.json",
+        "docs/evaluation/phase-3-impact-results.json",
+        "docs/evaluation/phase-3-incremental-results.json",
+        "docs/evaluation/phase-3-performance-results.json",
+        "docs/evaluation/phase-3-security-results.json",
+        "docs/evaluation/phase-4-baseline.json",
+        "docs/evaluation/phase-4-budget-results.json",
+        "docs/evaluation/phase-4-context-results.json",
+        "docs/evaluation/phase-4-integration-results.json",
+        "docs/evaluation/phase-4-mcp-results.json",
+        "docs/evaluation/phase-4-performance-results.json",
+        "docs/evaluation/phase-4-routing-results.json",
+        "docs/evaluation/phase-4-security-results.json",
+        "docs/evaluation/phase-5-baseline.json",
+        "docs/evaluation/phase-5-compaction-results.json",
+        "docs/evaluation/phase-5-conflict-results.json",
+        "docs/evaluation/phase-5-handoff-results.json",
+        "docs/evaluation/phase-5-interruption-results.json",
+        "docs/evaluation/phase-5-live-results.json",
+        "docs/evaluation/phase-5-performance-results.json",
+        "docs/evaluation/phase-5-recovery-results.json",
+        "docs/evaluation/phase-5-security-results.json",
+        "docs/evaluation/phase-5-snapshot-results.json",
         "docs/evaluation/retrieval-results.json",
+        "docs/guides/antigravity-integration.md",
+        "docs/guides/context-recovery.md",
         "docs/guides/data-infrastructure.md",
+        "docs/guides/flowmap-automation.md",
         "docs/guides/generative-ai-agents.md",
         "docs/guides/installation.md",
         "docs/guides/knowledge-search.md",
@@ -102,9 +151,11 @@
         "docs/guides/mathematics-statistics.md",
         "docs/guides/production-ai.md",
         "docs/guides/research-advanced-data-science.md",
+        "docs/guides/session-handoff.md",
         "docs/guides/specialized-ai.md",
         "docs/guides/usage.md",
         "docs/guides/validation.md",
+        "docs/guides/workflow-integration.md",
         "docs/phase-2-completion-report.md",
         "docs/phase-2-report.md",
         "docs/phase-2.10-report.md",
@@ -115,6 +166,9 @@
         "docs/phase-2.7-report.md",
         "docs/phase-2.8-report.md",
         "docs/phase-2.9-report.md",
+        "docs/phase-3-report.md",
+        "docs/phase-4-report.md",
+        "docs/phase-5-report.md",
         "docs/roadmap.md"
       ],
       "depends_on": [
@@ -135,20 +189,32 @@
         ".agentix/PROJECT_CONTEXT.md",
         ".agentix/STATE.json",
         ".agentix/flows/catalog-generation.mmd",
+        ".agentix/flows/context-recovery-memory.mmd",
         ".agentix/flows/context-recovery.mmd",
+        ".agentix/flows/cross-agent-handoff-security.mmd",
         ".agentix/flows/data-infra-validation.mmd",
+        ".agentix/flows/flowmap-ast-impact.mmd",
+        ".agentix/flows/flowmap-context-handoff.mmd",
+        ".agentix/flows/flowmap-freshness-sync.mmd",
         ".agentix/flows/foundation-validation.mmd",
         ".agentix/flows/genai-agents-lifecycle.mmd",
         ".agentix/flows/knowledge-ingestion.mmd",
         ".agentix/flows/knowledge-retrieval.mmd",
+        ".agentix/flows/knowledge-routing-context.mmd",
+        ".agentix/flows/mcp-trust-boundaries.mmd",
         ".agentix/flows/ml-dl-validation.mmd",
         ".agentix/flows/phase-2-completion-audit.mmd",
         ".agentix/flows/production-ai-hpc-validation.mmd",
         ".agentix/flows/search-engine.mmd",
         ".agentix/flows/session-lifecycle.mmd",
+        ".agentix/flows/snapshot-invalidation-conflicts.mmd",
         ".agentix/flows/source-verification.mmd",
         ".agentix/flows/specialized-ai-validation.mmd",
-        ".agentix/tasks/phase-2-completion.json"
+        ".agentix/flows/workflow-integration-lifecycle.mmd",
+        ".agentix/tasks/phase-2-completion.json",
+        ".agentix/tasks/phase-3.json",
+        ".agentix/tasks/phase-4.json",
+        ".agentix/tasks/phase-5.json"
       ],
       "depends_on": [
         "core-workflow",
@@ -170,6 +236,9 @@
         "scripts/benchmark_devices.py",
         "scripts/benchmark_knowledge.py",
         "scripts/benchmark_phase_2_8.py",
+        "scripts/benchmark_phase_3.py",
+        "scripts/benchmark_phase_4.py",
+        "scripts/benchmark_phase_5.py",
         "scripts/benchmark_specialized_gpu.py",
         "scripts/compare_data_infra.py",
         "scripts/compare_genai_agents.py",
@@ -179,7 +248,26 @@
         "scripts/evaluate_phase_2_10.py",
         "scripts/ml_python.sh",
         "scripts/validate_scaffold.py",
+        "tests/flowmap/test_changes.py",
+        "tests/flowmap/test_cli_integration.py",
+        "tests/flowmap/test_context.py",
+        "tests/flowmap/test_dependencies.py",
+        "tests/flowmap/test_drift.py",
+        "tests/flowmap/test_freshness.py",
+        "tests/flowmap/test_handoff.py",
+        "tests/flowmap/test_impact.py",
+        "tests/flowmap/test_security.py",
+        "tests/flowmap/test_symbols.py",
+        "tests/flowmap/test_sync.py",
+        "tests/integration/test_adapter.py",
+        "tests/integration/test_checkpoints.py",
+        "tests/integration/test_cli.py",
+        "tests/integration/test_context_budget.py",
+        "tests/integration/test_coordination.py",
         "tests/integration/test_knowledge_lifecycle.py",
+        "tests/integration/test_mcp_readonly.py",
+        "tests/integration/test_platforms.py",
+        "tests/integration/test_routing.py",
         "tests/integration/test_scaffold.py",
         "tests/knowledge/scenarios-data-infra.json",
         "tests/knowledge/scenarios-foundation.json",
@@ -208,7 +296,16 @@
         "tests/numerical/test_ml_dl.py",
         "tests/numerical/test_phase_2_8.py",
         "tests/numerical/test_phase_2_9.py",
-        "tests/numerical/test_specialized_ai.py"
+        "tests/numerical/test_specialized_ai.py",
+        "tests/recovery/test_checkpoints.py",
+        "tests/recovery/test_compaction.py",
+        "tests/recovery/test_conflicts.py",
+        "tests/recovery/test_handoff.py",
+        "tests/recovery/test_integration.py",
+        "tests/recovery/test_memory.py",
+        "tests/recovery/test_recovery.py",
+        "tests/recovery/test_security.py",
+        "tests/recovery/test_snapshot_memory.py"
       ],
       "depends_on": [
         "documentation",
@@ -428,6 +525,43 @@
         "knowledge",
         "knowledge-sources"
       ]
+    },
+    {
+      "id": "integration",
+      "summary": "Phase 4 platform-independent workflow integration, routing, context budgets, checkpoints, coordination, platform adapters, and read-only MCP prototype.",
+      "paths": [
+        "integration/__init__.py",
+        "integration/adapter.py",
+        "integration/checkpoints.py",
+        "integration/cli.py",
+        "integration/context_assembler.py",
+        "integration/context_budget.py",
+        "integration/contracts.py",
+        "integration/coordination.py",
+        "integration/knowledge_router.py",
+        "integration/lifecycle.py",
+        "integration/mcp/__init__.py",
+        "integration/mcp/server.py",
+        "integration/mcp/tool_contracts.py",
+        "integration/platforms/__init__.py",
+        "integration/platforms/antigravity.py",
+        "integration/platforms/base.py",
+        "integration/recovery/__init__.py",
+        "integration/recovery/checkpoint_store.py",
+        "integration/recovery/compaction.py",
+        "integration/recovery/conflict_detector.py",
+        "integration/recovery/contracts.py",
+        "integration/recovery/handoff.py",
+        "integration/recovery/memory_store.py",
+        "integration/recovery/recovery_engine.py",
+        "integration/recovery/security.py",
+        "integration/recovery/snapshot_memory.py"
+      ],
+      "depends_on": [
+        "core-workflow",
+        "knowledge",
+        "flowmap"
+      ]
     }
   ],
   "flows": [
@@ -561,6 +695,78 @@
         "knowledge",
         "knowledge-sources",
         "validation",
+        "project-map"
+      ]
+    },
+    {
+      "id": "flowmap-freshness-sync",
+      "path": ".agentix/flows/flowmap-freshness-sync.mmd",
+      "modules": [
+        "flowmap",
+        "project-map"
+      ]
+    },
+    {
+      "id": "flowmap-ast-impact",
+      "path": ".agentix/flows/flowmap-ast-impact.mmd",
+      "modules": [
+        "flowmap",
+        "project-map"
+      ]
+    },
+    {
+      "id": "flowmap-context-handoff",
+      "path": ".agentix/flows/flowmap-context-handoff.mmd",
+      "modules": [
+        "flowmap",
+        "project-map"
+      ]
+    },
+    {
+      "id": "workflow-integration-lifecycle",
+      "path": ".agentix/flows/workflow-integration-lifecycle.mmd",
+      "modules": [
+        "integration",
+        "project-map"
+      ]
+    },
+    {
+      "id": "knowledge-routing-context",
+      "path": ".agentix/flows/knowledge-routing-context.mmd",
+      "modules": [
+        "integration",
+        "project-map"
+      ]
+    },
+    {
+      "id": "mcp-trust-boundaries",
+      "path": ".agentix/flows/mcp-trust-boundaries.mmd",
+      "modules": [
+        "integration",
+        "project-map"
+      ]
+    },
+    {
+      "id": "context-recovery-memory",
+      "path": ".agentix/flows/context-recovery-memory.mmd",
+      "modules": [
+        "integration",
+        "project-map"
+      ]
+    },
+    {
+      "id": "snapshot-invalidation-conflicts",
+      "path": ".agentix/flows/snapshot-invalidation-conflicts.mmd",
+      "modules": [
+        "integration",
+        "project-map"
+      ]
+    },
+    {
+      "id": "cross-agent-handoff-security",
+      "path": ".agentix/flows/cross-agent-handoff-security.mmd",
+      "modules": [
+        "integration",
         "project-map"
       ]
     }

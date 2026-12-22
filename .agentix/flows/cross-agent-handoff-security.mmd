@@ -1,0 +1,18 @@
+flowchart TD
+    A[Portable Handoff Package JSON]
+    B[Schema and Checksum Integrity Check]
+    C[Project Identity and Snapshot Check]
+    D[Poisoning and Contradictory Test Scan]
+    E[Strip Embedded Approvals and Secrets]
+    F[Blocked Untrusted Package]
+    G[Approval Gate for Import or Write]
+    H[Evidence-Backed Resume Plan]
+    I[No Blind Replay of Completed Actions]
+    A --> B
+    B --> C
+    C --> D
+    D -->|Malicious| F
+    D -->|Clean| E
+    E --> G
+    G --> H
+    H --> I

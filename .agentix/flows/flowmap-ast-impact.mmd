@@ -1,0 +1,18 @@
+flowchart TD
+    A[Eligible Source Files]
+    B[Python AST Adapter]
+    C[Lightweight Lexical Adapters]
+    D[Symbol Map Schema v1]
+    E[Adjacency-List Dependency Graph]
+    F[Cycle Detection and Subgraphs]
+    G[Change Impact Analyzer]
+    H[Confirmed Likely Possible Impact and Tests]
+    A --> B
+    A --> C
+    B --> D
+    C --> D
+    D --> E
+    E --> F
+    E --> G
+    D --> G
+    G --> H

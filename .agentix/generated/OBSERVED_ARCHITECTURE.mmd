@@ -1,0 +1,141 @@
+%% Observed Repository Architecture
+flowchart TD
+N0[.agentix/INDEX.md]
+N1[AI_USAGE.md]
+N2[README.md]
+N3[docs/guides/machine-learning-deep-learning.md]
+N4[docs/phase-2-report.md]
+N5[docs/phase-2.4-report.md]
+N6[docs/phase-2.6-report.md]
+N7[docs/phase-2.7-report.md]
+N8[docs/phase-3-report.md]
+N9[docs/phase-4-report.md]
+N10[docs/phase-5-report.md]
+N11[docs/roadmap.md]
+N12[integration/checkpoints.py]
+N13[integration/cli.py]
+N14[integration/contracts.py]
+N15[integration/recovery/checkpoint_store.py]
+N16[integration/recovery/compaction.py]
+N17[integration/recovery/contracts.py]
+N18[integration/recovery/handoff.py]
+N19[integration/recovery/memory_store.py]
+N20[integration/recovery/recovery_engine.py]
+N21[integration/recovery/security.py]
+N22[core-workflow]
+N23[documentation]
+N24[flowmap]
+N25[integration]
+N26[knowledge]
+N27[knowledge-engine]
+N28[knowledge-sources]
+N29[project-map]
+N30[validation]
+N31[scripts/benchmark_phase_4.py]
+N32[scripts/benchmark_phase_5.py]
+N33[skills/agentix-knowledge/COVERAGE.md]
+N34[skills/agentix-knowledge/INDEX.md]
+N35[tests/recovery/test_recovery.py]
+N36[tests/recovery/test_security.py]
+N0 -->|documents| N8
+N0 -->|documents| N9
+N0 -->|documents| N10
+N1 -->|documents| N5
+N1 -->|documents| N6
+N2 -->|documents| N0
+N2 -->|documents| N1
+N2 -->|documents| N8
+N2 -->|documents| N9
+N2 -->|documents| N10
+N2 -->|documents| N11
+N2 -->|documents| N33
+N2 -->|documents| N34
+N3 -->|documents| N5
+N4 -->|documents| N33
+N5 -->|documents| N3
+N6 -->|documents| N33
+N7 -->|documents| N33
+N10 -->|documents| N32
+N11 -->|documents| N8
+N11 -->|documents| N9
+N11 -->|documents| N10
+N11 -->|documents| N33
+N12 -->|imports| N14
+N13 -->|imports| N12
+N13 -->|imports| N14
+N13 -->|imports| N15
+N13 -->|imports| N17
+N13 -->|imports| N18
+N13 -->|imports| N19
+N13 -->|imports| N20
+N15 -->|imports| N17
+N15 -->|imports| N21
+N16 -->|imports| N14
+N16 -->|imports| N17
+N16 -->|imports| N21
+N17 -->|imports| N14
+N18 -->|imports| N17
+N18 -->|imports| N21
+N19 -->|imports| N17
+N19 -->|imports| N21
+N20 -->|imports| N15
+N20 -->|imports| N16
+N20 -->|imports| N17
+N20 -->|imports| N18
+N20 -->|imports| N19
+N20 -->|imports| N21
+N21 -->|imports| N17
+N23 -->|references| N22
+N23 -->|references| N24
+N23 -->|references| N26
+N25 -->|references| N22
+N25 -->|references| N24
+N25 -->|references| N26
+N27 -->|references| N26
+N27 -->|references| N28
+N28 -->|references| N26
+N29 -->|references| N22
+N29 -->|references| N23
+N29 -->|references| N24
+N29 -->|references| N26
+N29 -->|references| N27
+N29 -->|references| N28
+N30 -->|references| N23
+N30 -->|references| N24
+N30 -->|references| N26
+N30 -->|references| N27
+N30 -->|references| N28
+N30 -->|references| N29
+N31 -->|imports| N12
+N31 -->|imports| N14
+N32 -->|imports| N15
+N32 -->|imports| N16
+N32 -->|imports| N17
+N32 -->|imports| N18
+N32 -->|imports| N20
+N32 -->|imports| N21
+N34 -->|documents| N33
+N35 -->|imports| N15
+N35 -->|tests| N15
+N35 -->|imports| N17
+N35 -->|tests| N17
+N35 -->|imports| N18
+N35 -->|tests| N18
+N35 -->|imports| N19
+N35 -->|tests| N19
+N35 -->|imports| N20
+N35 -->|tests| N20
+N36 -->|imports| N14
+N36 -->|tests| N14
+N36 -->|imports| N15
+N36 -->|tests| N15
+N36 -->|imports| N16
+N36 -->|tests| N16
+N36 -->|imports| N17
+N36 -->|tests| N17
+N36 -->|imports| N18
+N36 -->|tests| N18
+N36 -->|imports| N19
+N36 -->|tests| N19
+N36 -->|imports| N21
+N36 -->|tests| N21

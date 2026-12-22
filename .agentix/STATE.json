@@ -1,57 +1,55 @@
 {
   "schema_version": 1,
   "project": "Agentix",
-  "phase": "Phase 2 complete (2.1-2.10) \u2014 187 verified entries across 37/44 taxonomy nodes",
-  "updated_at": "2026-12-22",
-  "git_baseline": "2863ca3844a3a0d1a94a06cecf4c79a35e53b1bf",
+  "phase": "Phase 5 complete \u2014 Context Recovery Engine",
+  "updated_at": "2026-12-23",
+  "git_baseline": "ab8bdaaf1cc9c8131c5b904f7306d039fb5f14f5",
   "freshness": "manually-reviewed",
-  "review_scope": "Manual synchronization after Phases 2.8, 2.9 and 2.10 completion, independent QA audit and final verification gate; source files remain authoritative.",
+  "review_scope": "Phase 5 Context Recovery Engine implemented via bounded parallel subagents (A01-A05), benchmarked (A-H incl. native subagent handoff), QA-audited (A06; 3 high, 5 medium, 6 low fixed), and verified against Agentix; source files remain authoritative.",
   "implemented": [
-    "Preserved workflow v1.2 in both repository and global copies (SHA-256 f7331279...)",
-    "44 taxonomy nodes and 23 groups (37 populated); unchanged schema and lexical search.py",
-    "187 verified entries, zero drafts across Phases 2.1-2.9 (incl. +18 Phase 2.8 and +24 Phase 2.9)",
-    "Deterministic catalog (SHA-256 378143592dca734e7dd7cda9df45cd3579dc00a53d98ef66fb61af3ff633e012, 680,480 bytes)",
-    "Phase 2.8 RTX 3050 benchmarks (pruning/sparsity, INT8 per-channel vs per-tensor, distillation, FP32 vs FP16 AMP 2.10x, NumPy 48.6x)",
-    "Phase 2.9 Research, Scientific Computing, Matplotlib Agg Visualization, 12 specialized domains, Business Analytics/Uplift, and 4 SE priority domains",
-    "Independent read-only QA audit (PASS WITH NOTES; 6 surgical defects resolved)",
-    "Phase 2.10 unified 145-vs-187 retrieval eval (56/56 Top-1, MRR 1.000, nDCG@3 0.9716, 6/6 gaps rejected), context efficiency, performance scaling and 9/9 safety checks",
-    "Manual FlowMap updates, task manifest (.agentix/tasks/phase-2-completion.json), guides and completion reports"
+    "Preserved workflow v1.2 (SHA-256 f7331279...), 187 verified knowledge entries, Phase 3 FlowMap Engine, and Phase 4 integration layer",
+    "Phase 5 integration/recovery/ (v0.5.0, 10 pure-stdlib modules): contracts, hardened security/atomic I/O, session memory, flock-guarded chained checkpoint store, zero-LLM compaction (12 mandatory fields), snapshot-aware invalidation, 11-category conflict detector, portable cross-agent handoffs, and 15-step read-only recovery engine",
+    "Extended python3 -m integration.cli with memory/recovery/handoff subcommands (read-only/dry-run default)",
+    "Benchmarks A-H (compaction 4442->941 B, 7/7 safe interruptions, selective invalidation True, conflict recall 1.0, native subagent handoff 1485 B accurate with fresh_authorization_granted=False)",
+    "Independent QA audit (A06) findings #1-#14 resolved and verified with regression tests"
   ],
   "planned": [
-    "Phase 3: Read-only Git freshness detection and semi-automated FlowMap sync",
-    "Phase 4: Dynamic context budget allocator and controlled agent evaluation harness",
-    "Independent human source/relevance review and original six seed example execution",
-    "Live Antigravity skill discovery and invocation verification"
+    "Phase 6: Controlled end-to-end agent evaluation (Configurations A-E, real LLM token usage and task success)",
+    "Phase 7: Release packaging (PolyForm Noncommercial 1.0.0, concise README, cross-platform installer, cleanup)"
   ],
   "validation": {
     "status": "passed",
     "commands": [
+      "python3 -W error -m unittest discover -s tests/recovery -q",
+      "python3 -W error -m unittest discover -s tests/integration -q",
+      "python3 -W error -m unittest discover -s tests/flowmap -q",
+      "python3 -m unittest discover -s tests/knowledge -q",
+      "AGENTIX_DEVICE=cpu scripts/ml_python.sh -m unittest discover -s tests/numerical -q",
+      "python3 scripts/benchmark_phase_5.py",
+      "python3 -m integration.cli validate",
+      "python3 -m integration.cli recovery validate",
+      "python3 skills/agentix-flowmap/scripts/flowmap.py status --fail-on-stale",
+      "python3 skills/agentix-flowmap/scripts/flowmap.py validate",
       "python3 skills/agentix-knowledge/scripts/validate.py",
       "python3 skills/agentix-knowledge/scripts/index.py --check",
-      "python3 scripts/validate_scaffold.py",
-      "python3 -m unittest discover -s tests/knowledge",
-      "python3 -m unittest discover -s tests/integration",
-      "AGENTIX_DEVICE=cpu scripts/ml_python.sh -m unittest discover -s tests/numerical",
-      "AGENTIX_DEVICE=cuda CUBLAS_WORKSPACE_CONFIG=:4096:8 scripts/ml_python.sh -m unittest tests.numerical.test_phase_2_8 -k test_cuda_",
-      "AGENTIX_DEVICE=cuda CUBLAS_WORKSPACE_CONFIG=:4096:8 scripts/ml_python.sh scripts/benchmark_phase_2_8.py",
-      "python3 scripts/evaluate_phase_2_10.py"
+      "python3 scripts/validate_scaffold.py"
     ],
-    "evidence": "docs/phase-2-completion-report.md",
+    "evidence": "docs/phase-5-report.md",
     "limitations": [
-      "Retrieval labels are repository-authored, not independent human judgments",
-      "Token counts are approximate ceil(UTF-8 bytes / 4); no end-to-end agent token-savings claim",
-      "Uninstalled platforms (MLflow, DVC, Feast, Triton, ONNX Runtime, TensorRT, OpenVINO, Spark/Kafka/Flink clusters, live Docker/K8s/Terraform/MCP) are conceptual or local simulations",
-      "Original six seed code snippets remain unexecuted standalone scripts",
-      "FlowMap synchronization remains manual; no Git staging/commit/push performed"
+      "Token counts are approximate ceil(UTF-8 bytes / 4); no end-to-end LLM token-savings claim",
+      "SHA-256 checksums detect corruption/modification only, not cryptographic authorship",
+      "Benchmark H covers native subagent handoff inside one Antigravity session, not a cold cross-chat restart",
+      "mcp Python SDK is absent (stdlib-stdio-prototype); Codex/Claude/Gemini remain unverified descriptors",
+      "No Git staging, commit, or push performed"
     ]
   },
-  "phase_2_completion": {
-    "completed_phases": ["2.1-2.2", "2.3", "2.4", "2.5", "2.6", "2.7", "2.8", "2.9", "2.10"],
-    "verified_entries": 187,
-    "draft_entries": 0,
-    "populated_domains": 37,
-    "total_taxonomy_domains": 44,
-    "catalog_sha256": "378143592dca734e7dd7cda9df45cd3579dc00a53d98ef66fb61af3ff633e012",
-    "next_action": "Phase 3 \u2014 FlowMap Automation (Git freshness checker and incremental sync)"
+  "phase_5_recovery": {
+    "version": "0.5.0",
+    "modules": 10,
+    "tests_passed": 98,
+    "compaction_ratio": 0.2118,
+    "interruption_safe": true,
+    "conflict_recall": 1.0,
+    "next_action": "Phase 6 \u2014 Controlled end-to-end agent evaluation (Configs A-E)"
   }
 }

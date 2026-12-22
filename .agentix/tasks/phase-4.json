@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "plan": "P07 Agentix \u2014 Phase 4: Workflow Integration",
+  "created_at": "2026-12-22",
+  "updated_at": "2026-12-22",
+  "git_baseline": "ab8bdaaf1cc9c8131c5b904f7306d039fb5f14f5",
+  "execution_mode": "native-subagents-bounded-parallel-with-lead-integration",
+  "shared_files_owner": "A00-lead",
+  "tasks": [
+    {
+      "id": "T4-0-contracts",
+      "role": "A00-lead",
+      "scope": "Baseline manifest, task manifest, integration/__init__.py, integration/contracts.py",
+      "dependencies": [],
+      "owned_paths": [
+        "docs/evaluation/phase-4-baseline.json",
+        ".agentix/tasks/phase-4.json",
+        "integration/__init__.py",
+        "integration/contracts.py"
+      ],
+      "deliverables": [
+        "Baseline manifest",
+        "Task manifest",
+        "Shared integration contracts"
+      ],
+      "acceptance_criteria": [
+        "Pure Python stdlib",
+        "Explicit statuses & budget units",
+        "Read-only ApprovalPolicy defaults"
+      ],
+      "status": "completed",
+      "validation_evidence": "Baseline ab8bdaa, contracts.py, phase-4.json ready",
+      "blockers": [],
+      "handoff_summary": "Wave 0 contracts frozen"
+    },
+    {
+      "id": "T4-1-adapter",
+      "role": "A01-integration-engineer",
+      "scope": "Thin platform-independent AgentixAdapter over Knowledge & FlowMap engines with approval gates and L2 test-evidence guard",
+      "dependencies": [
+        "T4-0-contracts"
+      ],
+      "owned_paths": [
+        "integration/adapter.py",
+        "tests/integration/test_adapter.py"
+      ],
+      "deliverables": [
+        "integration/adapter.py",
+        "tests/integration/test_adapter.py"
+      ],
+      "acceptance_criteria": [
+        "Read-only defaults",
+        "Explicit approval-required on writes",
+        "Per-request freshness cache",
+        "No duplicate retrieval"
+      ],
+      "status": "completed",
+      "validation_evidence": "10/10 tests OK under -W error (subagent a8e15701-0cf7-491c-a72d-b40e4d283a7d); M2 errors>0 fix applied",
+      "blockers": [],
+      "handoff_summary": "AgentixAdapter complete"
+    },
+    {
+      "id": "T4-2-routing",
+      "role": "A02-knowledge-router",
+      "scope": "Deterministic multi-domain task-aware knowledge routing (English + Vietnamese) with skip-retrieval and gap reporting",
+      "dependencies": [
+        "T4-0-contracts"
+      ],
+      "owned_paths": [
+        "integration/knowledge_router.py",
+        "tests/integration/test_routing.py"
+      ],
+      "deliverables": [
+        "integration/knowledge_router.py",
+        "tests/integration/test_routing.py"
+      ],
+      "acceptance_criteria": [
+        "19 task categories",
+        "Multi-domain & explicit overrides",
+        "Skip retrieval on trivial tasks",
+        "Honest no-results gaps"
+      ],
+      "status": "completed",
+      "validation_evidence": "14/14 tests OK under -W error (subagent d3eea464-f191-4771-ba9b-71563e8f2911); benchmark 7/7 = 1.0",
+      "blockers": [],
+      "handoff_summary": "EN/VI 19-category router complete"
+    },
+    {
+      "id": "T4-3-context-budget",
+      "role": "A03-context-engineering",
+      "scope": "Dynamic context budget allocator (bytes & estimated tokens) and Priority 0-4 provenance-tagged context assembler",
+      "dependencies": [
+        "T4-0-contracts"
+      ],
+      "owned_paths": [
+        "integration/context_budget.py",
+        "integration/context_assembler.py",
+        "tests/integration/test_context_budget.py"
+      ],
+      "deliverables": [
+        "context_budget.py",
+        "context_assembler.py",
+        "test_context_budget.py"
+      ],
+      "acceptance_criteria": [
+        "Explicit byte vs token units",
+        "Never truncates mandatory P0 constraints",
+        "Deduplication & overlap merging",
+        "Refuses stale ranges when require_fresh=True"
+      ],
+      "status": "completed",
+      "validation_evidence": "16/16 tests OK under -W error (subagent 9572471c-3922-4a1b-a1e3-ee0403c23da9)",
+      "blockers": [],
+      "handoff_summary": "Budget allocator and context assembler complete"
+    },
+    {
+      "id": "T4-4-platforms-mcp",
+      "role": "A05-platform-mcp",
+      "scope": "Platform capability adapters (Antigravity live probe + Codex/Claude/Gemini contracts) and read-only stdlib stdio MCP prototype",
+      "dependencies": [
+        "T4-0-contracts"
+      ],
+      "owned_paths": [
+        "integration/platforms/__init__.py",
+        "integration/platforms/base.py",
+        "integration/platforms/antigravity.py",
+        "integration/mcp/__init__.py",
+        "integration/mcp/tool_contracts.py",
+        "integration/mcp/server.py",
+        "tests/integration/test_platforms.py",
+        "tests/integration/test_mcp_readonly.py"
+      ],
+      "deliverables": [
+        "Platform adapters",
+        "9 read-only MCP tool contracts",
+        "stdlib-stdio-prototype server"
+      ],
+      "acceptance_criteria": [
+        "Honest supported/unsupported/unverified capability states",
+        "No write/shell/git-mutation tools exposed",
+        "Clearly labeled stdlib-stdio-prototype (mcp SDK absent)"
+      ],
+      "status": "completed",
+      "validation_evidence": "23/23 tests OK under -W error (subagent db8b258e-7d90-449c-af96-47073ae90a5f)",
+      "blockers": [],
+      "handoff_summary": "Platform adapters and stdlib-stdio-prototype complete"
+    },
+    {
+      "id": "T4-5-lifecycle-coordination",
+      "role": "A04-workflow-multiagent",
+      "scope": "diminn-workflow v1.2 lifecycle mapping, 9 idempotent checkpoints, and lightweight multi-agent coordination contracts",
+      "dependencies": [
+        "T4-1-adapter",
+        "T4-2-routing",
+        "T4-3-context-budget"
+      ],
+      "owned_paths": [
+        "integration/lifecycle.py",
+        "integration/checkpoints.py",
+        "integration/coordination.py",
+        "tests/integration/test_checkpoints.py",
+        "tests/integration/test_coordination.py"
+      ],
+      "deliverables": [
+        "lifecycle.py",
+        "checkpoints.py",
+        "coordination.py",
+        "tests"
+      ],
+      "acceptance_criteria": [
+        "Exact workflow stage order preserved",
+        "All 9 checkpoints idempotent & read-only by default",
+        "Detects ownership conflicts, dupes, cycles, invalid transitions"
+      ],
+      "status": "completed",
+      "validation_evidence": "23/23 tests OK under -W error (subagent f734e9d1-7fc2-4183-aae5-2d8ccca990d9); M5 fix applied",
+      "blockers": [],
+      "handoff_summary": "Lifecycle, checkpoints, and coordination complete"
+    },
+    {
+      "id": "T4-6-cli-selfapply",
+      "role": "A00-lead",
+      "scope": "Unified python3 -m integration.cli entrypoint, CLI tests, and live Antigravity Scenarios A-F",
+      "dependencies": [
+        "T4-4-platforms-mcp",
+        "T4-5-lifecycle-coordination"
+      ],
+      "owned_paths": [
+        "integration/cli.py",
+        "tests/integration/test_cli.py"
+      ],
+      "deliverables": [
+        "integration/cli.py",
+        "tests/integration/test_cli.py",
+        "Live scenario evidence"
+      ],
+      "acceptance_criteria": [
+        "Clean JSON/text outputs & exit codes",
+        "Approval boundaries enforced"
+      ],
+      "status": "completed",
+      "validation_evidence": "3/3 CLI tests OK; H1/M6/L10/L11 fixes applied; validate passed",
+      "blockers": [],
+      "handoff_summary": "Unified integration CLI complete"
+    },
+    {
+      "id": "T4-7-qa-audit",
+      "role": "A06-qa-security",
+      "scope": "Independent read-only QA and security review across Section 31 checklist",
+      "dependencies": [
+        "T4-6-cli-selfapply"
+      ],
+      "owned_paths": [],
+      "deliverables": [
+        "QA & security findings report"
+      ],
+      "acceptance_criteria": [
+        "Zero unresolved critical/high/blocking-medium findings"
+      ],
+      "status": "completed",
+      "validation_evidence": "Audit complete (subagent 660b3742-e5c0-4ad0-814d-e8b8b99763c6); 0 critical, H1/M2/M5/M6/L10/L11 fixed",
+      "blockers": [],
+      "handoff_summary": "Remaining M3/M4/L7-L14 documented"
+    },
+    {
+      "id": "T4-8-benchmarks-docs-gates",
+      "role": "A07-eval-via-lead-and-A00-lead",
+      "scope": "Benchmarks A-G, 8 evaluation JSON reports, docs, FlowMap sync, Phase 4 report, and final regression gates",
+      "dependencies": [
+        "T4-7-qa-audit"
+      ],
+      "owned_paths": [
+        "scripts/benchmark_phase_4.py",
+        "docs/evaluation/",
+        "docs/architecture/workflow-integration.md",
+        "docs/guides/workflow-integration.md",
+        "docs/guides/antigravity-integration.md",
+        "docs/phase-4-report.md",
+        ".agentix/",
+        "README.md",
+        "CHANGELOG.md",
+        "AI_USAGE.md",
+        "docs/roadmap.md"
+      ],
+      "deliverables": [
+        "Benchmarks A-G",
+        "35-section Phase 4 report with Phase 5 handoff",
+        "Synced FlowMap & docs"
+      ],
+      "acceptance_criteria": [
+        "0 failures and 0 skips across all test suites",
+        "Workflow v1.2 SHA-256 unchanged",
+        "No staging/commit/push"
+      ],
+      "status": "completed",
+      "validation_evidence": "Benchmarks A-G written; docs, FlowMap and Phase 4 report complete",
+      "blockers": [],
+      "handoff_summary": "Ready for Diminn review and Phase 5 handoff"
+    }
+  ]
+}

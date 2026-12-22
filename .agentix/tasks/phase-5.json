@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "plan": "P07 Agentix — Phase 5: Context Recovery Engine",
+  "created_at": "2026-12-23",
+  "updated_at": "2026-12-23",
+  "git_baseline": "ab8bdaaf1cc9c8131c5b904f7306d039fb5f14f5",
+  "execution_mode": "native-subagents-bounded-parallel-with-lead-integration",
+  "shared_files_owner": "A00-lead",
+  "tasks": [
+    {
+      "id": "T5-0-contracts",
+      "role": "A00-lead",
+      "scope": "Baseline manifest, task manifest, .gitignore privacy update, recovery contracts and security helpers",
+      "dependencies": [],
+      "owned_paths": [
+        "docs/evaluation/phase-5-baseline.json",
+        ".agentix/tasks/phase-5.json",
+        ".gitignore",
+        "integration/recovery/__init__.py",
+        "integration/recovery/contracts.py",
+        "integration/recovery/security.py"
+      ],
+      "deliverables": ["Baseline manifest", "Recovery contracts", "Security & atomic persistence helpers"],
+      "acceptance_criteria": ["Pure stdlib", "Explicit statuses & 7 test freshness states", "Deny-all approval defaults"],
+      "status": "completed",
+      "validation_evidence": "docs/evaluation/phase-5-baseline.json; tests/recovery/test_security.py PASS",
+      "blockers": [],
+      "handoff_summary": "Contracts v0.5.0, privacy .gitignore exclusions, and hardened security helpers completed."
+    },
+    {
+      "id": "T5-1-memory-checkpoints",
+      "role": "A01-memory-persistence",
+      "scope": "Structured session memory store and persistent checkpoint store with integrity, chains, recovery marker, and retention",
+      "dependencies": ["T5-0-contracts"],
+      "owned_paths": [
+        "integration/recovery/memory_store.py",
+        "integration/recovery/checkpoint_store.py",
+        "tests/recovery/test_memory.py",
+        "tests/recovery/test_checkpoints.py"
+      ],
+      "deliverables": ["memory_store.py", "checkpoint_store.py", "unit tests"],
+      "acceptance_criteria": ["No-op skip on unchanged state", "Corrupt/incompatible fallback", "Concurrent write conflict guard", "Bounded retention dry-run default"],
+      "status": "completed",
+      "validation_evidence": "Subagent f4008757 (21/21 PASS) + A06 QA fixes #4, #5, #14 verified",
+      "blockers": [],
+      "handoff_summary": "Session memory and locked chained checkpoint store completed."
+    },
+    {
+      "id": "T5-2-compaction",
+      "role": "A02-context-compaction",
+      "scope": "Deterministic zero-LLM structured context compaction reusing integration.context_budget",
+      "dependencies": ["T5-0-contracts"],
+      "owned_paths": ["integration/recovery/compaction.py", "tests/recovery/test_compaction.py"],
+      "deliverables": ["compaction.py", "test_compaction.py"],
+      "acceptance_criteria": ["All 12 mandatory fields preserved", "Never silently truncates mandatory items", "Unicode/Vietnamese accurate"],
+      "status": "completed",
+      "validation_evidence": "Subagent b8c51e0c (14/14 PASS) + A06 QA fix #8; Bench B 4442->941 B (ratio 0.2118)",
+      "blockers": [],
+      "handoff_summary": "Zero-LLM deterministic compaction completed and verified."
+    },
+    {
+      "id": "T5-3-snapshot-conflicts",
+      "role": "A04-state-conflicts",
+      "scope": "Snapshot-aware selective invalidation, source range recovery, 7-state test freshness, and 11-category conflict detection",
+      "dependencies": ["T5-0-contracts"],
+      "owned_paths": [
+        "integration/recovery/snapshot_memory.py",
+        "integration/recovery/conflict_detector.py",
+        "tests/recovery/test_snapshot_memory.py",
+        "tests/recovery/test_conflicts.py"
+      ],
+      "deliverables": ["snapshot_memory.py", "conflict_detector.py", "unit tests"],
+      "acceptance_criteria": ["Selective invalidation on unrelated edits", "Never auto-resolves conflicting constraints/approvals/decisions"],
+      "status": "completed",
+      "validation_evidence": "Subagent e3046042 (20/20 PASS); Bench D selective=True; Bench E recall=1.0",
+      "blockers": [],
+      "handoff_summary": "Snapshot-aware memory and 11-category conflict detector completed."
+    },
+    {
+      "id": "T5-4-handoff",
+      "role": "A05-handoff-platform",
+      "scope": "Platform-neutral portable cross-agent handoff packages, validation, export/import with approval gates",
+      "dependencies": ["T5-0-contracts"],
+      "owned_paths": ["integration/recovery/handoff.py", "tests/recovery/test_handoff.py"],
+      "deliverables": ["handoff.py", "test_handoff.py"],
+      "acceptance_criteria": ["No proprietary conversation IDs", "Strips/rejects imported approvals as fresh auth", "Dry-run default on export/import"],
+      "status": "completed",
+      "validation_evidence": "Subagent 39b737f5 (17/17 PASS) + A06 QA fix #2; Bench F 1051 B; Bench H native subagent accurate",
+      "blockers": [],
+      "handoff_summary": "Portable cross-agent handoff engine completed and verified."
+    },
+    {
+      "id": "T5-5-recovery-engine",
+      "role": "A03-recovery-engineer",
+      "scope": "15-step interrupted task recovery orchestrator with replay safety across all 10 interruption scenarios",
+      "dependencies": ["T5-1-memory-checkpoints", "T5-2-compaction", "T5-3-snapshot-conflicts", "T5-4-handoff"],
+      "owned_paths": ["integration/recovery/recovery_engine.py", "tests/recovery/test_recovery.py"],
+      "deliverables": ["recovery_engine.py", "test_recovery.py"],
+      "acceptance_criteria": ["Never blindly replays completed or uncertain actions", "Never auto-executes next task", "All 10 interruption scenarios tested"],
+      "status": "completed",
+      "validation_evidence": "Subagent b5bc551b (16/16 PASS) + A06 QA fix #12; Bench C 7/7 safe",
+      "blockers": [],
+      "handoff_summary": "15-step read-only recovery engine completed across all 10 interruption scenarios."
+    },
+    {
+      "id": "T5-6-cli-security-live-bench",
+      "role": "A00-lead",
+      "scope": "Extend integration/cli.py with memory/recovery/handoff commands, security+integration tests, live subagent handoff, Benchmarks A-G",
+      "dependencies": ["T5-5-recovery-engine"],
+      "owned_paths": [
+        "integration/cli.py",
+        "tests/recovery/test_security.py",
+        "tests/recovery/test_integration.py",
+        "scripts/benchmark_phase_5.py",
+        "docs/evaluation/"
+      ],
+      "deliverables": ["Extended CLI", "Security & integration tests", "Benchmarks A-H JSON reports"],
+      "acceptance_criteria": ["Zero breaking changes to Phase 4 CLI", "All security cases pass", "Live native subagent handoff verified"],
+      "status": "completed",
+      "validation_evidence": "tests/recovery 98/98 PASS (-W error); Benchmarks A-H JSON written under docs/evaluation/",
+      "blockers": [],
+      "handoff_summary": "CLI extensions, security/integration tests, and Benchmarks A-H completed."
+    },
+    {
+      "id": "T5-7-qa-audit",
+      "role": "A06-qa-security",
+      "scope": "Independent read-only audit across all 17 Section 31 areas",
+      "dependencies": ["T5-6-cli-security-live-bench"],
+      "owned_paths": [],
+      "deliverables": ["QA & security findings report"],
+      "acceptance_criteria": ["Zero unresolved critical/high/blocking-medium findings"],
+      "status": "completed",
+      "validation_evidence": "Subagent 8c13f8fb: 0 critical, 3 high, 5 medium, 6 low — all fixed and regression-tested",
+      "blockers": [],
+      "handoff_summary": "Independent QA audit completed; all actionable findings resolved."
+    },
+    {
+      "id": "T5-8-docs-flowmap-gates",
+      "role": "A00-lead",
+      "scope": "Docs, 3 Mermaid diagrams, FlowMap sync, Phase 5 report with Phase 6 Configs A-E handoff, and full final verification gate",
+      "dependencies": ["T5-7-qa-audit"],
+      "owned_paths": [
+        "docs/architecture/context-recovery.md",
+        "docs/guides/context-recovery.md",
+        "docs/guides/session-handoff.md",
+        "docs/phase-5-report.md",
+        ".agentix/",
+        "README.md",
+        "CHANGELOG.md",
+        "AI_USAGE.md",
+        "docs/roadmap.md"
+      ],
+      "deliverables": ["Phase 5 docs & report", "Synced FlowMap", "Verified final test gate"],
+      "acceptance_criteria": ["0 failures and 0 skips across all suites", "Workflow v1.2 SHA-256 unchanged", "No staging/commit/push"],
+      "status": "completed",
+      "validation_evidence": "docs/phase-5-report.md; synced .agentix/ maps; final verification gate executed",
+      "blockers": [],
+      "handoff_summary": "Phase 5 Context Recovery Engine complete and ready for Diminn review / Phase 6 evaluation."
+    }
+  ]
+}
