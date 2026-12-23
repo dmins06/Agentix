@@ -15,7 +15,7 @@ from ..contracts import (
 )
 
 SCHEMA_VERSION = 1
-RECOVERY_VERSION = "0.5.0"
+RECOVERY_VERSION = "0.5.1"
 MEMORY_ROOT_REL = ".agentix/memory"
 
 INTEGRITY_NOTE = (

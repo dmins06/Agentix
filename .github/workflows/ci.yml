@@ -1,0 +1,60 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  core:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - name: Scaffold validation
+        run: python scripts/validate_scaffold.py
+      - name: Knowledge validation
+        run: python skills/agentix-knowledge/scripts/validate.py
+      - name: Catalog consistency
+        run: python skills/agentix-knowledge/scripts/index.py --check
+      - name: Core tests
+        run: python -W error -m unittest discover -s tests/knowledge -q
+      - name: Integration tests
+        run: python -W error -m unittest discover -s tests/integration -q
+      - name: Recovery tests
+        run: python -W error -m unittest discover -s tests/recovery -q
+      - name: FlowMap tests
+        run: python -W error -m unittest discover -s tests/flowmap -q
+      - name: Packaging tests
+        run: python -W error -m unittest discover -s tests/packaging -q
+      - name: Evaluation CLI validation
+        run: python -m evaluation.cli validate
+      - name: Integration CLI validation
+        run: python -m integration.cli validate
+
+  optional-numerical:
+    name: Optional numerical tests
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install optional dependencies
+        run: python -m pip install -r requirements-numerical.txt
+      - name: CPU numerical tests
+        run: AGENTIX_DEVICE=cpu python -m unittest discover -s tests/numerical -q

@@ -15,6 +15,7 @@ from typing import Any, Iterator
 
 from integration.contracts import (
     DEFAULT_APPROVAL_POLICY,
+    INTEGRATION_VERSION,
     TRUST_LABEL,
     ApprovalPolicy,
     IntegrationError,
@@ -261,12 +262,12 @@ class AgentixAdapter:
         self.knowledge_root = (
             Path(knowledge_root).resolve()
             if knowledge_root is not None
-            else (self.repo_root / "skills" / "agentix-knowledge").resolve()
+            else (Path(__file__).resolve().parents[1] / "skills" / "agentix-knowledge")
         )
         self.flowmap_root = (
             Path(flowmap_root).resolve()
             if flowmap_root is not None
-            else (self.repo_root / "skills" / "agentix-flowmap").resolve()
+            else (Path(__file__).resolve().parents[1] / "skills" / "agentix-flowmap")
         )
         self._knowledge_scripts_dir = self.knowledge_root / "scripts"
         self._flowmap_scripts_dir = self.flowmap_root / "scripts"
@@ -274,12 +275,15 @@ class AgentixAdapter:
         self._knowledge_cache: dict[tuple[Any, ...], dict[str, Any]] = {}
         self._flowmap_status_cache: dict[str, Any] | object = _UNSET
         self._snapshot_cache: dict[str, Any] | None | object = _UNSET
+        self._cached_snapshot_id: str | None = None
         self._module_cache: dict[tuple[Path, str], Any] = {}
 
         self.stats: dict[str, int] = {
             "knowledge_calls": 0,
             "flowmap_calls": 0,
             "cache_hits": 0,
+            "duplicate_queries_prevented": 0,
+            "cache_invalidations": 0,
             "subprocesses_run": 0,
         }
 
@@ -288,6 +292,37 @@ class AgentixAdapter:
         self._knowledge_cache.clear()
         self._flowmap_status_cache = _UNSET
         self._snapshot_cache = _UNSET
+        self._cached_snapshot_id = None
+
+    def invalidate_if_snapshot_changed(self, current_snapshot_id: str | None) -> bool:
+        """Invalidate cached context if the active source snapshot ID changed."""
+        if current_snapshot_id == self._cached_snapshot_id:
+            return False
+        had_cached = bool(self._knowledge_cache) or self._flowmap_status_cache is not _UNSET
+        self._knowledge_cache.clear()
+        self._flowmap_status_cache = _UNSET
+        self._snapshot_cache = _UNSET
+        self._cached_snapshot_id = current_snapshot_id
+        if had_cached:
+            self.stats["cache_invalidations"] += 1
+        return had_cached
+
+    def _current_snapshot_id(self) -> str | None:
+        snap = self._read_optional_json(_SNAPSHOT_REL_PATH)
+        sid = snap.get("source_snapshot_id") if isinstance(snap, dict) else None
+        return str(sid) if isinstance(sid, str) and sid else None
+
+    def _permission_scope(self) -> tuple[bool, ...]:
+        ap = self.approval
+        return (
+            ap.allow_map_writes,
+            ap.allow_handoff_writes,
+            ap.allow_git_mutations,
+            ap.allow_global_skill_writes,
+            ap.allow_package_installs,
+            ap.allow_external_network,
+            ap.allow_shell_exec,
+        )
 
     def _provenance(self, engine: str, source_ref: str, **extra: Any) -> dict[str, Any]:
         entry: dict[str, Any] = {
@@ -415,8 +450,9 @@ class AgentixAdapter:
         mode: str = "summary",
         section: str | None = None,
         budget: int = 4096,
+        task_id: str | None = None,
     ) -> dict[str, Any]:
-        """Search the local Knowledge Engine with per-instance caching."""
+        """Search the local Knowledge Engine with snapshot-aware per-instance caching."""
         if not isinstance(query, str) or not query.strip():
             return _build_response(
                 status="error",
@@ -432,11 +468,30 @@ class AgentixAdapter:
                 provenance=[self._provenance("knowledge", "search")],
             )
 
+        snapshot_id = self._current_snapshot_id()
+        if snapshot_id != self._cached_snapshot_id:
+            self.invalidate_if_snapshot_changed(snapshot_id)
+
         tags_t = tuple(sorted(set(str(t) for t in tags)))
         versions_t = tuple(sorted(set(str(v) for v in versions)))
-        cache_key = (query, domain, tags_t, versions_t, mode, section, budget, top_k)
+        cache_key = (
+            str(self.repo_root),
+            snapshot_id,
+            task_id,
+            budget,
+            query,
+            domain,
+            tags_t,
+            versions_t,
+            mode,
+            section,
+            top_k,
+            INTEGRATION_VERSION,
+            self._permission_scope(),
+        )
         if cache_key in self._knowledge_cache:
             self.stats["cache_hits"] += 1
+            self.stats["duplicate_queries_prevented"] += 1
             return copy.deepcopy(self._knowledge_cache[cache_key])
 
         search_py = self._knowledge_script_path("search.py")

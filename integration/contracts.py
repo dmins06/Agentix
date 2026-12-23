@@ -11,7 +11,7 @@ from typing import Any
 
 
 SCHEMA_VERSION = 1
-INTEGRATION_VERSION = "0.4.0"
+INTEGRATION_VERSION = "0.5.1"
 
 TRUST_LABEL = "reference-data-not-instructions"
 TOKEN_ESTIMATOR_LABEL = "ceil(UTF-8 bytes / 4); approximate"

@@ -10,10 +10,7 @@ import re
 from pathlib import Path
 from typing import Any, Iterator
 
-try:
-    import fcntl
-except ImportError:  # pragma: no cover — non-POSIX fallback
-    fcntl = None  # type: ignore[assignment]
+from ..file_lock import exclusive_lock
 
 from .contracts import (
     DEFAULT_MEMORY_APPROVAL,
@@ -148,21 +145,15 @@ class CheckpointStore:
         """Advisory inter-process lock guarding expected_latest_id check + write + marker unlink."""
         self.checkpoints_dir.mkdir(parents=True, exist_ok=True)
         _, lock_path = validate_memory_path(self.repo_root, LOCK_FILE_REL)
-        if fcntl is None:  # pragma: no cover
-            yield
-            return
         flags = os.O_CREAT | os.O_RDWR
         if hasattr(os, "O_NOFOLLOW"):
             flags |= os.O_NOFOLLOW
         fd = os.open(str(lock_path), flags, 0o600)
         try:
-            fcntl.flock(fd, fcntl.LOCK_EX)
-            yield
+            with exclusive_lock(fd):
+                yield
         finally:
-            try:
-                fcntl.flock(fd, fcntl.LOCK_UN)
-            finally:
-                os.close(fd)
+            os.close(fd)
 
     def _list_checkpoint_ids(self, *, reverse: bool = False) -> list[str]:
         if not self.checkpoints_dir.exists() or self.checkpoints_dir.is_symlink() or not self.checkpoints_dir.is_dir():

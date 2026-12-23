@@ -13,6 +13,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
+from .activation import advise_activation, build_preflight_bundle
 from .adapter import AgentixAdapter
 from .checkpoints import run_checkpoint
 from .context_assembler import assemble_context
@@ -152,6 +153,16 @@ def _build_parser() -> argparse.ArgumentParser:
     p_val = sub.add_parser("validate", help="Validate integration layer, engines, and task manifests")
     add_common(p_val)
 
+    p_adv = sub.add_parser("advise", help="Zero-subprocess adaptive skill activation & execution profile advisor")
+    add_common(p_adv)
+    p_adv.add_argument("--task", required=True)
+    p_adv.add_argument("--file", dest="files", action="append", default=[])
+    p_adv.add_argument("--symbol", dest="symbols", action="append", default=[])
+    p_adv.add_argument("--profile", choices=("auto", "FAST", "STANDARD", "DEEP", "RECOVERY"), default="auto")
+    p_adv.add_argument("--bundle", action="store_true", help="Emit single bounded read-only preflight bundle")
+    p_adv.add_argument("--budget", type=int, default=4096, help="Byte budget for --bundle output")
+    p_adv.add_argument("--compact", action="store_true", help="Emit compact fields for --bundle output")
+
     p_mem = sub.add_parser("memory", help="Inspect or manage local session memory (read-only/dry-run default)")
     mem_sub = p_mem.add_subparsers(dest="memory_cmd", required=True)
     for mname in ("status", "inspect", "prune"):
@@ -231,7 +242,7 @@ def main(argv: list[str] | None = None) -> int:
             res = route_and_retrieve(
                 args.task,
                 adapter=None,
-                knowledge_root=root / "skills/agentix-knowledge",
+                knowledge_root=adapter.knowledge_root,
                 files=args.files,
                 symbols=args.symbols,
                 domain_overrides=args.domains,
@@ -276,7 +287,7 @@ def main(argv: list[str] | None = None) -> int:
             routed = route_and_retrieve(
                 args.task,
                 adapter=None,
-                knowledge_root=root / "skills/agentix-knowledge",
+                knowledge_root=adapter.knowledge_root,
                 files=args.files,
                 symbols=args.symbols,
                 domain_overrides=args.domains,
@@ -380,6 +391,40 @@ def main(argv: list[str] | None = None) -> int:
             summary = f"tool={args.tool} ok={'result' in (resp or {})}"
             _emit(resp or {}, fmt, summary)
             return 0 if resp and "result" in resp else 1
+
+        if args.command == "advise":
+            explicit_prof = None if args.profile == "auto" else args.profile
+            if args.bundle:
+                res = build_preflight_bundle(
+                    root,
+                    args.task,
+                    files=args.files,
+                    symbols=args.symbols,
+                    explicit_profile=explicit_prof,
+                    budget_bytes=args.budget,
+                    compact=bool(args.compact),
+                )
+                summary = (
+                    f"profile={res['execution_profile']} knowledge={res['use_knowledge']} "
+                    f"flowmap={res['use_flowmap']} recovery={res['use_recovery']} "
+                    f"bytes={res['bundle_bytes']}/{res['budget_bytes']} truncated={res['truncated']}"
+                )
+            else:
+                res = advise_activation(
+                    root,
+                    args.task,
+                    files=args.files,
+                    symbols=args.symbols,
+                    explicit_profile=explicit_prof,
+                    budget_bytes=args.budget,
+                )
+                summary = (
+                    f"profile={res['execution_profile']} knowledge={res['use_knowledge']} "
+                    f"flowmap={res['use_flowmap']} recovery={res['use_recovery']} "
+                    f"trivial={res['trivial_repo']} files={res['source_file_count']}"
+                )
+            _emit(res, fmt, summary)
+            return 0
 
         if args.command == "validate":
             adapter = AgentixAdapter(root)

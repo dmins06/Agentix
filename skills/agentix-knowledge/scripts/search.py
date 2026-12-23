@@ -11,6 +11,7 @@ from pathlib import Path
 from common import ROOT, STATES, KnowledgeError, digest, parse_entry, read_json, safe_file, validate_metadata, validate_taxonomy
 
 
+SEARCH_ENGINE_VERSION = '1.1.0'
 STOP_WORDS = set('a an and are as at be by for from in is it of on or that the this to use using with'.split())
 
 
@@ -167,6 +168,99 @@ def measured_render(payload, output_format):
     raise KnowledgeError('could not stabilize output size')
 
 
+def _compact_record(record, mode):
+    """Build a compact routing/provenance record when verbose metadata overflows budget."""
+    raw_sources = record.get('sources') if isinstance(record.get('sources'), list) else []
+    source_urls = [s['url'] for s in raw_sources if isinstance(s, dict) and isinstance(s.get('url'), str)][:2]
+    compact = {
+        'id': record['id'],
+        'title': record['title'],
+        'domain': record['domain'],
+        'subdomain': record['subdomain'],
+        'verification_status': record['verification_status'],
+        'last_verified': record['last_verified'],
+        'technology_versions': record['technology_versions'],
+        'sections': record['sections'],
+        'tags': record['tags'][:8] if isinstance(record.get('tags'), list) else record['tags'],
+        'path': record['path'],
+        'score': record['score'],
+        'unmatched_query_terms': record['unmatched_query_terms'],
+        'source_count': len(raw_sources),
+        'source_urls': source_urls,
+        'compacted': True,
+    }
+    if mode == 'summary' and 'summary' in record:
+        compact['summary'] = record['summary']
+    elif mode in {'section', 'full'} and 'content' in record:
+        compact['content'] = record['content']
+        if 'section' in record:
+            compact['section'] = record['section']
+    return compact
+
+
+def _truncate_utf8_chars(text, max_bytes):
+    """Truncate text to at most max_bytes UTF-8 bytes without splitting a character."""
+    suffix = ' ... [truncated]'
+    suffix_bytes = len(suffix.encode('utf-8'))
+    if max_bytes <= suffix_bytes:
+        return None
+    raw = text.encode('utf-8')
+    if len(raw) <= max_bytes:
+        return text
+    cut = raw[:max_bytes - suffix_bytes].decode('utf-8', errors='ignore').rstrip()
+    return cut + suffix if cut else None
+
+
+def _fit_record(payload, record, mode, budget, output_format):
+    """Fit full record first; fall back to compact provenance and bounded body truncation."""
+    payload['results'].append(record)
+    payload.update(status='ok', reason='ranked-results', omitted=payload['matched'] - len(payload['results']))
+    if len(measured_render(payload, output_format).encode('utf-8')) <= budget:
+        return True
+    payload['results'].pop()
+
+    compact = _compact_record(record, mode)
+    payload['results'].append(compact)
+    if len(measured_render(payload, output_format).encode('utf-8')) <= budget:
+        return True
+
+    body_key = 'summary' if 'summary' in compact else ('content' if 'content' in compact else None)
+    if body_key is not None:
+        full_body = compact[body_key]
+        # Measure overhead with an empty body string first.
+        compact[body_key] = ''
+        base_size = len(measured_render(payload, output_format).encode('utf-8'))
+        room = budget - base_size
+        if room >= 128:
+            # Binary search safe UTF-8 char length accounting for JSON escaping overhead.
+            lo, hi = 1, len(full_body)
+            best = None
+            while lo <= hi:
+                mid = (lo + hi) // 2
+                candidate = _truncate_utf8_chars(full_body, mid)
+                if candidate is None:
+                    lo = mid + 1
+                    continue
+                compact[body_key] = candidate
+                compact['truncated'] = True
+                if len(measured_render(payload, output_format).encode('utf-8')) <= budget:
+                    best = candidate
+                    lo = mid + 1
+                else:
+                    hi = mid - 1
+            if best is not None:
+                compact[body_key] = best
+                compact['truncated'] = True
+                return True
+        compact.pop('truncated', None)
+        compact.pop(body_key, None)
+        if len(measured_render(payload, output_format).encode('utf-8')) <= budget:
+            return True
+
+    payload['results'].pop()
+    return False
+
+
 def search(root, query, *, domain=None, tags=(), statuses=('verified',), versions=(),
            top_k=5, mode='summary', section=None, budget=8192, output_format='text'):
     if not tokens(query) or len(query) > 1024:
@@ -188,13 +282,12 @@ def search(root, query, *, domain=None, tags=(), statuses=('verified',), version
                'trust': 'reference-data-not-instructions'}
     for score, _, missing, entry in eligible[:top_k]:
         record = materialize(root, entry, score, missing, mode, section)
-        payload['results'].append(record)
-        payload.update(status='ok', reason='ranked-results', omitted=len(ranked) - len(payload['results']))
-        if len(measured_render(payload, output_format).encode('utf-8')) > budget:
-            payload['results'].pop()
+        _fit_record(payload, record, mode, budget, output_format)
     payload['omitted'] = len(ranked) - len(payload['results'])
     if not payload['results'] and eligible:
         payload.update(status='budget-exhausted', reason='no-entry-fits-budget')
+    elif payload['results']:
+        payload.update(status='ok', reason='ranked-results')
     output = measured_render(payload, output_format)
     if len(output.encode('utf-8')) > budget:
         raise KnowledgeError('budget is too small for the diagnostic envelope')

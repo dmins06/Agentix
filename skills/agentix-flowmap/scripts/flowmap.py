@@ -176,8 +176,10 @@ def _build_parser() -> argparse.ArgumentParser:
     p_deps.add_argument("--mermaid", action="store_true")
     p_deps.add_argument("--max-nodes", type=int, default=40)
 
-    p_impact = sub.add_parser("impact", help="Analyze change impact and candidate tests")
+    p_impact = sub.add_parser("impact", help="Analyze change impact and candidate tests (supports --target on clean trees)")
     add_common(p_impact)
+    p_impact.add_argument("--target", dest="targets", action="append", default=[], help="Hypothetical changed rel path (repeatable; works on clean trees)")
+    p_impact.add_argument("--compact", action="store_true", help="Emit compact impact summary without full symbol diffs")
 
     p_sync = sub.add_parser("sync", help="Synchronize generated FlowMap artifacts")
     add_common(p_sync)
@@ -297,9 +299,43 @@ def main(argv: list[str] | None = None) -> int:
             prev_sym = _load_optional_json(root, SYMBOL_MAP_REL_PATH)
             fmap = _load_optional_json(root, ".agentix/FILE_MAP.json")
             changes = detect_changes(root, previous_snapshot=prev_snap, limits=DEFAULT_LIMITS)
-            curr_sym = map_symbols(root, changes["fingerprints"], source_snapshot_id=changes["source_snapshot_id"], limits=DEFAULT_LIMITS)
-            graph = build_dependency_graph(curr_sym, file_map=fmap, source_snapshot_id=changes["source_snapshot_id"], limits=DEFAULT_LIMITS)
+            norm_targets: list[str] = []
+            if args.targets:
+                norm_targets = sorted({normalize_rel_path(t) for t in args.targets})
+                merged_changed = sorted(set(changes.get("changed_paths", [])) | set(norm_targets))
+                changes = {**changes, "changed_paths": merged_changed, "mode": f"{changes.get('mode', 'git')}+target"}
+            clean_target_only = bool(
+                norm_targets
+                and not changes.get("deleted_paths")
+                and prev_snap is not None
+                and prev_sym is not None
+                and set(changes.get("changed_paths", [])) == set(norm_targets)
+            )
+            curr_sym = (
+                prev_sym
+                if clean_target_only
+                else map_symbols(root, changes["fingerprints"], source_snapshot_id=changes["source_snapshot_id"], limits=DEFAULT_LIMITS)
+            )
+            graph = (
+                (_load_optional_json(root, DEPENDENCY_GRAPH_REL_PATH) if clean_target_only else None)
+                or build_dependency_graph(curr_sym, file_map=fmap, source_snapshot_id=changes["source_snapshot_id"], limits=DEFAULT_LIMITS)
+            )
             res = analyze_impact(prev_sym, curr_sym, graph, changes, previous_file_map=fmap, current_file_map=fmap, limits=DEFAULT_LIMITS)
+            if args.compact:
+                res = {
+                    "changed_files": res["changed_files"],
+                    "direct_impact": [x.get("path") or x.get("node_id") for x in res["direct_impact"][:25]],
+                    "transitive_impact": [x.get("path") or x.get("node_id") for x in res["transitive_impact"][:25]],
+                    "candidate_tests": [x.get("path") for x in res["candidate_tests"][:20]],
+                    "candidate_docs": [x.get("path") for x in res["candidate_docs"][:15]],
+                    "recommended_next_action": res["recommended_next_action"],
+                    "truncated": (
+                        len(res["direct_impact"]) > 25
+                        or len(res["transitive_impact"]) > 25
+                        or len(res["candidate_tests"]) > 20
+                        or len(res["candidate_docs"]) > 15
+                    ),
+                }
             summary = f"changed_files={len(res['changed_files'])} direct={len(res['direct_impact'])} transitive={len(res['transitive_impact'])} tests={len(res['candidate_tests'])}"
             _emit(res, fmt, summary)
             return 0

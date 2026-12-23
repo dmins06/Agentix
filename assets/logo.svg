@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 256" width="800" height="256" role="img" aria-labelledby="title"><title id="title">Agentix</title><g fill="#6366F1">
+  <path d="M24 224 112 32H144L64 224Z"/>
+  <path d="M112 32H144L232 224H192Z"/>
+  <path d="M72 152H184L199 184H57Z"/>
+</g><g transform="translate(296 92)"><g fill="#0F172A" fill-rule="evenodd"><path transform="translate(0 0)" d="M0 72 22 0H34L56 72H44L39 54H17L12 72ZM20 44H36L28 17Z"/><path transform="translate(72 0)" d="M52 8 44 16Q38 10 28 10Q12 10 12 36T28 62Q38 62 42 58V42H28V32H54V65Q43 74 28 74Q0 74 0 36T28 -2Q44 -2 52 8Z"/><path transform="translate(144 0)" d="M0 0H48V10H12V30H43V40H12V62H48V72H0Z"/><path transform="translate(216 0)" d="M0 72V0H12L42 50V0H54V72H42L12 22V72Z"/><path transform="translate(288 0)" d="M0 0H54V11H33V72H21V11H0Z"/><path transform="translate(360 0)" d="M0 0H12V72H0Z"/><path transform="translate(390 0)" d="M0 0H14L28 25L42 0H56L35 36L56 72H42L28 47L14 72H0L21 36Z"/></g></g></svg>

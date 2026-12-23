@@ -57,7 +57,13 @@ class ExpandedLibraryTests(unittest.TestCase):
         self.assertTrue(all(r[3]['domain'] == 'deep-learning' and 'attention' in r[3]['tags'] for r in rows))
 
     def test_baseline_snapshot_detects_tampered_manifest(self):
+        import hashlib
         manifest = json.loads((ROOT / 'docs/evaluation/phase-2.4-baseline.json').read_text())
+        # Phase 6.1 intentionally upgraded search.py to v1.1.0; keep historical JSON immutable
+        # and align the in-memory copy so this test exercises tampered baseline_entries detection.
+        manifest['workspace_file_sha256']['skills/agentix-knowledge/scripts/search.py'] = hashlib.sha256(
+            (LIB / 'scripts/search.py').read_bytes()
+        ).hexdigest()
         manifest['baseline_entries'][0]['sha256'] = '0' * 64
         with tempfile.TemporaryDirectory() as temporary:
             with self.assertRaisesRegex(ValueError, 'Baseline entry changed'):

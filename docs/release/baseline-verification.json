@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-23",
+  "auditor": "Codex A06",
+  "phase_6_4_complete": false,
+  "knowledge_entries": 187,
+  "knowledge_verified_entries": 187,
+  "knowledge_source_records": 405,
+  "source_records_without_reuse_statement": 0,
+  "external_source_records_with_unassessed_terms": 8,
+  "initial_source_versions": {
+    "knowledge": "1.1.0",
+    "flowmap_generator": "0.3.0",
+    "flowmap_historical_report": "0.3.1",
+    "integration": "0.5.0",
+    "recovery": "0.5.0"
+  },
+  "workflow_sha256": "f7331279c307cf865fd09336281c46a40cb381607e0bb62eac2c1aae5d324105",
+  "historical_regression_evidence": {
+    "manifest": "docs/evaluation/phase-6-regression-results.json",
+    "logs_checked": 7,
+    "log_digest_matches": 7,
+    "cpu_passed": 583,
+    "cpu_skipped": 0,
+    "cuda_mode_passed": 149,
+    "cuda_mode_skipped": 41,
+    "fresh_phase_7_execution": false
+  },
+  "privacy_scan": {
+    "historical_blobs_scanned": 939,
+    "confirmed_real_credentials": 0,
+    "exhaustive_secret_detection": false,
+    "tracked_project_memory_present": true,
+    "historical_machine_paths_present": true
+  },
+  "github_read_only_verification": {
+    "repository_public": true,
+    "issues_enabled": true,
+    "private_vulnerability_reporting_enabled": false,
+    "public_main_tree_truncated": false,
+    "public_main_project_memory_present": true,
+    "public_main_raw_research_result_paths": 0,
+    "public_main_evaluation_hidden_named_paths": 0
+  },
+  "private_preservation_lead_verified": {
+    "files": 9743,
+    "conversations": 80,
+    "sha256": "016c8ad8349a8d8b452d622a7b7ed81c6787c68bc6b7baa29a29c1f2bc2ebfa7"
+  },
+  "actual_os_audited": ["Linux"],
+  "windows_macos_execution": "unexecuted",
+  "native_live_agent_activation": "unexecuted",
+  "publication_approved": false
+}
